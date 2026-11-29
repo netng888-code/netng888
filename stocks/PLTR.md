@@ -1,6 +1,6 @@
 # PLTR — Palantir
 
-> 最後更新：2026-11-27 21:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-11-30 07:05 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$163.59** |
-| 今日變動 | ▲ $2.41　(+1.50%) |
+| 現價 | **$172.17** |
+| 今日變動 | ▲ $8.58　(+5.24%) |
 | 持倉數量 | 6 股 |
 | 平均成本 | $127.304 |
-| 未實現盈虧 | ▲ $218　(▲28.5%) |
+| 未實現盈虧 | ▲ $269　(▲35.2%) |
 
 ---
 
@@ -20,27 +20,27 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $152.99 | — |
-| Put Wall（支撐） | $160.00 | -2.2% |
-| Call Wall（阻力） | $165.00 | +0.9% |
+| Gamma Flip | $158.54 | — |
+| Put Wall（支撐） | $160.00 | -7.1% |
+| Call Wall（阻力） | $180.00 | +4.5% |
 
-**狀態：✅ 正Gamma區 🔴 逼近Call牆**
+**狀態：✅ 正Gamma區 🔵 中間地帶**
 
 ---
 
 ## 📰 最新新聞
 
-- **[Palantir Nears AI Defense Deal With Poland's Defense Ministry](https://finnhub.io/api/news?id=b55134f66b56bf9b71d0e457e91e3272482658a40bad9d1bba90f239e1223830)**  
-*Yahoo · 1h前*  
-The agreement expands Palantir's cooperation with Poland in artificial intelligence and defense technology.
+- **[Palantir Went From Defense Contractor to AI Powerhouse. Here’s What Early Investors Made](https://finnhub.io/api/news?id=e7f8ed50b5ee701eccbb92e40ce92ef4350dd3e0ef8e65bc90079a683d6b20b0)**  
+*Yahoo · 4h前*  
+Palantir's revenue nearly doubled and its AI platform won over corporate America, yet some buyers from a year ago are trailing the market. Find out what five ye…
 
-- **[What ARK Autonomous Technology & Robotics ETF (ARKQ) Sold: Tesla Leads on Nov. 25](https://finnhub.io/api/news?id=d69369fa7e4f13e57ca523452239620d2d5bdd59a7e8bc461c5962a8d5e05108)**  
-*Yahoo · 1h前*  
-The fund sold $149.6 million of stock, cutting 33 positions and adding none, with Tesla and SpaceX the largest reductions.
+- **[Wall Street Week Ahead](https://finnhub.io/api/news?id=d91df327f23f12f841de3db801decb5f8d7abefd534bcaaf1b052dcab6ae112f)**  
+*SeekingAlpha · 16h前*  
+Investors watch Cyber Monday sales, Nvidia CEO Jensen Huangâs Washington appearances and a November jobs report economists expect to show 95K-100K new jobs.
 
-- **[ETFs Are Buying Palantir (PLTR) on Wednesday](https://finnhub.io/api/news?id=b9875d0d0b31e64d7b5caccad290ba77e60e6749582c5b038787ebe65204ccda)**  
-*Yahoo · 2h前*  
-ETFs bought $59.2 million of Palantir stock on Wednesday, with 38 buyers against 23 sellers.
+- **[The Big Long? Michael Burry Closes Nasdaq-100 Short, Says His Portfolio Is Now Almost Entirely Long](https://finnhub.io/api/news?id=6f2c111af251459b472d174eeca63c017a35acd9add0c4abd4a5104e5b82ce02)**  
+*Yahoo · 1d前*  
+Michael Burry, the Scion Asset Management founder made famous by The Big Short, spent much of the past year placed against the AI trade. He has now closed most …
 
 ---
 
@@ -48,7 +48,7 @@ ETFs bought $59.2 million of Palantir stock on Wednesday, with 38 buyers against
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-11-27 | 監控 | $163.59 | — | 自動更新 |
+| 2026-11-30 | 監控 | $172.17 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ ETFs bought $59.2 million of Palantir stock on Wednesday, with 38 buyers against
 - [TradingView](https://www.tradingview.com/chart/?symbol=PLTR)
 
 ---
-*由 morning_monitor.py 自動生成　2026-11-27 21:05 HKT*
+*由 morning_monitor.py 自動生成　2026-11-30 07:05 HKT*
