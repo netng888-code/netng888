@@ -1,6 +1,6 @@
 # GOOGL — 谷歌-A
 
-> 最後更新：2026-11-27 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-11-30 07:05 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$273.10** |
-| 今日變動 | ▼ $5.95　(-2.13%) |
+| 現價 | **$274.96** |
+| 今日變動 | ▲ $1.86　(+0.68%) |
 | 持倉數量 | 20 股 |
 | 平均成本 | $245.040 |
-| 未實現盈虧 | ▲ $561　(▲11.5%) |
+| 未實現盈虧 | ▲ $598　(▲12.2%) |
 
 ---
 
@@ -20,27 +20,27 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $283.90 | — |
-| Put Wall（支撐） | $270.00 | -1.1% |
-| Call Wall（阻力） | $300.00 | +9.8% |
+| Gamma Flip | $285.90 | — |
+| Put Wall（支撐） | $250.00 | -9.1% |
+| Call Wall（阻力） | $300.00 | +9.1% |
 
-**狀態：⚠️ 負Gamma區 🟢 逼近Put牆支撐**
+**狀態：⚠️ 負Gamma區 🔵 中間地帶**
 
 ---
 
 ## 📰 最新新聞
 
-- **[Alphabet Faces School Backlash as Los Angeles Blocks Google AI Search](https://finnhub.io/api/news?id=7763a04b7a9029bb6124a37986bc5208e6763f57d177be9cfc13139e77bcfed5)**  
+- **[What Amazon Is Really Buying in Its Decart Deal](https://finnhub.io/api/news?id=77c7ab3b61dd97a5e334c02f410a538602fb62ad142f06efc362e746c3b23cb5)**  
 *Yahoo · 1h前*  
-School districts are considering alternative search providers amid concerns about artificial intelligence's impact on student learning.
+Decart is best known for AI video, but Amazon wanted its chip software. Here is why that could matter for Trainium.
 
-- **[iShares Russell 3000 ETF (IWV) Adds Apple and Microsoft on Nov. 25](https://finnhub.io/api/news?id=18b4d245e018e333027c6021fa5b2b811bf5ba52847944ce17d2db12cfd331db)**  
+- **[3 Reasons to Buy and Hold Alphabet Stock Right Now](https://finnhub.io/api/news?id=46bc9523aa8770e8a7fee3757246d6b0b4c6367e0454735a6465bfccd6a564c0)**  
 *Yahoo · 1h前*  
-The fund bought $80.9 million of stocks, lifting 2,471 positions and trimming none, on assets of $19.74 billion.
+The share price is down, but many of the tech giant's business segments are going strong.
 
-- **[iShares S&P 500 Growth (IVW) Adds Microsoft and Nvidia on Wednesday](https://finnhub.io/api/news?id=922cd43078cecc7d50f40599b0259ab3751c615140a4fa2aee8c3d00fa06a490)**  
-*Yahoo · 1h前*  
-The fund bought $98.5 million of stock, lifting all 152 positions and selling nothing.
+- **[Apple, Microsoft, and Google share their best Cyber Monday deals](https://finnhub.io/api/news?id=807ad3f34e1d415a9d067253476af045f3b460c4a3c44b8c11b8d7f681a10736)**  
+*Yahoo · 3h前*  
+The three technology giants very rarely offer sales in their own stores.
 
 ---
 
@@ -48,7 +48,7 @@ The fund bought $98.5 million of stock, lifting all 152 positions and selling no
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-11-27 | 監控 | $273.10 | — | 自動更新 |
+| 2026-11-30 | 監控 | $274.96 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ The fund bought $98.5 million of stock, lifting all 152 positions and selling no
 - [TradingView](https://www.tradingview.com/chart/?symbol=GOOGL)
 
 ---
-*由 morning_monitor.py 自動生成　2026-11-27 21:04 HKT*
+*由 morning_monitor.py 自動生成　2026-11-30 07:05 HKT*
