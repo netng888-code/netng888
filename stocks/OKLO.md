@@ -1,6 +1,6 @@
 # OKLO — Oklo Inc
 
-> 最後更新：2026-11-27 21:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-11-30 07:05 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$19.47** |
-| 今日變動 | ▲ $0.27　(+1.41%) |
+| 現價 | **$20.85** |
+| 今日變動 | ▲ $1.38　(+7.09%) |
 | 持倉數量 | 40 股 |
 | 平均成本 | $30.059 |
-| 未實現盈虧 | ▼ $424　(▼35.2%) |
+| 未實現盈虧 | ▼ $368　(▼30.6%) |
 
 ---
 
@@ -20,9 +20,9 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $21.02 | — |
-| Put Wall（支撐） | $17.50 | -10.1% |
-| Call Wall（阻力） | $25.00 | +28.4% |
+| Gamma Flip | $22.53 | — |
+| Put Wall（支撐） | $20.00 | -4.1% |
+| Call Wall（阻力） | $25.00 | +19.9% |
 
 **狀態：⚠️ 負Gamma區 🔵 中間地帶**
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[NuScale Just Dropped 17% in a Week to a New 52-Week Low. Is It Time to Sell, or Load Up?](https://finnhub.io/api/news?id=1d239de4db749463d736e8b1c5f10a11e8fc71db697be2e1fd5ebf2efaf9a80d)**  
-*Yahoo · 21h前*  
-Key TakeawaysNuScale shares fell 17% in a week to a new 52-week low as the AI selloff hit power stocks, including Oklo. NuScale had no news, but with almost no …
+- **[Oklo Wants to Make Nuclear Fuel for Other Companies. Could That Be Its First Real Revenue?](https://finnhub.io/api/news?id=2adc0a456357606a38df318c7589d73187936e9f83cf4a99cd08b5437daa7dd6)**  
+*Yahoo · 15h前*  
+Oklo could sell nuclear fuel before selling electricity.
 
-- **[NuScale Power (SMR) Draws Fresh Investor Focus As AI Power Demand Lifts SMR Appeal](https://finnhub.io/api/news?id=0206ec4884800afb47487dcb0dfba62530211854cb7915019d4ef95d43bc0131)**  
-*Yahoo · 22h前*  
-NuScale Power (NYSE: SMR) is drawing increased investor interest as AI power demand raises the profile of advanced nuclear options. The company holds a federall…
+- **[Does Oklo (OKLO) Stock Trade Below Fair Value After AI Power Deals?](https://finnhub.io/api/news?id=0d9f464c3138192cdb01339a25d0fc28b12ed43ab2f55216213f6d1315cbe14b)**  
+*Yahoo · 15h前*  
+Oklo has swung sharply in recent years, and with fresh attention on its role in powering energy hungry AI data centers, investors are asking whether the current…
 
-- **[Energy Fuels vs. Centrus Energy: Which Uranium Stock Has The Edge Now?](https://finnhub.io/api/news?id=bf251b9f95e155bb8bf15cb982035a5a354bff65eb7880c2a2d91a76068255b1)**  
-*Yahoo · 23h前*  
-UUUU and LEU offer promising uranium growth prospects, but profitability pressures and execution risks raise questions about which stock has the edge.
+- **[Could $5,000 in NuScale Power Stock Set You Up for Life? (Hint: Yes, But There's a Catch)](https://finnhub.io/api/news?id=f28d63e750fcf4a63fc30cc0b872b769b1715fb0f0d4284c1429306bc9e43645)**  
+*Yahoo · 1d前*  
+NuScale Power stock clearly has ample upside potential.
 
 ---
 
@@ -48,7 +48,7 @@ UUUU and LEU offer promising uranium growth prospects, but profitability pressur
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-11-27 | 監控 | $19.47 | — | 自動更新 |
+| 2026-11-30 | 監控 | $20.85 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ UUUU and LEU offer promising uranium growth prospects, but profitability pressur
 - [TradingView](https://www.tradingview.com/chart/?symbol=OKLO)
 
 ---
-*由 morning_monitor.py 自動生成　2026-11-27 21:05 HKT*
+*由 morning_monitor.py 自動生成　2026-11-30 07:05 HKT*
