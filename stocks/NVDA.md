@@ -1,6 +1,6 @@
 # NVDA — 英偉達
 
-> 最後更新：2026-11-27 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-11-30 07:05 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$149.30** |
-| 今日變動 | ▼ $6.08　(-3.91%) |
+| 現價 | **$150.49** |
+| 今日變動 | ▲ $1.19　(+0.80%) |
 | 持倉數量 | 30 股 |
 | 平均成本 | $176.042 |
-| 未實現盈虧 | ▼ $802　(▼15.2%) |
+| 未實現盈虧 | ▼ $767　(▼14.5%) |
 
 ---
 
@@ -20,27 +20,27 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $156.87 | — |
-| Put Wall（支撐） | $140.00 | -6.2% |
-| Call Wall（阻力） | $200.00 | +34.0% |
+| Gamma Flip | $156.41 | — |
+| Put Wall（支撐） | $150.00 | -0.3% |
+| Call Wall（阻力） | $200.00 | +32.9% |
 
-**狀態：⚠️ 負Gamma區 🔵 中間地帶**
+**狀態：⚠️ 負Gamma區 🟢 逼近Put牆支撐**
 
 ---
 
 ## 📰 最新新聞
 
-- **[If You Put $10,000 in the Schwab U.S. Dividend Equity ETF 10 Years Ago, Here’s What You’d Have Now](https://finnhub.io/api/news?id=928870140d060923f869f362db0baa691de7c4fbf19d7078d8ba712dfac354ef)**  
+- **[What Amazon Is Really Buying in Its Decart Deal](https://finnhub.io/api/news?id=77c7ab3b61dd97a5e334c02f410a538602fb62ad142f06efc362e746c3b23cb5)**  
 *Yahoo · 1h前*  
-This popular dividend-focused ETF is demonstrating its value in 2026.
+Decart is best known for AI video, but Amazon wanted its chip software. Here is why that could matter for Trainium.
 
-- **[AI Chips Update - AI Surge Accelerates Semiconductor Growth Through 2026](https://finnhub.io/api/news?id=1661ea804403eefe9f26a0c77ee161d65959e4fd55065545cebb707a709d5ecd)**  
+- **[Elon Musk Just Delivered a 5-Word Verdict on Jensen Huang's Return. Tesla and SpaceX Investors Should Pay Attention.](https://finnhub.io/api/news?id=2c75d0abfc6801c4fc839526dd5d703f09fdaf7a04628d5687b2fc59c314f1ac)**  
 *Yahoo · 1h前*  
-The artificial intelligence (AI) industry is experiencing a significant transformation as it moves from experimental phases to large-scale enterprise integratio…
+Tesla's robotaxi ambitions and SpaceX's AI business both depend on Nvidia chips arriving on schedule. That's why Musk has a personal stake in Huang's comeback.
 
-- **[Is Meta Stock a Buy as Amazon Reportedly Weighs Letting Its AI Shopping Agent Back In?](https://finnhub.io/api/news?id=6d0a569afff0aed9d27cb9a7eb0bb81e9aa5de357792b91faa80eb57370ea8a2)**  
+- **[3 Reasons to Buy and Hold Alphabet Stock Right Now](https://finnhub.io/api/news?id=46bc9523aa8770e8a7fee3757246d6b0b4c6367e0454735a6465bfccd6a564c0)**  
 *Yahoo · 1h前*  
-A deal would bring Muse back into Amazon's store. But Muse's shopping fees are still just a plan.
+The share price is down, but many of the tech giant's business segments are going strong.
 
 ---
 
@@ -48,7 +48,7 @@ A deal would bring Muse back into Amazon's store. But Muse's shopping fees are s
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-11-27 | 監控 | $149.30 | — | 自動更新 |
+| 2026-11-30 | 監控 | $150.49 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ A deal would bring Muse back into Amazon's store. But Muse's shopping fees are s
 - [TradingView](https://www.tradingview.com/chart/?symbol=NVDA)
 
 ---
-*由 morning_monitor.py 自動生成　2026-11-27 21:04 HKT*
+*由 morning_monitor.py 自動生成　2026-11-30 07:05 HKT*
