@@ -1,6 +1,6 @@
 # RDW — Redwire
 
-> 最後更新：2026-11-27 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-11-30 07:05 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$5.89** |
-| 今日變動 | ▼ $0.01　(-0.17%) |
+| 現價 | **$6.43** |
+| 今日變動 | ▲ $0.54　(+9.17%) |
 | 持倉數量 | 40 股 |
 | 平均成本 | $15.650 |
-| 未實現盈虧 | ▼ $390　(▼62.4%) |
+| 未實現盈虧 | ▼ $369　(▼58.9%) |
 
 ---
 
@@ -20,9 +20,9 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $7.76 | — |
-| Put Wall（支撐） | $5.00 | -15.1% |
-| Call Wall（阻力） | $10.00 | +69.8% |
+| Gamma Flip | $7.83 | — |
+| Put Wall（支撐） | $6.00 | -6.7% |
+| Call Wall（阻力） | $10.00 | +55.5% |
 
 **狀態：⚠️ 負Gamma區 🔵 中間地帶**
 
@@ -30,17 +30,13 @@
 
 ## 📰 最新新聞
 
-- **[Watching Space-Telecom Companies; FCC Authorizes 1 Million Satellites For Data Centers In Space'](https://finnhub.io/api/news?id=f27e1f17195d903c5f5f64f250e3157c3cce6adb099d1d97c08f3e0fed35dcc0)**  
-*Benzinga · 2d前*  
-https://www.fcc.gov/document/fcc-authorizes-1-million-satellites-data-centers-space-0
+- **[HawkEye 360 And 2 Space Stocks To Watch](https://finnhub.io/api/news?id=754e2dc475973aa8041bda0909bf18599ac05df46cba5bb8cf325186554b4e2c)**  
+*Yahoo · 1d前*  
+New tariffs on China, the EU and other manufacturing hubs are pushing governments to think harder about secure supply chains in critical technologies, including…
 
-- **[PL Expands European Defense Footprint: A New Growth Opportunity Ahead?](https://finnhub.io/api/news?id=9cca0312e2ccec68c8405351484d92a54388364c9328c4207b2994b4ada6bc08)**  
+- **[Why Did Redwire Stock Pop on Friday](https://finnhub.io/api/news?id=ffa300b1bdd2b365d46a6f4de89a9f571a39fd0368bd55a3675f6bdfcfd44955)**  
 *Yahoo · 2d前*  
-Planet Labs expands a European defense contract as rising demand for satellite intelligence and infrastructure security creates new revenue opportunities.
-
-- **[Does Redwire (RDW) Change Its Growth Outlook With New Contract And CTO?](https://finnhub.io/api/news?id=55a316759f445dde2acd6d650d90eb21bd08dec472fbf5e78076e7da97b7cdda)**  
-*Yahoo · 2d前*  
-Redwire (NYSE:RDW) announced a major contract win for its next-generation Extensible Low-Profile Solar Array wings with AscendArc. The agreement covers deployme…
+After a 74% drop, Redwire stock could be a buy.
 
 ---
 
@@ -48,7 +44,7 @@ Redwire (NYSE:RDW) announced a major contract win for its next-generation Extens
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-11-27 | 監控 | $5.89 | — | 自動更新 |
+| 2026-11-30 | 監控 | $6.43 | — | 自動更新 |
 
 ---
 
@@ -59,4 +55,4 @@ Redwire (NYSE:RDW) announced a major contract win for its next-generation Extens
 - [TradingView](https://www.tradingview.com/chart/?symbol=RDW)
 
 ---
-*由 morning_monitor.py 自動生成　2026-11-27 21:04 HKT*
+*由 morning_monitor.py 自動生成　2026-11-30 07:05 HKT*
