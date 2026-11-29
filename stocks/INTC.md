@@ -1,6 +1,6 @@
 # INTC — 英特爾 Intel
 
-> 最後更新：2026-11-27 21:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-11-30 07:06 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$54.47** |
-| 今日變動 | ▼ $0.33　(-0.60%) |
+| 現價 | **$57.40** |
+| 今日變動 | ▲ $2.93　(+5.38%) |
 | 持倉數量 | 10 股 |
 | 平均成本 | $107.000 |
-| 未實現盈虧 | ▼ $525　(▼49.1%) |
+| 未實現盈虧 | ▼ $496　(▼46.4%) |
 
 ---
 
@@ -20,27 +20,27 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $56.88 | — |
-| Put Wall（支撐） | $50.00 | -8.2% |
-| Call Wall（阻力） | $55.00 | +1.0% |
+| Gamma Flip | $59.95 | — |
+| Put Wall（支撐） | $50.00 | -12.9% |
+| Call Wall（阻力） | $70.00 | +22.0% |
 
-**狀態：⚠️ 負Gamma區 🔴 逼近Call牆**
+**狀態：⚠️ 負Gamma區 🔵 中間地帶**
 
 ---
 
 ## 📰 最新新聞
 
-- **[JPMorgan Active Value ETF (JAVA) Buys $30.3 Million More Cencora on Nov. 25](https://finnhub.io/api/news?id=77c63fc95559601304940abf2b574dd3b729e72352a744b634536fef3a2dc587)**  
-*Yahoo · 2h前*  
-The fund's $424.5 million of gross trading on Wednesday left it with a net outflow of $115.2 million, as 60 positions rose and 62 fell.
+- **[Which strategies performed best and worst in Q3 2026?](https://finnhub.io/api/news?id=2aa7de3fe0a12a8a9688c597148932e761fdd4a468acb0b608ff5eb56e1da871)**  
+*Yahoo · 3h前*  
+Investing.com - Hedge funds expanded their technology allocations in the third quarter, yet remain deeply underweight the sector relative to the S&P 500 as top …
 
-- **[iShares PHLX SOX Semiconductor (SOXX) Sells AMD and Broadcom on Nov. 25](https://finnhub.io/api/news?id=73b4f3bdb0a18f0ec049df01ab4168bb9c8279349686e9630e988e17c04ebf90)**  
-*Yahoo · 2h前*  
-The fund sold $688.8 million of stock, cutting all 30 positions and adding nothing new.
+- **[Billionaire Steve Cohen’s Point72 Grew Its Microsoft Stake From 31,522 Shares to 2.06 Million](https://finnhub.io/api/news?id=dd0d8093c151a8ea16995fc842151242cf1b18a859417d747ac1eb372b983d38)**  
+*Yahoo · 4h前*  
+Point72 piled into Microsoft last quarter, yet the move barely registers inside its enormous portfolio. What does a multi-manager giant know about sizing a big …
 
-- **[Intel’s (INTC) AI Opportunity Is Growing, But There’s One Big Problem Holding It Back](https://finnhub.io/api/news?id=9e8998a125498db01d623e63ed034b21696dcfe38040610bbe21c91e9d98a6e7)**  
-*Yahoo · 9h前*  
-We just published the list of the 10 Best Tech Stocks to Buy for 2027 According to Hedge Funds, and Intel Corporation (NASDAQ:INTC) ranked 7th on this list. Tec…
+- **[Microsoft CEO Satya Nadella Says Jensen Huang Is a Unique Talent, but Founders Are ‘Not Gods’](https://finnhub.io/api/news?id=bf995cb5f6dd1429f8d690d339f2aaac33d83eb46a49a60a6419a945e1304421)**  
+*Yahoo · 6h前*  
+Satya Nadella has a blunt test for any legendary founder, and NVIDIA just took it while Jensen Huang was away. Microsoft also happens to be spreading its chip s…
 
 ---
 
@@ -48,7 +48,7 @@ We just published the list of the 10 Best Tech Stocks to Buy for 2027 According 
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-11-27 | 監控 | $54.47 | — | 自動更新 |
+| 2026-11-30 | 監控 | $57.40 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ We just published the list of the 10 Best Tech Stocks to Buy for 2027 According 
 - [TradingView](https://www.tradingview.com/chart/?symbol=INTC)
 
 ---
-*由 morning_monitor.py 自動生成　2026-11-27 21:05 HKT*
+*由 morning_monitor.py 自動生成　2026-11-30 07:06 HKT*
