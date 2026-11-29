@@ -1,6 +1,6 @@
 # RKLB — Rocket Lab
 
-> 最後更新：2026-11-27 21:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-11-30 07:05 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$47.02** |
-| 今日變動 | ▲ $1.04　(+2.26%) |
+| 現價 | **$50.88** |
+| 今日變動 | ▲ $3.86　(+8.21%) |
 | 持倉數量 | 10 股 |
 | 平均成本 | $76.000 |
-| 未實現盈虧 | ▼ $290　(▼38.1%) |
+| 未實現盈虧 | ▼ $251　(▼33.1%) |
 
 ---
 
@@ -20,9 +20,9 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $52.86 | — |
-| Put Wall（支撐） | $45.00 | -4.3% |
-| Call Wall（阻力） | $50.00 | +6.3% |
+| Gamma Flip | $59.14 | — |
+| Put Wall（支撐） | $50.00 | -1.7% |
+| Call Wall（阻力） | $65.00 | +27.8% |
 
 **狀態：⚠️ 負Gamma區 🔵 中間地帶**
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Rocket Lab Secures $515 Million in Neutron Launch Orders Ahead of 2027 Debut](https://finnhub.io/api/news?id=8d0a852ed523dbf40af64db3742b30615b37a3f2732444645d9bdb18faf51507)**  
-*Yahoo · 1h前*  
-The company's total order backlog reaches $3.57 billion despite delays in its next-generation rocket program.
-
-- **[Huge News For Rocket Lab Stock Investors](https://finnhub.io/api/news?id=a67a986f9e323fcd072809108ed89f1c652258f8098b3dcbc2a0f9f9fa309b69)**  
-*Yahoo · 1h前*  
-Rocket Lab Completes 101st Mission With Fresh Japanese Satellite Deployment
-
-- **[MISSION SUCCESS: Rocket Lab Launches 101st Electron Mission](https://finnhub.io/api/news?id=7f4c06a79b739e4b4910ff1082d74ccddd5a22a727ea907deb4dee205f17d80f)**  
+- **[Deutsche Bank Sees a 2030 “Launch Deficit” if SpaceX Keeps Starship for Itself. That’s Rocket Lab’s Opening](https://finnhub.io/api/news?id=a427224ded52960ef6e5ab8a8e218e1e697af2103b9e54541edf6a5516794498)**  
 *Yahoo · 11h前*  
-MAHIA, New Zealand, Nov. 27, 2026 (GLOBE NEWSWIRE) -- Rocket Lab Corporation (Nasdaq: RKLB), a global leader in launch services and space systems, today success…
+Key TakeawaysNotes from a Deutsche Bank space summit see a “launch deficit” of up to 100 Falcon 9-equivalent launches by 2030 if SpaceX keeps Starship for itsel…
+
+- **[Firefly Aerospace vs. Rocket Lab: Which Space Infrastructure Stock Is a Better Buy for 2027?](https://finnhub.io/api/news?id=c9c578e27776d237268c726a69c85fee9e9b63042d3274e9356b71aa6748d8ef)**  
+*Yahoo · 1d前*  
+Rocket Lab's vertically integrated model pairs launch services with satellite manufacturing, while Firefly Aerospace bets on lunar delivery and in-space mobilit…
+
+- **[MarketBeat Week in Review - Nov. 23 - Nov. 27](https://finnhub.io/api/news?id=b43595c1a3f1de460b9f046dc08c2466c4ca168e1d76af2428036ac725d76708)**  
+*Yahoo · 1d前*  
+A volatile holiday week saw the Dow top 50,000 and AI stocks swing sharply, as MarketBeat recaps its top stories on earnings, dividends, M&A deals, and analyst …
 
 ---
 
@@ -48,7 +48,7 @@ MAHIA, New Zealand, Nov. 27, 2026 (GLOBE NEWSWIRE) -- Rocket Lab Corporation (Na
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-11-27 | 監控 | $47.02 | — | 自動更新 |
+| 2026-11-30 | 監控 | $50.88 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ MAHIA, New Zealand, Nov. 27, 2026 (GLOBE NEWSWIRE) -- Rocket Lab Corporation (Na
 - [TradingView](https://www.tradingview.com/chart/?symbol=RKLB)
 
 ---
-*由 morning_monitor.py 自動生成　2026-11-27 21:05 HKT*
+*由 morning_monitor.py 自動生成　2026-11-30 07:05 HKT*
