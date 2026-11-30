@@ -1,6 +1,6 @@
 # RKLB — Rocket Lab
 
-> 最後更新：2026-11-30 21:07 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-01 07:05 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$50.88** |
-| 今日變動 | ▲ $3.86　(+8.21%) |
+| 現價 | **$54.27** |
+| 今日變動 | ▲ $3.39　(+6.66%) |
 | 持倉數量 | 10 股 |
 | 平均成本 | $76.000 |
-| 未實現盈虧 | ▼ $251　(▼33.1%) |
+| 未實現盈虧 | ▼ $217　(▼28.6%) |
 
 ---
 
@@ -20,27 +20,27 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $59.14 | — |
-| Put Wall（支撐） | $50.00 | -1.7% |
-| Call Wall（阻力） | $65.00 | +27.8% |
+| Gamma Flip | $54.78 | — |
+| Put Wall（支撐） | $50.00 | -7.9% |
+| Call Wall（阻力） | $55.00 | +1.3% |
 
-**狀態：⚠️ 負Gamma區 🔵 中間地帶**
+**狀態：⚠️ 負Gamma區 🔴 逼近Call牆**
 
 ---
 
 ## 📰 最新新聞
 
-- **[SpaceX’s Falcon 9 Shift Could Strand Satellites, Deutsche Bank Warns — RKLB And FLY Could Cash In On A 3-Year Gap](https://finnhub.io/api/news?id=e62838e972c255d3c2e3871ce36c82901d5e52eab38b9ac398de4a810d4a6b82)**  
-*Yahoo · 4h前*  
-Falcon 9 flies an estimated over 50 missions a year beyond Starlink. The brokerage sees an opening for Rocket Lab, Firefly, Stoke Space and PLD Space.
+- **[Rocket Lab Surges 8% as Cantor Calls It ‘Materially Undervalued,’ Keeps $111 Target; Intuitive Machines Jumps 12%, Planet Labs Rallies 6%](https://finnhub.io/api/news?id=adb7edf5aa10cf6df44ab130bf3cb6b47b1e80d7b0be198fa1d2e8b155e4f435)**  
+*Yahoo · 5h前*  
+One analyst thinks Wall Street is badly mispricing Rocket Lab, and a pending satellite deal could change what kind of company it is. Before the shares can prove…
 
-- **[Deutsche Bank Sees a 2030 “Launch Deficit” if SpaceX Keeps Starship for Itself. That’s Rocket Lab’s Opening](https://finnhub.io/api/news?id=a427224ded52960ef6e5ab8a8e218e1e697af2103b9e54541edf6a5516794498)**  
-*Yahoo · 1d前*  
-Key TakeawaysNotes from a Deutsche Bank space summit see a “launch deficit” of up to 100 Falcon 9-equivalent launches by 2030 if SpaceX keeps Starship for itsel…
+- **[Rocket Lab Plummeted 27% This Year: It Will Double According to This Analyst, Others Close Behind](https://finnhub.io/api/news?id=3cd5124dfd4057f46b39b4542576386a627afbc4d7cd857af9b5331396667a2f)**  
+*Yahoo · 5h前*  
+A record backlog and booming revenue should have sent Rocket Lab soaring. Instead a delayed rocket, thinner margins, and a steady stream of analyst target cuts …
 
-- **[Firefly Aerospace vs. Rocket Lab: Which Space Infrastructure Stock Is a Better Buy for 2027?](https://finnhub.io/api/news?id=c9c578e27776d237268c726a69c85fee9e9b63042d3274e9356b71aa6748d8ef)**  
-*Yahoo · 1d前*  
-Rocket Lab's vertically integrated model pairs launch services with satellite manufacturing, while Firefly Aerospace bets on lunar delivery and in-space mobilit…
+- **[Rocket Lab Stock Jumps. Its Next Big Growth Driver Is Still Waiting in the Wings](https://finnhub.io/api/news?id=575cc32bcb449ba1ebfb937dbd6aa0a09b68799ddfe6d042a8f899670bfe90c0)**  
+*Yahoo · 5h前*  
+Rocket Lab Is Gaining Ground After Its 101st Launch. Can Neutron Deliver the Next Breakthrough?
 
 ---
 
@@ -48,7 +48,7 @@ Rocket Lab's vertically integrated model pairs launch services with satellite ma
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-11-30 | 監控 | $50.88 | — | 自動更新 |
+| 2026-12-01 | 監控 | $54.27 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ Rocket Lab's vertically integrated model pairs launch services with satellite ma
 - [TradingView](https://www.tradingview.com/chart/?symbol=RKLB)
 
 ---
-*由 morning_monitor.py 自動生成　2026-11-30 21:07 HKT*
+*由 morning_monitor.py 自動生成　2026-12-01 07:05 HKT*
