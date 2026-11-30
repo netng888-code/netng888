@@ -1,6 +1,6 @@
 # NVDA — 英偉達
 
-> 最後更新：2026-11-30 07:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-11-30 21:06 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[What Amazon Is Really Buying in Its Decart Deal](https://finnhub.io/api/news?id=77c7ab3b61dd97a5e334c02f410a538602fb62ad142f06efc362e746c3b23cb5)**  
+- **[Nebius, CoreWeave Risk Nasdaq-100 Removal After AI Selloff](https://finnhub.io/api/news?id=62d9725b80ae5c4f2e6a5e1a7a135d8e354f15fa3680082a19a448485de6e05c)**  
 *Yahoo · 1h前*  
-Decart is best known for AI video, but Amazon wanted its chip software. Here is why that could matter for Trainium.
+Both AI cloud providers traded higher Monday ahead of a key market capitalization cutoff for the Nasdaq-100's annual reconstitution.
 
-- **[Elon Musk Just Delivered a 5-Word Verdict on Jensen Huang's Return. Tesla and SpaceX Investors Should Pay Attention.](https://finnhub.io/api/news?id=2c75d0abfc6801c4fc839526dd5d703f09fdaf7a04628d5687b2fc59c314f1ac)**  
+- **[YieldMax® ETFs Announces Distributions on MSST, NVIT, and TEST](https://finnhub.io/api/news?id=9f14346331ef4d962e0c25d7d281695e1b00ff052e0265ae69b9839368ae959b)**  
 *Yahoo · 1h前*  
-Tesla's robotaxi ambitions and SpaceX's AI business both depend on Nvidia chips arriving on schedule. That's why Musk has a personal stake in Huang's comeback.
+CHICAGO and MILWAUKEE and NEW YORK, Nov. 30, 2026 (GLOBE NEWSWIRE) -- YieldMax® today announced distributions for the YieldMax® Performance & Distribution Targe…
 
-- **[3 Reasons to Buy and Hold Alphabet Stock Right Now](https://finnhub.io/api/news?id=46bc9523aa8770e8a7fee3757246d6b0b4c6367e0454735a6465bfccd6a564c0)**  
+- **[Jensen Huang Returns to Nvidia and the Stock Jumps 32%. Here's Why I'm Still Not Buying.](https://finnhub.io/api/news?id=d0681190e8dfe03740f35912b6d2628862b2d564a4a3ae214117e9bbfa8b5696)**  
 *Yahoo · 1h前*  
-The share price is down, but many of the tech giant's business segments are going strong.
+There's a lot of uncertainty with Huang's return.
 
 ---
 
@@ -59,4 +59,4 @@ The share price is down, but many of the tech giant's business segments are goin
 - [TradingView](https://www.tradingview.com/chart/?symbol=NVDA)
 
 ---
-*由 morning_monitor.py 自動生成　2026-11-30 07:05 HKT*
+*由 morning_monitor.py 自動生成　2026-11-30 21:06 HKT*
