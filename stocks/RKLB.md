@@ -1,6 +1,6 @@
 # RKLB — Rocket Lab
 
-> 最後更新：2026-11-30 07:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-11-30 21:07 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
+- **[SpaceX’s Falcon 9 Shift Could Strand Satellites, Deutsche Bank Warns — RKLB And FLY Could Cash In On A 3-Year Gap](https://finnhub.io/api/news?id=e62838e972c255d3c2e3871ce36c82901d5e52eab38b9ac398de4a810d4a6b82)**  
+*Yahoo · 4h前*  
+Falcon 9 flies an estimated over 50 missions a year beyond Starlink. The brokerage sees an opening for Rocket Lab, Firefly, Stoke Space and PLD Space.
+
 - **[Deutsche Bank Sees a 2030 “Launch Deficit” if SpaceX Keeps Starship for Itself. That’s Rocket Lab’s Opening](https://finnhub.io/api/news?id=a427224ded52960ef6e5ab8a8e218e1e697af2103b9e54541edf6a5516794498)**  
-*Yahoo · 11h前*  
+*Yahoo · 1d前*  
 Key TakeawaysNotes from a Deutsche Bank space summit see a “launch deficit” of up to 100 Falcon 9-equivalent launches by 2030 if SpaceX keeps Starship for itsel…
 
 - **[Firefly Aerospace vs. Rocket Lab: Which Space Infrastructure Stock Is a Better Buy for 2027?](https://finnhub.io/api/news?id=c9c578e27776d237268c726a69c85fee9e9b63042d3274e9356b71aa6748d8ef)**  
 *Yahoo · 1d前*  
 Rocket Lab's vertically integrated model pairs launch services with satellite manufacturing, while Firefly Aerospace bets on lunar delivery and in-space mobilit…
-
-- **[MarketBeat Week in Review - Nov. 23 - Nov. 27](https://finnhub.io/api/news?id=b43595c1a3f1de460b9f046dc08c2466c4ca168e1d76af2428036ac725d76708)**  
-*Yahoo · 1d前*  
-A volatile holiday week saw the Dow top 50,000 and AI stocks swing sharply, as MarketBeat recaps its top stories on earnings, dividends, M&A deals, and analyst …
 
 ---
 
@@ -59,4 +59,4 @@ A volatile holiday week saw the Dow top 50,000 and AI stocks swing sharply, as M
 - [TradingView](https://www.tradingview.com/chart/?symbol=RKLB)
 
 ---
-*由 morning_monitor.py 自動生成　2026-11-30 07:05 HKT*
+*由 morning_monitor.py 自動生成　2026-11-30 21:07 HKT*
