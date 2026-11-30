@@ -1,6 +1,6 @@
 # TER — 泰瑞達
 
-> 最後更新：2026-11-30 21:06 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-01 07:05 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$222.96** |
-| 今日變動 | ▲ $10.81　(+5.10%) |
+| 現價 | **$236.60** |
+| 今日變動 | ▲ $13.64　(+6.12%) |
 | 持倉數量 | 5 股 |
 | 平均成本 | $92.000 |
-| 未實現盈虧 | ▲ $655　(▲142.3%) |
+| 未實現盈虧 | ▲ $723　(▲157.2%) |
 
 ---
 
@@ -20,9 +20,9 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $261.91 | — |
-| Put Wall（支撐） | $195.00 | -12.5% |
-| Call Wall（阻力） | $250.00 | +12.1% |
+| Gamma Flip | $258.48 | — |
+| Put Wall（支撐） | $220.00 | -7.0% |
+| Call Wall（阻力） | $260.00 | +9.9% |
 
 **狀態：⚠️ 負Gamma區 🔵 中間地帶**
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
+- **[S&P 500 Premarket Movers on Nov. 30, 2026: Chip Stocks Rise as Healthcare and Casino Names Fall](https://finnhub.io/api/news?id=e0c478051e0e3fd2a7144f85a7bdb45b1d4bbf627d595b087b10b5615cabe975)**  
+*ChartMill · 9h前*  
+S&P 500 premarket movers for Nov. 30, 2026, included gains in STX, SNDK, WDC, COHR, MU and declines in RMD, NVDA, LVS, MRK and DGX.
+
+- **[Brokers Suggest Investing in Teradyne (TER): Read This Before Placing a Bet](https://finnhub.io/api/news?id=01b4d67a17005e521c8364fd5fe12bff2aa3fe4c9ac1900b3d15a618efa0b212)**  
+*Yahoo · 9h前*  
+Based on the average brokerage recommendation (ABR), Teradyne (TER) should be added to one's portfolio. Wall Street analysts' overly optimistic recommendations …
+
 - **[Teradyne: The Selloff Leaves Room For Upside, But SoC Has To Reaccelerate](https://finnhub.io/api/news?id=65dc01ae309a78ebb13f4888a882e1f51bf6ac1d2800028593c3615876fa1f54)**  
-*SeekingAlpha · 9h前*  
+*SeekingAlpha · 19h前*  
 Analyst rates Teradyne a Buy with a $251 FY 2027 target implying 13% upside; a rebound hinges on SoC reacceleration and dual-vendor wins.
-
-- **[Semiconductor Equipment Stocks Face a Valuation Reset Despite Still-Strong Growth and Returns](https://finnhub.io/api/news?id=b1500f939bfe2b59d5f76c8c49b7e27838c344659b77437ccde169c7aeea015b)**  
-*ChartMill · 2d前*  
-Semiconductor equipment stocks are down sharply despite strong growth and high returns, creating a valuation-versus-technical disconnect worth watching.
-
-- **[S&P 500 Premarket Gainers on Nov. 27 Led by Technology and Semiconductor Stocks](https://finnhub.io/api/news?id=8c142413e577dbf403b2be407b869aae5dc7acca17e61db7254bd7d2825f35dd)**  
-*ChartMill · 2d前*  
-S&P 500 premarket gainers on Nov. 27 were led by technology and semiconductor stocks, including SNDK, COHR, LITE, STLD, BE, STX, WDC, LRCX, TER and MRVL.
 
 ---
 
@@ -48,7 +48,7 @@ S&P 500 premarket gainers on Nov. 27 were led by technology and semiconductor st
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-11-30 | 監控 | $222.96 | — | 自動更新 |
+| 2026-12-01 | 監控 | $236.60 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ S&P 500 premarket gainers on Nov. 27 were led by technology and semiconductor st
 - [TradingView](https://www.tradingview.com/chart/?symbol=TER)
 
 ---
-*由 morning_monitor.py 自動生成　2026-11-30 21:06 HKT*
+*由 morning_monitor.py 自動生成　2026-12-01 07:05 HKT*
