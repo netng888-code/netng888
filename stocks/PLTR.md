@@ -1,6 +1,6 @@
 # PLTR — Palantir
 
-> 最後更新：2026-11-30 07:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-11-30 21:07 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Palantir Went From Defense Contractor to AI Powerhouse. Here’s What Early Investors Made](https://finnhub.io/api/news?id=e7f8ed50b5ee701eccbb92e40ce92ef4350dd3e0ef8e65bc90079a683d6b20b0)**  
-*Yahoo · 4h前*  
-Palantir's revenue nearly doubled and its AI platform won over corporate America, yet some buyers from a year ago are trailing the market. Find out what five ye…
+- **[Billionaire Stanley Druckenmiller Sold Nvidia and Palantir Stock Earlier in the AI Boom. He Just Bought 1 of Them Back.](https://finnhub.io/api/news?id=8d94722ce68886bc1616af5552fb8da0c8011184dfc5a4e3dff8ffbf74af9928)**  
+*Yahoo · 3h前*  
+Nvidia and Palantir are leading players in the AI story.
 
-- **[Wall Street Week Ahead](https://finnhub.io/api/news?id=d91df327f23f12f841de3db801decb5f8d7abefd534bcaaf1b052dcab6ae112f)**  
-*SeekingAlpha · 16h前*  
-Investors watch Cyber Monday sales, Nvidia CEO Jensen Huangâs Washington appearances and a November jobs report economists expect to show 95K-100K new jobs.
+- **[The One Chart That Completely Changed How I'm Investing For 2027](https://finnhub.io/api/news?id=364c96ffb1b1cc8be8272590bcf115ecbb2207dbf7778342b1c483b368d17f39)**  
+*SeekingAlpha · 6h前*  
+Analyst sees a neglected sector potentially outperforming into 2027, with three areas to capture AI upside and hedge a possible bubble burst.
 
-- **[The Big Long? Michael Burry Closes Nasdaq-100 Short, Says His Portfolio Is Now Almost Entirely Long](https://finnhub.io/api/news?id=6f2c111af251459b472d174eeca63c017a35acd9add0c4abd4a5104e5b82ce02)**  
-*Yahoo · 1d前*  
-Michael Burry, the Scion Asset Management founder made famous by The Big Short, spent much of the past year placed against the AI trade. He has now closed most …
+- **[3 AI Stocks With Revenue Growth Over 32%](https://finnhub.io/api/news?id=6ef674cdb0dcb9da0656eafaa057458900f68bc85f418550dd6b5300b802a03e)**  
+*Yahoo · 7h前*  
+Tech shares have pushed Asian markets higher on the back of strong interest in artificial intelligence, which has sharpened investor focus on businesses that ca…
 
 ---
 
@@ -59,4 +59,4 @@ Michael Burry, the Scion Asset Management founder made famous by The Big Short, 
 - [TradingView](https://www.tradingview.com/chart/?symbol=PLTR)
 
 ---
-*由 morning_monitor.py 自動生成　2026-11-30 07:05 HKT*
+*由 morning_monitor.py 自動生成　2026-11-30 21:07 HKT*
