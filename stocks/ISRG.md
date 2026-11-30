@@ -1,6 +1,6 @@
 # ISRG — 直覺外科公司
 
-> 最後更新：2026-11-30 21:07 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-01 07:05 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$430.18** |
-| 今日變動 | ▲ $3.00　(+0.70%) |
+| 現價 | **$428.83** |
+| 今日變動 | ▼ $1.35　(-0.31%) |
 | 持倉數量 | 2 股 |
 | 平均成本 | $453.100 |
-| 未實現盈虧 | ▼ $46　(▼5.1%) |
+| 未實現盈虧 | ▼ $49　(▼5.4%) |
 
 ---
 
@@ -20,9 +20,9 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $416.92 | — |
-| Put Wall（支撐） | $400.00 | -7.0% |
-| Call Wall（阻力） | $450.00 | +4.6% |
+| Gamma Flip | $417.28 | — |
+| Put Wall（支撐） | $420.00 | -2.1% |
+| Call Wall（阻力） | $450.00 | +4.9% |
 
 **狀態：✅ 正Gamma區 🔵 中間地帶**
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[3 Low Debt Stocks That Look Built for Higher Interest Rates](https://finnhub.io/api/news?id=991b86064c192a0f3883d01e26503cd956e6faa3a9fedbad7e63f8b78ea52387)**  
-*Yahoo · 2d前*  
-Central banks are still talking tough on inflation, borrowing costs remain elevated, and investors are rethinking what “safe” really means. Higher rates can pun…
+- **[Philips Strengthens Digital Radiography Portfolio With SmartDiagnost](https://finnhub.io/api/news?id=2b9175a3b45297491b29d4f1ff2452f0d6c465fa9b3134e5d55ba41defee2179)**  
+*Yahoo · 7h前*  
+PHG expands its premium imaging portfolio with SmartDiagnost, targeting consistent image quality, streamlined radiology workflows and long-term reliability.
 
-- **[3 Stocks With Rising Earnings Estimates to Buy Before 2027](https://finnhub.io/api/news?id=d70256482db5714345f41b5e97c75a23052fe516d828cb2b6a8bee760e2ab904)**  
-*Yahoo · 2d前*  
-Three stocks across energy, banking and healthcare are seeing rising earnings estimates, backed by strong results and growth opportunities heading into 2027.
+- **[Ken Fisher and 7 Other Big Funds Sold Becton, Dickinson and Last Quarter, While 8 Bought. Who’s Right?](https://finnhub.io/api/news?id=e73201afec8c8042fc43d720d1818b118cb4e2ef2449b11cb4aa3bc33cf3a6e2)**  
+*Yahoo · 8h前*  
+Key TakeawaysEight big funds sold Becton, Dickinson and Company stock in the quarter ended Sept. 30 and eight bought it, with Ken Fisher’s Fisher Investments am…
 
-- **[Here's Why You Should Retain WAT Stock in Your Portfolio for Now](https://finnhub.io/api/news?id=71776d54761d1cee317d3dfb3eef281ff3ba6af7c139c048ac43b8c3b77f5ca6)**  
-*Yahoo · 2d前*  
-WAT's strong legacy growth, AI-driven laboratory adoption and expanding proteomics opportunities support its prospects despite slower recovery in BD businesses.
+- **[Is Intuitive Surgical (ISRG) a Buy as Wall Street Analysts Look Optimistic?](https://finnhub.io/api/news?id=44a831956f8ba751f7da6dba1d858238e9b9faf1bad0a362b07a8b297a386275)**  
+*Yahoo · 9h前*  
+The average brokerage recommendation (ABR) for Intuitive Surgical (ISRG) is equivalent to a Buy. The overly optimistic recommendations of Wall Street analysts m…
 
 ---
 
@@ -48,7 +48,7 @@ WAT's strong legacy growth, AI-driven laboratory adoption and expanding proteomi
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-11-30 | 監控 | $430.18 | — | 自動更新 |
+| 2026-12-01 | 監控 | $428.83 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ WAT's strong legacy growth, AI-driven laboratory adoption and expanding proteomi
 - [TradingView](https://www.tradingview.com/chart/?symbol=ISRG)
 
 ---
-*由 morning_monitor.py 自動生成　2026-11-30 21:07 HKT*
+*由 morning_monitor.py 自動生成　2026-12-01 07:05 HKT*
