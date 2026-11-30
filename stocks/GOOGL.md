@@ -1,6 +1,6 @@
 # GOOGL — 谷歌-A
 
-> 最後更新：2026-11-30 07:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-11-30 21:06 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[What Amazon Is Really Buying in Its Decart Deal](https://finnhub.io/api/news?id=77c7ab3b61dd97a5e334c02f410a538602fb62ad142f06efc362e746c3b23cb5)**  
-*Yahoo · 1h前*  
-Decart is best known for AI video, but Amazon wanted its chip software. Here is why that could matter for Trainium.
+- **[Warren Buffett’s $10 Billion Mistake Is a Lesson Today’s AI Investors Should Remember](https://finnhub.io/api/news?id=b8076c5ebdaa1afd28ce22c7be0ddd8e33ea040a36e68b785c44a63a256a2b2a)**  
+*Yahoo · 0h前*  
+Buffett bought a wonderful business and still lost nearly a fortune on it. His own explanation of the error exposes a trap that could catch investors piling int…
 
-- **[3 Reasons to Buy and Hold Alphabet Stock Right Now](https://finnhub.io/api/news?id=46bc9523aa8770e8a7fee3757246d6b0b4c6367e0454735a6465bfccd6a564c0)**  
+- **[Everyone is looking at Elon wrong](https://finnhub.io/api/news?id=81cfb14d667e6885ea4e47ff2ed6b63e50dc12bcb7ae0b989478e2fee84214de)**  
 *Yahoo · 1h前*  
-The share price is down, but many of the tech giant's business segments are going strong.
+Elon Musk's companies just had their best month yet: SpaceX's biggest quarter ever, a Starship caught out of the air and Tesla's FSD v15. Host Ejaaz Ahamadeen a…
 
-- **[Apple, Microsoft, and Google share their best Cyber Monday deals](https://finnhub.io/api/news?id=807ad3f34e1d415a9d067253476af045f3b460c4a3c44b8c11b8d7f681a10736)**  
-*Yahoo · 3h前*  
-The three technology giants very rarely offer sales in their own stores.
+- **[Amazon stock climbs as AWS takes on Microsoft and Google at work](https://finnhub.io/api/news?id=663d85bf015e65b9e3cb0b575b6a6555907e4f16ae492facfd85450af68d6ab9)**  
+*Yahoo · 1h前*  
+Amazon AI office tools are coming and the first preview lands in December
 
 ---
 
@@ -59,4 +59,4 @@ The three technology giants very rarely offer sales in their own stores.
 - [TradingView](https://www.tradingview.com/chart/?symbol=GOOGL)
 
 ---
-*由 morning_monitor.py 自動生成　2026-11-30 07:05 HKT*
+*由 morning_monitor.py 自動生成　2026-11-30 21:06 HKT*
