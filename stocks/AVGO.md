@@ -1,6 +1,6 @@
 # AVGO — 博通
 
-> 最後更新：2026-11-30 21:06 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-01 07:05 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$312.34** |
-| 今日變動 | ▲ $11.48　(+3.82%) |
+| 現價 | **$324.30** |
+| 今日變動 | ▲ $11.96　(+3.83%) |
 | 持倉數量 | 10 股 |
 | 平均成本 | $378.602 |
-| 未實現盈虧 | ▼ $663　(▼17.5%) |
+| 未實現盈虧 | ▼ $543　(▼14.3%) |
 
 ---
 
@@ -20,9 +20,9 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $338.46 | — |
-| Put Wall（支撐） | $300.00 | -4.0% |
-| Call Wall（阻力） | $350.00 | +12.1% |
+| Gamma Flip | $328.55 | — |
+| Put Wall（支撐） | $300.00 | -7.5% |
+| Call Wall（阻力） | $350.00 | +7.9% |
 
 **狀態：⚠️ 負Gamma區 🔵 中間地帶**
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Morgan Stanley just picked this AI chip stock over Nvidia as its new Top Pick](https://finnhub.io/api/news?id=56a7a6ec91feb153498851ab936d6d4e274a212c9f9ddaa3aeda5dfbc85edbf3)**  
+- **[Broadcom Replaces Nvidia as Morgan Stanley’s Top Chip Pick, Sees 61.7% Upside](https://finnhub.io/api/news?id=d2ff601ef26edb33336a0a49ed2025b7d420dfe55a77618579203b3ca9ca0346)**  
 *Yahoo · 1h前*  
-Investing.com -- In a note to clients on Monday, Morgan Stanley analyst Joseph Moore named Broadcom as the bank’s new Top Pick in semiconductors, replacing Nvid…
+Morgan Stanley has named Broadcom (AVGO) its new Top Pick in the chip sector, replacing Nvidia (NVDA). Analyst Joseph Moore set a $505 price target on Broadcom,…
 
-- **[This Week In AI Chips - AI Revolutionizes Fashion Logistics With NVIDIA-Powered Robotics](https://finnhub.io/api/news?id=c70af2eaede513e75cb8b57f46851dc194014d86b1609702b61ebe248be75571)**  
+- **[What Does Broadcom (AVGO) Becoming Morgan Stanley’s Top Chip Pick Signal?](https://finnhub.io/api/news?id=750f6a63fb61281678af558e1e818e529b5c9cac363ccc96f92255885a581cc8)**  
 *Yahoo · 1h前*  
-Sereact, MS Direct, and BESTSECRET have commenced live operations for an AI-driven dual-arm returns handling program at MS Direct’s facility in St. Gallen, Swit…
+Broadcom (NasdaqGS:AVGO) was named Morgan Stanley's top semiconductor pick, replacing Nvidia, in a new report released this week. The shift comes as memory chip…
 
-- **[Broadcom: The AI Chip Opportunity Wall Street May Be Underestimating](https://finnhub.io/api/news?id=6c396fdfae888324cde5701659d4b838df24b7aded0609ab71fba068f2a0e891)**  
-*Yahoo · 1h前*  
-The Market Is Missing What Comes Next in Custom AI Chips
+- **[5 Stocks That Will Make You Rich in 10 Years](https://finnhub.io/api/news?id=c98f9191549148dba9de42e7a7e6305c7741e8597e3300c92bdf6a9f598191c1)**  
+*Yahoo · 2h前*  
+The advice from a number of Wall Street’s most prominent investment strategists lately has been pretty much the same: don’t let the short-term market noise get …
 
 ---
 
@@ -48,7 +48,7 @@ The Market Is Missing What Comes Next in Custom AI Chips
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-11-30 | 監控 | $312.34 | — | 自動更新 |
+| 2026-12-01 | 監控 | $324.30 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ The Market Is Missing What Comes Next in Custom AI Chips
 - [TradingView](https://www.tradingview.com/chart/?symbol=AVGO)
 
 ---
-*由 morning_monitor.py 自動生成　2026-11-30 21:06 HKT*
+*由 morning_monitor.py 自動生成　2026-12-01 07:05 HKT*
