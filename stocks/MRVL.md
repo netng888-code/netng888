@@ -1,6 +1,6 @@
 # MRVL — 邁威爾科技
 
-> 最後更新：2026-11-30 21:06 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-01 07:05 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$140.54** |
-| 今日變動 | ▲ $9.61　(+7.34%) |
+| 現價 | **$144.93** |
+| 今日變動 | ▲ $4.39　(+3.12%) |
 | 持倉數量 | 10 股 |
 | 平均成本 | $223.912 |
-| 未實現盈虧 | ▼ $834　(▼37.2%) |
+| 未實現盈虧 | ▼ $790　(▼35.3%) |
 
 ---
 
@@ -20,27 +20,27 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $207.83 | — |
-| Put Wall（支撐） | $140.00 | -0.4% |
-| Call Wall（阻力） | $150.00 | +6.7% |
+| Gamma Flip | $205.17 | — |
+| Put Wall（支撐） | $140.00 | -3.4% |
+| Call Wall（阻力） | $150.00 | +3.5% |
 
-**狀態：⚠️ 負Gamma區 🟢 逼近Put牆支撐**
+**狀態：⚠️ 負Gamma區 🔵 中間地帶**
 
 ---
 
 ## 📰 最新新聞
 
-- **[Broadcom: The AI Chip Opportunity Wall Street May Be Underestimating](https://finnhub.io/api/news?id=6c396fdfae888324cde5701659d4b838df24b7aded0609ab71fba068f2a0e891)**  
+- **[3 Growth Stocks To Own In November 2026](https://finnhub.io/api/news?id=af5ec63c2be871e2f43a30f05d87338d1d4764e7b858dbda7adfa7e17a9a965d)**  
 *Yahoo · 1h前*  
-The Market Is Missing What Comes Next in Custom AI Chips
+AI related stocks have driven a powerful rally that helped Wall Street recover from its toughest November since 2008, putting fast growing, financially solid co…
 
-- **[Five things to watch in markets in the week ahead](https://finnhub.io/api/news?id=9170d71ea12b778b953df5027c098acd7b6e82ceecb7339265ce4c1a33c28e3e)**  
+- **[Key earnings reports to watch: AI chips, enterprise software and consumer health](https://finnhub.io/api/news?id=a72353862067b34032e805a9b6b7efaeedb369afd72f3214abd4a0fbeff299d7)**  
 *Yahoo · 2h前*  
-Investing.com - Traders will be busy as they return from a holiday-truncated week. Nvidia CEO Jensen Huang will meet with lawmakers, while a flood of data will …
+Investing.com -- The calendar is light on mega-caps but heavy on read-throughs. We get AI infrastructure on Tuesday, enterprise software on Wednesday and a cons…
 
-- **[Nasdaq Futures Rise As Tech Stocks Extend Gains — NVDA, SKHY, MRVL, SNDK In Focus](https://finnhub.io/api/news?id=ba24c9c7d8da0a3eb413763c4c47ca390ce3ff053b984590745ff22e8f286b7b)**  
-*Yahoo · 2h前*  
-Wall Street enters the new week after a broad rally, with investors eyeing Nvidia CEO Jensen Huang’s Senate testimony.
+- **[Is Jensen Huang's week in Washington a clearing event?](https://finnhub.io/api/news?id=bda2ff0cf61ebaf418c5e484fbbc073fc2e465355e4e7f5849ba0d703421da3e)**  
+*Yahoo · 4h前*  
+Market Hang previews Jensen Huang's testimony before Congress and debates whether a 6-12 month overhang on Nvidia opens the door for AMD, Amazon's chips, and Hu…
 
 ---
 
@@ -48,7 +48,7 @@ Wall Street enters the new week after a broad rally, with investors eyeing Nvidi
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-11-30 | 監控 | $140.54 | — | 自動更新 |
+| 2026-12-01 | 監控 | $144.93 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ Wall Street enters the new week after a broad rally, with investors eyeing Nvidi
 - [TradingView](https://www.tradingview.com/chart/?symbol=MRVL)
 
 ---
-*由 morning_monitor.py 自動生成　2026-11-30 21:06 HKT*
+*由 morning_monitor.py 自動生成　2026-12-01 07:05 HKT*
