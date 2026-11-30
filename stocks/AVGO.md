@@ -1,6 +1,6 @@
 # AVGO — 博通
 
-> 最後更新：2026-11-30 07:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-11-30 21:06 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[One Eli Lilly Drug Is “Outselling the Top AI Lab on the Planet.” And It Actually Makes Money](https://finnhub.io/api/news?id=48230b433e6c95e2fac31953606768423bfcf68ba2c4748e864e456c1320f753)**  
-*Yahoo · 4h前*  
-Key TakeawaysPeter Diamandis says Eli Lilly’s tirzepatide sold $44 billion in 2026’s first nine months, more than Anthropic’s $33. 2 billion.
+- **[Morgan Stanley just picked this AI chip stock over Nvidia as its new Top Pick](https://finnhub.io/api/news?id=56a7a6ec91feb153498851ab936d6d4e274a212c9f9ddaa3aeda5dfbc85edbf3)**  
+*Yahoo · 1h前*  
+Investing.com -- In a note to clients on Monday, Morgan Stanley analyst Joseph Moore named Broadcom as the bank’s new Top Pick in semiconductors, replacing Nvid…
 
-- **[Alphabet Just Shared Bad News For Broadcom Investors. Here’s Why I’m Not Selling.](https://finnhub.io/api/news?id=d7dde3595cdd405e9125045f5e3bdb15c3f9e8d494faf5d983054bc0d14a2c6a)**  
-*Yahoo · 4h前*  
-Alphabet is reportedly cutting orders of its Broadcom chips, but it's not as bad as it looks.
+- **[This Week In AI Chips - AI Revolutionizes Fashion Logistics With NVIDIA-Powered Robotics](https://finnhub.io/api/news?id=c70af2eaede513e75cb8b57f46851dc194014d86b1609702b61ebe248be75571)**  
+*Yahoo · 1h前*  
+Sereact, MS Direct, and BESTSECRET have commenced live operations for an AI-driven dual-arm returns handling program at MS Direct’s facility in St. Gallen, Swit…
 
-- **[Broadcom Is the Real Winner as TPUs Beat Nvidia on Performance per Dollar](https://finnhub.io/api/news?id=47a12b1f8fc402cad8ad5397f8b857956b35eed6b60367730ed85c65efc9ebd6)**  
-*Yahoo · 5h前*  
-Key TakeawaysTPUs from Alphabet’s Google and Amazon’s Trainium chips delivered 1. 2x to 2.
+- **[Broadcom: The AI Chip Opportunity Wall Street May Be Underestimating](https://finnhub.io/api/news?id=6c396fdfae888324cde5701659d4b838df24b7aded0609ab71fba068f2a0e891)**  
+*Yahoo · 1h前*  
+The Market Is Missing What Comes Next in Custom AI Chips
 
 ---
 
@@ -59,4 +59,4 @@ Key TakeawaysTPUs from Alphabet’s Google and Amazon’s Trainium chips deliver
 - [TradingView](https://www.tradingview.com/chart/?symbol=AVGO)
 
 ---
-*由 morning_monitor.py 自動生成　2026-11-30 07:05 HKT*
+*由 morning_monitor.py 自動生成　2026-11-30 21:06 HKT*
