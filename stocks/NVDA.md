@@ -1,6 +1,6 @@
 # NVDA — 英偉達
 
-> 最後更新：2026-11-30 21:06 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-01 07:05 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$150.49** |
-| 今日變動 | ▲ $1.19　(+0.80%) |
+| 現價 | **$152.55** |
+| 今日變動 | ▲ $2.06　(+1.37%) |
 | 持倉數量 | 30 股 |
 | 平均成本 | $176.042 |
-| 未實現盈虧 | ▼ $767　(▼14.5%) |
+| 未實現盈虧 | ▼ $705　(▼13.3%) |
 
 ---
 
@@ -20,27 +20,27 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $156.41 | — |
-| Put Wall（支撐） | $150.00 | -0.3% |
-| Call Wall（阻力） | $200.00 | +32.9% |
+| Gamma Flip | $153.19 | — |
+| Put Wall（支撐） | $150.00 | -1.7% |
+| Call Wall（阻力） | $170.00 | +11.4% |
 
-**狀態：⚠️ 負Gamma區 🟢 逼近Put牆支撐**
+**狀態：⚠️ 負Gamma區 🔵 中間地帶**
 
 ---
 
 ## 📰 最新新聞
 
-- **[Nebius, CoreWeave Risk Nasdaq-100 Removal After AI Selloff](https://finnhub.io/api/news?id=62d9725b80ae5c4f2e6a5e1a7a135d8e354f15fa3680082a19a448485de6e05c)**  
+- **[NVIDIA (NVDA) Is Expanding Its Buyback Program as AI Spending Drives Revenue Growth](https://finnhub.io/api/news?id=de89546928ab6a23e9d80194d5008417acf1262f196175a23b72e622f44985ca)**  
 *Yahoo · 1h前*  
-Both AI cloud providers traded higher Monday ahead of a key market capitalization cutoff for the Nasdaq-100's annual reconstitution.
+TCW Funds, an investment management firm, published its third-quarter 2026 investor letter for the “TCW Durable Growth ETF (GRW)”. A copy of the letter can be d…
 
-- **[YieldMax® ETFs Announces Distributions on MSST, NVIT, and TEST](https://finnhub.io/api/news?id=9f14346331ef4d962e0c25d7d281695e1b00ff052e0265ae69b9839368ae959b)**  
+- **[Point72 Makes a Big Bet as NVIDIA (NVDA) Continues to Benefit from Strong AI Demand](https://finnhub.io/api/news?id=907e4c313e4a2d506515e6e0079b59b4b4df4d10d5a0c7f27541cbfea97217c8)**  
 *Yahoo · 1h前*  
-CHICAGO and MILWAUKEE and NEW YORK, Nov. 30, 2026 (GLOBE NEWSWIRE) -- YieldMax® today announced distributions for the YieldMax® Performance & Distribution Targe…
+We just published our list of Billionaire Steve Cohen’s 10 Biggest New Buys for 2027 and NVIDIA Corporation (NASDAQ:NVDA) ranked 6th on this list. Steve Cohen’s…
 
-- **[Jensen Huang Returns to Nvidia and the Stock Jumps 32%. Here's Why I'm Still Not Buying.](https://finnhub.io/api/news?id=d0681190e8dfe03740f35912b6d2628862b2d564a4a3ae214117e9bbfa8b5696)**  
+- **[Broadcom Replaces Nvidia as Morgan Stanley’s Top Chip Pick, Sees 61.7% Upside](https://finnhub.io/api/news?id=d2ff601ef26edb33336a0a49ed2025b7d420dfe55a77618579203b3ca9ca0346)**  
 *Yahoo · 1h前*  
-There's a lot of uncertainty with Huang's return.
+Morgan Stanley has named Broadcom (AVGO) its new Top Pick in the chip sector, replacing Nvidia (NVDA). Analyst Joseph Moore set a $505 price target on Broadcom,…
 
 ---
 
@@ -48,7 +48,7 @@ There's a lot of uncertainty with Huang's return.
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-11-30 | 監控 | $150.49 | — | 自動更新 |
+| 2026-12-01 | 監控 | $152.55 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ There's a lot of uncertainty with Huang's return.
 - [TradingView](https://www.tradingview.com/chart/?symbol=NVDA)
 
 ---
-*由 morning_monitor.py 自動生成　2026-11-30 21:06 HKT*
+*由 morning_monitor.py 自動生成　2026-12-01 07:05 HKT*
