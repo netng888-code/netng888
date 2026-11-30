@@ -1,6 +1,6 @@
 # MRVL — 邁威爾科技
 
-> 最後更新：2026-11-30 07:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-11-30 21:06 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Marvell’s Worst November Since 2000 Is Lumentum’s Problem. Here’s the Number That Matters](https://finnhub.io/api/news?id=a6b58f954b6ea156747d48f8ec8fb408b8d73260cc20ee53f1039fbe43a0c346)**  
-*Yahoo · 10h前*  
-Key TakeawaysMarvell stock has fallen 28% in November, on pace for its worst November since 2000, ahead of its Dec. 1 earnings report.
+- **[Broadcom: The AI Chip Opportunity Wall Street May Be Underestimating](https://finnhub.io/api/news?id=6c396fdfae888324cde5701659d4b838df24b7aded0609ab71fba068f2a0e891)**  
+*Yahoo · 1h前*  
+The Market Is Missing What Comes Next in Custom AI Chips
 
-- **[Salesforce Could Swing By $17.3 Billion After Earnings](https://finnhub.io/api/news?id=786ed0850bc5d6d70ac1c8b30f3e5162f1ee5868af2f88ebd931caa68423bcea)**  
-*Benzinga · 12h前*  
-Nine stocks facing major earnings volatility, led by Credo Technology&#39;s 22.04% implied move. See options market expectations and billions at stake.
+- **[Five things to watch in markets in the week ahead](https://finnhub.io/api/news?id=9170d71ea12b778b953df5027c098acd7b6e82ceecb7339265ce4c1a33c28e3e)**  
+*Yahoo · 2h前*  
+Investing.com - Traders will be busy as they return from a holiday-truncated week. Nvidia CEO Jensen Huang will meet with lawmakers, while a flood of data will …
 
-- **[What To Expect In Markets This Week: MRVL, OKTA, MDB, CRM, AI Earnings, Jobs Report And More](https://finnhub.io/api/news?id=5c61df9a1c20245560446eba0672dec46501ad604bba4585b30e673856c30f56)**  
-*Yahoo · 14h前*  
-The week brings results from several closely watched companies across technology, retail and crypto-related sectors, alongside updates on U.S. economic growth a…
+- **[Nasdaq Futures Rise As Tech Stocks Extend Gains — NVDA, SKHY, MRVL, SNDK In Focus](https://finnhub.io/api/news?id=ba24c9c7d8da0a3eb413763c4c47ca390ce3ff053b984590745ff22e8f286b7b)**  
+*Yahoo · 2h前*  
+Wall Street enters the new week after a broad rally, with investors eyeing Nvidia CEO Jensen Huang’s Senate testimony.
 
 ---
 
@@ -59,4 +59,4 @@ The week brings results from several closely watched companies across technology
 - [TradingView](https://www.tradingview.com/chart/?symbol=MRVL)
 
 ---
-*由 morning_monitor.py 自動生成　2026-11-30 07:05 HKT*
+*由 morning_monitor.py 自動生成　2026-11-30 21:06 HKT*
