@@ -1,6 +1,6 @@
 # ISRG — 直覺外科公司
 
-> 最後更新：2026-11-30 07:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-11-30 21:07 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -31,7 +31,7 @@
 ## 📰 最新新聞
 
 - **[3 Low Debt Stocks That Look Built for Higher Interest Rates](https://finnhub.io/api/news?id=991b86064c192a0f3883d01e26503cd956e6faa3a9fedbad7e63f8b78ea52387)**  
-*Yahoo · 1d前*  
+*Yahoo · 2d前*  
 Central banks are still talking tough on inflation, borrowing costs remain elevated, and investors are rethinking what “safe” really means. Higher rates can pun…
 
 - **[3 Stocks With Rising Earnings Estimates to Buy Before 2027](https://finnhub.io/api/news?id=d70256482db5714345f41b5e97c75a23052fe516d828cb2b6a8bee760e2ab904)**  
@@ -59,4 +59,4 @@ WAT's strong legacy growth, AI-driven laboratory adoption and expanding proteomi
 - [TradingView](https://www.tradingview.com/chart/?symbol=ISRG)
 
 ---
-*由 morning_monitor.py 自動生成　2026-11-30 07:05 HKT*
+*由 morning_monitor.py 自動生成　2026-11-30 21:07 HKT*
