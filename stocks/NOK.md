@@ -1,6 +1,6 @@
 # NOK — 諾基亞
 
-> 最後更新：2026-11-30 21:06 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-01 07:05 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$7.58** |
-| 今日變動 | ▲ $0.28　(+3.84%) |
+| 現價 | **$7.91** |
+| 今日變動 | ▲ $0.33　(+4.35%) |
 | 持倉數量 | 200 股 |
 | 平均成本 | $12.458 |
-| 未實現盈虧 | ▼ $976　(▼39.2%) |
+| 未實現盈虧 | ▼ $910　(▼36.5%) |
 
 ---
 
@@ -20,9 +20,9 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $8.75 | — |
-| Put Wall（支撐） | $7.00 | -7.7% |
-| Call Wall（阻力） | $10.00 | +31.9% |
+| Gamma Flip | $8.73 | — |
+| Put Wall（支撐） | $7.00 | -11.5% |
+| Call Wall（阻力） | $10.00 | +26.4% |
 
 **狀態：⚠️ 負Gamma區 🔵 中間地帶**
 
@@ -30,13 +30,9 @@
 
 ## 📰 最新新聞
 
-- **[Network Hardware - Global Strategic Business Report 2026: Capitalize on the $33.1 Billion Revenue Surge to 2032 with Benchmarks on Cisco, Huawei, HPE, Nokia, and Ericsson](https://finnhub.io/api/news?id=5386797105034049dfe8a12ee27d36d3b1360c285f6020c12e77c44f1c30bb51)**  
-*Yahoo · 2d前*  
-Dublin, Nov. 27, 2026 (GLOBE NEWSWIRE) -- "Network Hardware - Global Strategic Business Report 2026" has been added to ResearchAndMarkets.com's offering. The gl…
-
-- **[Cisco Short Interest Rises After Q1 2027 Results](https://finnhub.io/api/news?id=76c8f074ad3491064ea9410efefe8984b06dfbd0811cd18dfde8bc4139896b38)**  
-*Benzinga · 3d前*  
-Cisco Systems Inc. (NASDAQ:CSCO) short sellers added to their positions in the latest reporting period.Short interest rose 8.51% to 66.20 million shares as of t…
+- **[Nokia and Utility Connect agree multi-year deal to  modernize the Netherlands critical networks  on 450 MHz band](https://finnhub.io/api/news?id=abc84df06ab5b06788505a1d2f4bebba38b2d6d2de78ad915683fd764fbc9d51)**  
+*Yahoo · 15h前*  
+Press Release Nokia and Utility Connect agree multi-year deal to modernize the Netherlands critical networks on 450 MHz band 30 November 2026 Long-term agreemen…
 
 ---
 
@@ -44,7 +40,7 @@ Cisco Systems Inc. (NASDAQ:CSCO) short sellers added to their positions in the l
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-11-30 | 監控 | $7.58 | — | 自動更新 |
+| 2026-12-01 | 監控 | $7.91 | — | 自動更新 |
 
 ---
 
@@ -55,4 +51,4 @@ Cisco Systems Inc. (NASDAQ:CSCO) short sellers added to their positions in the l
 - [TradingView](https://www.tradingview.com/chart/?symbol=NOK)
 
 ---
-*由 morning_monitor.py 自動生成　2026-11-30 21:06 HKT*
+*由 morning_monitor.py 自動生成　2026-12-01 07:05 HKT*
