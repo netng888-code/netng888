@@ -1,6 +1,6 @@
 # INTC — 英特爾 Intel
 
-> 最後更新：2026-11-30 07:06 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-01 07:05 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$57.40** |
-| 今日變動 | ▲ $2.93　(+5.38%) |
+| 現價 | **$59.20** |
+| 今日變動 | ▲ $1.80　(+3.14%) |
 | 持倉數量 | 10 股 |
 | 平均成本 | $107.000 |
-| 未實現盈虧 | ▼ $496　(▼46.4%) |
+| 未實現盈虧 | ▼ $478　(▼44.7%) |
 
 ---
 
@@ -20,27 +20,27 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $59.95 | — |
-| Put Wall（支撐） | $50.00 | -12.9% |
-| Call Wall（阻力） | $70.00 | +22.0% |
+| Gamma Flip | $58.52 | — |
+| Put Wall（支撐） | $55.00 | -7.1% |
+| Call Wall（阻力） | $60.00 | +1.4% |
 
-**狀態：⚠️ 負Gamma區 🔵 中間地帶**
+**狀態：✅ 正Gamma區 🔴 逼近Call牆**
 
 ---
 
 ## 📰 最新新聞
 
-- **[Which strategies performed best and worst in Q3 2026?](https://finnhub.io/api/news?id=2aa7de3fe0a12a8a9688c597148932e761fdd4a468acb0b608ff5eb56e1da871)**  
-*Yahoo · 3h前*  
-Investing.com - Hedge funds expanded their technology allocations in the third quarter, yet remain deeply underweight the sector relative to the S&P 500 as top …
+- **[Billionaire George Soros’ Fund Grew Its Intel Stake 2,730% to $340 Million, Making It the Top Holding](https://finnhub.io/api/news?id=eba7b821353a990c09e1ef2c1f3eace6f631c3df8c9aa7f83461ad6d7012cb8f)**  
+*Yahoo · 1h前*  
+Soros Fund Management made a huge quarter-end bet on a chipmaker in turnaround, then the stock tumbled. Before you copy a billionaire's top pick with your retir…
 
-- **[Billionaire Steve Cohen’s Point72 Grew Its Microsoft Stake From 31,522 Shares to 2.06 Million](https://finnhub.io/api/news?id=dd0d8093c151a8ea16995fc842151242cf1b18a859417d747ac1eb372b983d38)**  
+- **[5 Best Stocks to Buy for 2027 According to Jim Simons’ Renaissance](https://finnhub.io/api/news?id=de5689bf381802632b6ff13f2b4622666a27de6c0b776582932170d2248f23e4)**  
+*Yahoo · 1h前*  
+Jim Simons proved that a computer could beat Wall Street. A mathematician and former codebreaker, he founded Renaissance Technologies in 1982 and replaced human…
+
+- **[How Risky Is Intel Stock If The Market Turns?](https://finnhub.io/api/news?id=027e2f49728097f4c8b1c68b36bc96a366026032a04cb86fa18a32a37de813ea)**  
 *Yahoo · 4h前*  
-Point72 piled into Microsoft last quarter, yet the move barely registers inside its enormous portfolio. What does a multi-manager giant know about sizing a big …
-
-- **[Microsoft CEO Satya Nadella Says Jensen Huang Is a Unique Talent, but Founders Are ‘Not Gods’](https://finnhub.io/api/news?id=bf995cb5f6dd1429f8d690d339f2aaac33d83eb46a49a60a6419a945e1304421)**  
-*Yahoo · 6h前*  
-Satya Nadella has a blunt test for any legendary founder, and NVIDIA just took it while Jensen Huang was away. Microsoft also happens to be spreading its chip s…
+Today's big story: Will The Nasdaq Jump Before Dec 31.
 
 ---
 
@@ -48,7 +48,7 @@ Satya Nadella has a blunt test for any legendary founder, and NVIDIA just took i
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-11-30 | 監控 | $57.40 | — | 自動更新 |
+| 2026-12-01 | 監控 | $59.20 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ Satya Nadella has a blunt test for any legendary founder, and NVIDIA just took i
 - [TradingView](https://www.tradingview.com/chart/?symbol=INTC)
 
 ---
-*由 morning_monitor.py 自動生成　2026-11-30 07:06 HKT*
+*由 morning_monitor.py 自動生成　2026-12-01 07:05 HKT*
