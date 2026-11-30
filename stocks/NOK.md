@@ -1,6 +1,6 @@
 # NOK — 諾基亞
 
-> 最後更新：2026-11-30 07:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-11-30 21:06 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -35,7 +35,7 @@
 Dublin, Nov. 27, 2026 (GLOBE NEWSWIRE) -- "Network Hardware - Global Strategic Business Report 2026" has been added to ResearchAndMarkets.com's offering. The gl…
 
 - **[Cisco Short Interest Rises After Q1 2027 Results](https://finnhub.io/api/news?id=76c8f074ad3491064ea9410efefe8984b06dfbd0811cd18dfde8bc4139896b38)**  
-*Benzinga · 2d前*  
+*Benzinga · 3d前*  
 Cisco Systems Inc. (NASDAQ:CSCO) short sellers added to their positions in the latest reporting period.Short interest rose 8.51% to 66.20 million shares as of t…
 
 ---
@@ -55,4 +55,4 @@ Cisco Systems Inc. (NASDAQ:CSCO) short sellers added to their positions in the l
 - [TradingView](https://www.tradingview.com/chart/?symbol=NOK)
 
 ---
-*由 morning_monitor.py 自動生成　2026-11-30 07:05 HKT*
+*由 morning_monitor.py 自動生成　2026-11-30 21:06 HKT*
