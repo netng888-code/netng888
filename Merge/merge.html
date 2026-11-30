@@ -1,1 +1,470 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-HK">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSV / Excel 合併工具</title>
+<style>
+:root{--bg:#eceff3;--panel:#fff;--ink:#1c2630;--mute:#5d6b79;--line:#d3dae1;--acc:#14697f;--acc2:#0e4f5f;--soft:#e3f1f5;--warn:#a8481f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 "Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif}
+header{padding:22px 28px 6px}
+h1{margin:0;font-size:22px;font-weight:700;letter-spacing:.02em}
+header p{margin:4px 0 0;color:var(--mute);font-size:14px}
+#libwarn{display:none;margin:10px 28px 0;padding:10px 14px;background:#fbeee6;border:1px solid #e5b9a1;border-radius:4px;color:#7d3414;font-size:14px}
+main{display:grid;grid-template-columns:400px 1fr;gap:18px;padding:16px 28px 32px;align-items:start}
+@media(max-width:920px){main{grid-template-columns:1fr}}
+section{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:16px;min-width:0}
+h2{margin:0 0 12px;font-size:16px;font-weight:700}
+#drop{border:2px dashed #9fb1be;border-radius:6px;padding:26px 14px;text-align:center;cursor:pointer;transition:background .12s,border-color .12s}
+#drop:hover,#drop.over{background:var(--soft);border-color:var(--acc)}
+#drop strong{display:block;font-size:17px}
+#drop span{color:var(--mute);font-size:13px}
+:focus-visible{outline:3px solid #f2b134;outline-offset:2px}
+ul{list-style:none;margin:12px 0 0;padding:0}
+li{display:flex;align-items:flex-start;gap:8px;padding:8px;border:1px solid var(--line);border-radius:4px;margin-bottom:6px;background:#fafbfc}
+li.dragging{opacity:.4}
+li.target{border-color:var(--acc);box-shadow:0 -3px 0 var(--acc)}
+.grip{color:#9aa8b4;user-select:none;font-size:18px;line-height:1.4;cursor:grab;padding:0 2px}
+.fi{flex:1;min-width:0}
+.fn{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.fm{color:var(--mute);font-size:12.5px}
+.fm.err{color:var(--warn)}
+.tag{display:inline-block;font-size:11.5px;padding:0 6px;border-radius:3px;background:var(--soft);color:var(--acc2);margin-right:6px}
+.tag.x{background:#e6f3e4;color:#2c6a25}
+select.ss{margin-top:5px;width:100%;font-size:13px;padding:4px 6px}
+.rm{border:0;background:none;color:var(--mute);font-size:18px;cursor:pointer;padding:2px 6px;border-radius:3px}
+.rm:hover{color:var(--warn);background:#f6e6de}
+.empty{color:var(--mute);font-size:13.5px;margin:12px 0 0}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+button.b{font:inherit;font-size:14px;padding:7px 14px;border-radius:4px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+button.b:hover{background:#f1f4f7}
+button.p{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:600;font-size:15px;padding:9px 20px}
+button.p:hover{background:var(--acc2)}
+button:disabled{opacity:.45;cursor:not-allowed}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px 22px}
+label{display:flex;align-items:center;gap:8px;font-size:14px}
+label.sel{flex-direction:column;align-items:stretch;gap:3px}
+select{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:4px;background:#fff}
+input[type=checkbox]{width:17px;height:17px;accent-color:var(--acc)}
+.stats{display:flex;gap:22px;flex-wrap:wrap;margin:16px 0 10px}
+.stats div{font-size:13px;color:var(--mute)}
+.stats b{display:block;font-size:22px;color:var(--ink);font-variant-numeric:tabular-nums}
+#tabs{display:flex;gap:4px;flex-wrap:wrap;margin-bottom:6px}
+#tabs button{font:inherit;font-size:13px;padding:3px 10px;border:1px solid var(--line);border-radius:3px;background:#fff;cursor:pointer}
+#tabs button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff}
+.wrap{overflow:auto;max-height:380px;border:1px solid var(--line);border-radius:4px}
+table{border-collapse:collapse;font-size:13px;white-space:nowrap}
+th,td{padding:5px 10px;border-bottom:1px solid #e8edf1;text-align:left}
+th{position:sticky;top:0;background:#e7edf2;font-weight:700;z-index:1}
+tr:nth-child(even) td{background:#f9fbfc}
+td.n,th.n{color:var(--mute);background:#f1f4f7;text-align:right;position:sticky;left:0}
+#msg{margin-top:10px;font-size:13.5px;color:var(--warn);min-height:20px}
+.note{color:var(--mute);font-size:12.5px;margin-top:8px}
+</style>
+</head>
+<body>
+<header>
+  <h1>CSV / Excel 合併工具</h1>
+  <p>CSV 同 XLSX 可以混埋一齊拉入嚟合併。所有處理喺你部機入面做,唔會上傳任何嘢。</p>
+</header>
+<div id="libwarn" role="alert">搵唔到 <b>xlsx.full.min.js</b>。請將佢同呢個 HTML 放喺同一個資料夾(或同一個 GitHub repo)。喺搵到之前,CSV 照用得,但 Excel 檔讀唔到,亦出唔到 .xlsx。</div>
+<main>
+  <section>
+    <h2>1. 加入檔案</h2>
+    <div id="drop" tabindex="0" role="button" aria-label="拉入或揀選檔案">
+      <strong>將 CSV / Excel 檔拉到呢度</strong>
+      <span>或者撳一下揀檔(可以一次揀多個)</span>
+    </div>
+    <input id="pick" type="file" accept=".csv,.tsv,.txt,.xlsx,.xlsm,.xlsb,.xls,.ods,text/csv" multiple hidden>
+    <ul id="list"></ul>
+    <p class="empty" id="empty">未有檔案。成個視窗任何位置都可以拉檔入嚟。</p>
+    <div class="row">
+      <button class="b" id="sort" disabled>按檔名排序</button>
+      <button class="b" id="clear" disabled>清空</button>
+    </div>
+    <p class="note">合併次序按列表由上到下,拖住左邊嘅 ⋮⋮ 可以調位。Excel 檔有多個工作表嘅話,可以喺檔案下面揀用邊個。</p>
+  </section>
 
+  <section>
+    <h2>2. 合併設定</h2>
+    <div class="opts">
+      <label class="sel">輸出格式
+        <select id="out">
+          <option value="xlsx-one">合併成一張工作表(.xlsx)</option>
+          <option value="xlsx-multi">每個來源檔一張工作表(.xlsx)</option>
+          <option value="csv">合併成單一 CSV(.csv)</option>
+        </select>
+      </label>
+      <label class="sel">合併方式(單一輸出時用)
+        <select id="mode">
+          <option value="name">按欄名對齊(欄位唔同都得,缺嘅留空)</option>
+          <option value="pos">按位置直接疊(欄位次序要一樣)</option>
+        </select>
+      </label>
+      <label class="sel">CSV 文字編碼(Excel 檔唔受影響)
+        <select id="enc">
+          <option value="auto">自動偵測(UTF-8 / Big5)</option>
+          <option value="utf-8">UTF-8</option>
+          <option value="big5">Big5(繁體舊檔)</option>
+          <option value="gbk">GBK(簡體舊檔)</option>
+          <option value="utf-16le">UTF-16 LE</option>
+        </select>
+      </label>
+      <div>
+        <label><input type="checkbox" id="hdr" checked> 每張表第一行係標題</label>
+        <label><input type="checkbox" id="src"> 加一欄「來源檔案」</label>
+        <label><input type="checkbox" id="dedupe"> 刪走完全重複嘅行</label>
+        <label><input type="checkbox" id="skip" checked> 略過空白行</label>
+        <label><input type="checkbox" id="num" checked> CSV 入面嘅數字轉成數值(輸出 .xlsx 時)</label>
+        <label><input type="checkbox" id="bom" checked> 輸出 CSV 時加 BOM</label>
+      </div>
+    </div>
+
+    <div class="stats">
+      <div><b id="sF">0</b>檔案</div>
+      <div><b id="sS">0</b>輸出工作表</div>
+      <div><b id="sR">0</b>資料行數</div>
+      <div><b id="sC">0</b>欄數</div>
+      <div><b id="sD">0</b>已刪重複行</div>
+    </div>
+    <div class="row" style="margin-top:0">
+      <button class="b p" id="dl" disabled>下載合併結果</button>
+    </div>
+    <div id="msg" role="status"></div>
+
+    <h2 style="margin-top:18px">預覽(頭 50 行)</h2>
+    <div id="tabs"></div>
+    <div class="wrap"><table id="tbl"></table></div>
+  </section>
+</main>
+
+<script src="xlsx.full.min.js"></script>
+<script>
+(function(){
+'use strict';
+const $=id=>document.getElementById(id);
+const HAS_X=typeof XLSX!=='undefined';
+if(!HAS_X)$('libwarn').style.display='block';
+
+const files=[];            // {id,name,size,kind,buf,sheets:[{name,rows}],sel,delim,err}
+let uid=0,dragId=null,R=null,pv=0;
+const NUM=/^-?(0|[1-9]\d{0,14})(\.\d{1,10})?$/;
+const isX=n=>/\.(xlsx|xlsm|xlsb|xls|ods)$/i.test(n);
+
+/* ---------- 讀檔 ---------- */
+function decode(buf,enc){
+  if(enc==='auto'){
+    try{return new TextDecoder('utf-8',{fatal:true}).decode(buf);}
+    catch(e){return new TextDecoder('big5').decode(buf);}
+  }
+  return new TextDecoder(enc).decode(buf);
+}
+function parseCSV(t){
+  const first=t.split(/\r?\n/,1)[0]||'';
+  const d=[',','\t',';','|'].map(c=>[c,first.split(c).length]).sort((a,b)=>b[1]-a[1])[0][0];
+  const rows=[];let row=[],f='',q=false;
+  for(let i=0;i<t.length;i++){
+    const c=t[i];
+    if(q){
+      if(c==='"'){if(t[i+1]==='"'){f+='"';i++;}else q=false;}
+      else f+=c;
+    }else if(c==='"'&&f===''){q=true;}
+    else if(c===d){row.push(f);f='';}
+    else if(c==='\n'||c==='\r'){
+      if(c==='\r'&&t[i+1]==='\n')i++;
+      row.push(f);rows.push(row);row=[];f='';
+    }else f+=c;
+  }
+  if(f!==''||row.length){row.push(f);rows.push(row);}
+  return {rows,delim:d};
+}
+function load(f){
+  f.err=null;
+  try{
+    if(f.kind==='csv'){
+      const r=parseCSV(decode(f.buf,$('enc').value));
+      f.sheets=[{name:'CSV',rows:r.rows}];f.delim=r.delim;f.sel=0;
+    }else if(!f.sheets.length){
+      if(!HAS_X)throw new Error('缺少 xlsx.full.min.js');
+      const wb=XLSX.read(f.buf,{type:'array',cellDates:true});
+      f.sheets=wb.SheetNames.map(n=>({name:n,rows:XLSX.utils.sheet_to_json(wb.Sheets[n],{header:1,raw:true,defval:'',blankrows:false})}));
+      f.sel=0;
+    }
+  }catch(e){f.err='讀取失敗:'+(e.message||e);f.sheets=[];}
+}
+async function addFiles(fl){
+  let skipped=0;
+  for(const file of fl){
+    if(files.some(x=>x.name===file.name&&x.size===file.size)){skipped++;continue;}
+    try{
+      const buf=await file.arrayBuffer();
+      const f={id:++uid,name:file.name,size:file.size,kind:isX(file.name)?'xlsx':'csv',buf,sheets:[],sel:0};
+      load(f);files.push(f);
+    }catch(e){}
+  }
+  render(skipped?'有 '+skipped+' 個同名同大小嘅檔已經喺列表,已略過。':'');
+}
+
+/* ---------- 值處理 ---------- */
+const p2=n=>String(n).padStart(2,'0');
+function fmt(v){
+  if(v==null)return '';
+  if(v instanceof Date){
+    if(isNaN(v))return '';
+    const d=v.getFullYear()+'-'+p2(v.getMonth()+1)+'-'+p2(v.getDate());
+    const t=p2(v.getHours())+':'+p2(v.getMinutes())+':'+p2(v.getSeconds());
+    return t==='00:00:00'?d:d+' '+t;
+  }
+  if(typeof v==='boolean')return v?'TRUE':'FALSE';
+  return String(v);
+}
+function sname(n,used){
+  n=String(n).replace(/[\[\]:*?\/\\]/g,'_').replace(/^'+|'+$/g,'').slice(0,31)||'Sheet';
+  const b=n;let i=2;
+  while(used.has(n.toLowerCase())){const s='_'+i++;n=b.slice(0,31-s.length)+s;}
+  used.add(n.toLowerCase());return n;
+}
+
+/* ---------- 合併 ---------- */
+function units(){
+  const u=[];
+  files.forEach(f=>{
+    if(f.err||!f.sheets.length)return;
+    const idx=f.sel===-1?f.sheets.map((_,i)=>i):[Math.min(f.sel,f.sheets.length-1)];
+    idx.forEach(i=>u.push({f,s:f.sheets[i],label:f.kind==='csv'?f.name:f.name+' ['+f.sheets[i].name+']'}));
+  });
+  return u;
+}
+function build(){
+  const us=units();if(!us.length)return null;
+  const out=$('out').value,hasH=$('hdr').checked,skipE=$('skip').checked,xl=out!=='csv';
+  const conv=(v,u)=>(xl&&$('num').checked&&u.f.kind==='csv'&&typeof v==='string'&&NUM.test(v))?Number(v):v;
+  const blank=r=>r.every(v=>fmt(v).trim()==='');
+
+  if(out==='xlsx-multi'){
+    const used=new Set();
+    return {removed:0,sheets:us.map(u=>{
+      const base=u.f.name.replace(/\.[^.]+$/,'');
+      const aoa=u.s.rows.filter(r=>!(skipE&&blank(r))).map(r=>r.map(v=>conv(v,u)));
+      return {name:sname(base+(u.f.sel===-1?'_'+u.s.name:''),used),aoa,hdr:hasH};
+    })};
+  }
+
+  const mode=$('mode').value,addSrc=$('src').checked,dd=$('dedupe').checked;
+  const seen=new Set();let removed=0,header=[],rows=[];
+  const H=u=>(u.s.rows[0]||[]).map((v,i)=>(hasH&&fmt(v))||'欄'+(i+1));
+  const B=u=>hasH?u.s.rows.slice(1):u.s.rows;
+  const push=(o,u)=>{
+    if(skipE&&blank(o))return;
+    if(dd){const k=JSON.stringify(o);if(seen.has(k)){removed++;return;}seen.add(k);}
+    rows.push(addSrc?o.concat([u.label]):o);
+  };
+  if(mode==='name'){
+    const idx=new Map();
+    us.forEach(u=>H(u).forEach(n=>{if(!idx.has(n)){idx.set(n,header.length);header.push(n);}}));
+    us.forEach(u=>{
+      const h=H(u);
+      B(u).forEach(r=>{
+        const o=new Array(header.length).fill('');
+        h.forEach((n,i)=>{if(r[i]!==undefined)o[idx.get(n)]=conv(r[i],u);});
+        push(o,u);
+      });
+    });
+  }else{
+    let w=0;us.forEach(u=>u.s.rows.forEach(r=>{if(r.length>w)w=r.length;}));
+    const h0=H(us[0]);
+    header=Array.from({length:w},(_,i)=>h0[i]||'欄'+(i+1));
+    us.forEach(u=>B(u).forEach(r=>{
+      const o=new Array(w).fill('');
+      r.forEach((v,i)=>{o[i]=conv(v,u);});
+      push(o,u);
+    }));
+  }
+  if(addSrc)header=header.concat(['來源檔案']);
+  return {removed,sheets:[{name:'Merged',aoa:[header].concat(rows),hdr:true}]};
+}
+
+/* ---------- 輸出 ---------- */
+const esc=v=>{v=fmt(v);return /[",\r\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v;};
+const toCSV=a=>a.map(r=>r.map(esc).join(',')).join('\r\n')+'\r\n';
+const widths=a=>{
+  const w=[];
+  a.slice(0,200).forEach(r=>r.forEach((v,i)=>{w[i]=Math.max(w[i]||6,Math.min(40,fmt(v).length+2));}));
+  return w.map(x=>({wch:x}));
+};
+function download(){
+  if(!R)return;
+  const out=$('out').value,d=new Date();
+  const stamp='merged_'+d.getFullYear()+p2(d.getMonth()+1)+p2(d.getDate())+'_'+p2(d.getHours())+p2(d.getMinutes());
+  let blob,name;
+  if(out==='csv'){
+    blob=new Blob([($('bom').checked?'\uFEFF':'')+toCSV(R.sheets[0].aoa)],{type:'text/csv;charset=utf-8'});
+    name=stamp+'.csv';
+  }else{
+    const wb=XLSX.utils.book_new();
+    R.sheets.forEach(s=>{
+      const ws=XLSX.utils.aoa_to_sheet(s.aoa,{cellDates:true});
+      ws['!cols']=widths(s.aoa);
+      XLSX.utils.book_append_sheet(wb,ws,s.name);
+    });
+    const ab=XLSX.write(wb,{bookType:'xlsx',type:'array',cellDates:true});
+    blob=new Blob([ab],{type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'});
+    name=stamp+'.xlsx';
+  }
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(blob);a.download=name;
+  document.body.appendChild(a);a.click();
+  setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove();},1000);
+}
+
+/* ---------- 畫面 ---------- */
+const fmtSize=n=>n<1024?n+' B':n<1048576?(n/1024).toFixed(1)+' KB':(n/1048576).toFixed(2)+' MB';
+const dn={',':'逗號','\t':'Tab',';':'分號','|':'直線'};
+function clearTargets(){document.querySelectorAll('li.target').forEach(l=>l.classList.remove('target'));}
+
+function renderList(){
+  const ul=$('list');ul.textContent='';
+  files.forEach(f=>{
+    const li=document.createElement('li');
+    const g=document.createElement('span');g.className='grip';g.textContent='⋮⋮';g.title='拖動調位';
+    g.addEventListener('mousedown',()=>{li.draggable=true;});
+    g.addEventListener('mouseup',()=>{li.draggable=false;});
+    const info=document.createElement('div');info.className='fi';
+    const n=document.createElement('div');n.className='fn';n.textContent=f.name;n.title=f.name;
+    const m=document.createElement('div');m.className='fm';
+    const tag=document.createElement('span');tag.className='tag'+(f.kind==='xlsx'?' x':'');tag.textContent=f.kind==='xlsx'?'Excel':'CSV';
+    if(f.err){m.classList.add('err');m.append(tag,f.err);}
+    else{
+      const sel=f.sel===-1?f.sheets.reduce((a,s)=>a+s.rows.length,0):(f.sheets[f.sel]||{rows:[]}).rows.length;
+      m.append(tag,fmtSize(f.size)+' · '+sel+' 行'+(f.kind==='csv'?' · 分隔:'+(dn[f.delim]||f.delim):' · '+f.sheets.length+' 個工作表'));
+    }
+    info.append(n,m);
+    if(f.kind==='xlsx'&&f.sheets.length>1){
+      const s=document.createElement('select');s.className='ss';s.setAttribute('aria-label','揀工作表');
+      f.sheets.forEach((sh,i)=>s.add(new Option(sh.name+'('+sh.rows.length+' 行)',i)));
+      s.add(new Option('全部工作表(疊埋)',-1));
+      s.value=f.sel;
+      s.onchange=()=>{f.sel=+s.value;render();};
+      info.appendChild(s);
+    }
+    const x=document.createElement('button');x.className='rm';x.textContent='×';
+    x.title='移除';x.setAttribute('aria-label','移除 '+f.name);
+    x.onclick=()=>{const i=files.findIndex(y=>y.id===f.id);if(i>=0)files.splice(i,1);render();};
+    li.append(g,info,x);
+    li.addEventListener('dragstart',e=>{
+      dragId=f.id;li.classList.add('dragging');
+      e.dataTransfer.effectAllowed='move';e.dataTransfer.setData('text/plain','row');
+    });
+    li.addEventListener('dragend',()=>{dragId=null;li.draggable=false;li.classList.remove('dragging');clearTargets();});
+    li.addEventListener('dragover',e=>{
+      if(dragId===null)return;
+      e.preventDefault();e.stopPropagation();clearTargets();li.classList.add('target');
+    });
+    li.addEventListener('drop',e=>{
+      if(dragId===null)return;
+      e.preventDefault();e.stopPropagation();
+      const from=files.findIndex(y=>y.id===dragId),to=files.findIndex(y=>y.id===f.id);
+      if(from>=0&&to>=0&&from!==to){const[it]=files.splice(from,1);files.splice(to,0,it);}
+      dragId=null;render();
+    });
+    ul.appendChild(li);
+  });
+  $('empty').style.display=files.length?'none':'block';
+  $('sort').disabled=$('clear').disabled=files.length===0;
+}
+
+function renderPreview(){
+  const t=$('tbl'),tabs=$('tabs');t.textContent='';tabs.textContent='';
+  if(!R)return;
+  if(pv>=R.sheets.length)pv=0;
+  if(R.sheets.length>1){
+    R.sheets.forEach((s,i)=>{
+      const b=document.createElement('button');b.textContent=s.name;
+      b.setAttribute('aria-pressed',i===pv);
+      b.onclick=()=>{pv=i;renderPreview();};
+      tabs.appendChild(b);
+    });
+  }
+  const s=R.sheets[pv],aoa=s.aoa;
+  if(!aoa.length)return;
+  const cols=aoa.reduce((a,r)=>Math.max(a,r.length),0);
+  const mk=(tag,txt,cls)=>{const e=document.createElement(tag);if(cls)e.className=cls;e.textContent=txt;return e;};
+  const thead=document.createElement('thead'),hr=document.createElement('tr');
+  hr.appendChild(mk('th','#','n'));
+  for(let i=0;i<cols;i++)hr.appendChild(mk('th',s.hdr?fmt(aoa[0][i]):String.fromCharCode(65+i%26)));
+  thead.appendChild(hr);t.appendChild(thead);
+  const tb=document.createElement('tbody');
+  aoa.slice(s.hdr?1:0,s.hdr?51:50).forEach((r,i)=>{
+    const tr=document.createElement('tr');
+    tr.appendChild(mk('td',i+1,'n'));
+    for(let j=0;j<cols;j++)tr.appendChild(mk('td',fmt(r[j])));
+    tb.appendChild(tr);
+  });
+  t.appendChild(tb);
+}
+
+function sync(){
+  const o=$('out').value;
+  ['mode','src','dedupe'].forEach(id=>$(id).disabled=o==='xlsx-multi');
+  $('num').disabled=o==='csv';
+  $('bom').disabled=o!=='csv';
+}
+function render(flash){
+  sync();renderList();
+  R=build();
+  const warns=[];
+  if(flash)warns.push(flash);
+  let rowsN=0,cols=0,sheetsN=0;
+  if(R){
+    sheetsN=R.sheets.length;
+    R.sheets.forEach(s=>{
+      rowsN+=s.aoa.length-(s.hdr?1:0);
+      s.aoa.forEach(r=>{if(r.length>cols)cols=r.length;});
+    });
+  }
+  const out=$('out').value;
+  let ok=!!R&&rowsN>=0&&R.sheets.some(s=>s.aoa.length);
+  if(out!=='csv'&&!HAS_X){ok=false;warns.push('未載入 xlsx.full.min.js,出唔到 .xlsx;可以改用 CSV 輸出。');}
+  if(R&&out==='xlsx-one'&&R.sheets[0].aoa.length>1048576){ok=false;warns.push('行數超過 Excel 單張工作表上限(1,048,576),請改用「每個來源檔一張工作表」或 CSV。');}
+  if(R&&out!=='xlsx-multi'&&$('mode').value==='pos'){
+    const w=units().map(u=>(u.s.rows[0]||[]).length);
+    if(new Set(w).size>1)warns.push('提示:各表欄數唔同('+w.join(' / ')+'),「按位置」會用空白補齊,建議改用「按欄名對齊」。');
+  }
+  $('sF').textContent=files.length;
+  $('sS').textContent=sheetsN;
+  $('sR').textContent=rowsN.toLocaleString();
+  $('sC').textContent=cols;
+  $('sD').textContent=R?R.removed.toLocaleString():0;
+  $('dl').disabled=!ok;
+  $('msg').textContent=warns.join(' ');
+  renderPreview();
+}
+
+/* ---------- 事件 ---------- */
+const drop=$('drop'),pick=$('pick');
+drop.onclick=()=>pick.click();
+drop.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pick.click();}};
+pick.onchange=()=>{addFiles(Array.from(pick.files));pick.value='';};
+$('sort').onclick=()=>{files.sort((a,b)=>a.name.localeCompare(b.name,undefined,{numeric:true}));render();};
+$('clear').onclick=()=>{files.length=0;render();};
+$('dl').onclick=download;
+$('enc').onchange=()=>{files.filter(f=>f.kind==='csv').forEach(load);render();};
+['out','mode','hdr','src','dedupe','skip','num'].forEach(id=>$(id).onchange=()=>render());
+
+// 全視窗接受拉檔(防止 Firefox 直接打開檔案)
+let depth=0;
+const hasFiles=e=>e.dataTransfer&&Array.from(e.dataTransfer.types||[]).includes('Files');
+window.addEventListener('dragenter',e=>{if(hasFiles(e)){depth++;drop.classList.add('over');}});
+window.addEventListener('dragleave',e=>{if(hasFiles(e)){depth=Math.max(0,depth-1);if(!depth)drop.classList.remove('over');}});
+window.addEventListener('dragover',e=>{e.preventDefault();});
+window.addEventListener('drop',e=>{
+  e.preventDefault();depth=0;drop.classList.remove('over');
+  if(e.dataTransfer&&e.dataTransfer.files&&e.dataTransfer.files.length)addFiles(Array.from(e.dataTransfer.files));
+});
+
+render();
+})();
+</script>
+</body>
+</html>
