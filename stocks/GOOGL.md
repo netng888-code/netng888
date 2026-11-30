@@ -1,6 +1,6 @@
 # GOOGL — 谷歌-A
 
-> 最後更新：2026-11-30 21:06 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-01 07:05 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$274.96** |
-| 今日變動 | ▲ $1.86　(+0.68%) |
+| 現價 | **$295.16** |
+| 今日變動 | ▲ $20.20　(+7.35%) |
 | 持倉數量 | 20 股 |
 | 平均成本 | $245.040 |
-| 未實現盈虧 | ▲ $598　(▲12.2%) |
+| 未實現盈虧 | ▲ $1,002　(▲20.5%) |
 
 ---
 
@@ -20,27 +20,27 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $285.90 | — |
-| Put Wall（支撐） | $250.00 | -9.1% |
-| Call Wall（阻力） | $300.00 | +9.1% |
+| Gamma Flip | $277.47 | — |
+| Put Wall（支撐） | $280.00 | -5.1% |
+| Call Wall（阻力） | $300.00 | +1.6% |
 
-**狀態：⚠️ 負Gamma區 🔵 中間地帶**
+**狀態：✅ 正Gamma區 🟡 接近Call牆**
 
 ---
 
 ## 📰 最新新聞
 
-- **[Warren Buffett’s $10 Billion Mistake Is a Lesson Today’s AI Investors Should Remember](https://finnhub.io/api/news?id=b8076c5ebdaa1afd28ce22c7be0ddd8e33ea040a36e68b785c44a63a256a2b2a)**  
-*Yahoo · 0h前*  
-Buffett bought a wonderful business and still lost nearly a fortune on it. His own explanation of the error exposes a trap that could catch investors piling int…
-
-- **[Everyone is looking at Elon wrong](https://finnhub.io/api/news?id=81cfb14d667e6885ea4e47ff2ed6b63e50dc12bcb7ae0b989478e2fee84214de)**  
+- **[Anthropic Stock (ANT) Is Back Above Its IPO Price. Is It Time to Buy?](https://finnhub.io/api/news?id=faa1112d015b53980986036df328eeb0871ce6363f8fac7f704f6389bb45426a)**  
 *Yahoo · 1h前*  
-Elon Musk's companies just had their best month yet: SpaceX's biggest quarter ever, a Starship caught out of the air and Tesla's FSD v15. Host Ejaaz Ahamadeen a…
+Anthropic (ANT) stock is back above its initial public offering (IPO) price, but that doesn’t necessarily make it a Buy. The stock has had a wild first six sess…
 
-- **[Amazon stock climbs as AWS takes on Microsoft and Google at work](https://finnhub.io/api/news?id=663d85bf015e65b9e3cb0b575b6a6555907e4f16ae492facfd85450af68d6ab9)**  
+- **[5 Best Stocks to Buy for 2027 According to Jim Simons’ Renaissance](https://finnhub.io/api/news?id=de5689bf381802632b6ff13f2b4622666a27de6c0b776582932170d2248f23e4)**  
 *Yahoo · 1h前*  
-Amazon AI office tools are coming and the first preview lands in December
+Jim Simons proved that a computer could beat Wall Street. A mathematician and former codebreaker, he founded Renaissance Technologies in 1982 and replaced human…
+
+- **[Sector Update: Tech Stocks Gain Late Afternoon](https://finnhub.io/api/news?id=45f891361006d6e44489d9ca568c73fbfdccd2e01ea794838f91b8a6fe52db83)**  
+*Yahoo · 2h前*  
+Tech stocks advanced late Monday afternoon with the State Street Technology Select Sector SPDR ETF (
 
 ---
 
@@ -48,7 +48,7 @@ Amazon AI office tools are coming and the first preview lands in December
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-11-30 | 監控 | $274.96 | — | 自動更新 |
+| 2026-12-01 | 監控 | $295.16 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ Amazon AI office tools are coming and the first preview lands in December
 - [TradingView](https://www.tradingview.com/chart/?symbol=GOOGL)
 
 ---
-*由 morning_monitor.py 自動生成　2026-11-30 21:06 HKT*
+*由 morning_monitor.py 自動生成　2026-12-01 07:05 HKT*
