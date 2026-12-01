@@ -1,6 +1,6 @@
 # META — Meta Platforms
 
-> 最後更新：2026-12-01 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-02 07:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$633.47** |
-| 今日變動 | ▲ $4.51　(+0.72%) |
+| 現價 | **$647.97** |
+| 今日變動 | ▲ $14.50　(+2.29%) |
 | 持倉數量 | 3 股 |
 | 平均成本 | $606.333 |
-| 未實現盈虧 | ▲ $81　(▲4.5%) |
+| 未實現盈虧 | ▲ $125　(▲6.9%) |
 
 ---
 
@@ -20,9 +20,9 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $603.40 | — |
-| Put Wall（支撐） | $600.00 | -5.3% |
-| Call Wall（阻力） | $700.00 | +10.5% |
+| Gamma Flip | $608.12 | — |
+| Put Wall（支撐） | $600.00 | -7.4% |
+| Call Wall（阻力） | $700.00 | +8.0% |
 
 **狀態：✅ 正Gamma區 🔵 中間地帶**
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Nvidia Stock At $153: Can Congress Sink It?](https://finnhub.io/api/news?id=e7374298323742a45c9a37c1d6da5b0000e2425e3eb67c703fbc0f6ad743b74d)**  
-*Yahoo · 2h前*  
-Nvidia CEO Jensen Huang goes before two House committees behind closed doors today, Tuesday, Dec 1. Nvidia stock closed at $152.55 on Monday, Nov 30. It is down…
+- **[AMD’s AI Growth Could Outrun Wall Street’s Forecasts](https://finnhub.io/api/news?id=b7d1b2c3a40750d8ae105d275f1b09d84a7733879d60c50a5d29027246d38e31)**  
+*Yahoo · 1h前*  
+Advanced Micro Devices (AMD) has two artificial intelligence (AI) businesses gaining momentum, and I think Wall Street may still underestimate their combined ea…
 
-- **[Own Nvidia by Dec. 2 to Qualify for Its Dec. 23 Dividend. Here's How Many Shares You'd Need for $1,000 in Yearly Dividends.](https://finnhub.io/api/news?id=f9dbf5953661cc228b260d22d947bbdc7e3540a64e34795b682d07813412fdde)**  
-*Yahoo · 2h前*  
-Nvidia’s massive buyback program will be even more impactful now that Nvidia has sold off.
+- **[Ranking the Best "Magnificent Seven" Stocks to Buy for 2027. Here's My No. 1 Pick.](https://finnhub.io/api/news?id=21aa4d6450bdd6fe1b88314d07050ec3f10a752a8808805855bf030cbe6a10fb)**  
+*Yahoo · 1h前*  
+Alphabet spans nearly every layer of AI, from custom chips to self-driving cars.
 
-- **[Ranking the Best "Magnificent Seven" Stocks to Buy for 2027. Here's My No. 4 Pick.](https://finnhub.io/api/news?id=19247ef8eb53d21b62b049ce92b642ea318c882f2bdbd6a6152ba15821f5eb56)**  
-*Yahoo · 2h前*  
-Meta's ad business is thriving, but its AI spending has a less certain payoff.
+- **[BTM power sector outlook: GE Vernova, Vertiv, Williams and Liberty Energy compared](https://finnhub.io/api/news?id=2c1b5423595ea856d945ba1584c533f635d6a419b146183c6c55b5610bd283f7)**  
+*Yahoo · 1h前*  
+Investing.com -- Behind-the-meter power generation has become a serious business as data centers look to bypass utility interconnection queues that stretch 24 t…
 
 ---
 
@@ -48,7 +48,7 @@ Meta's ad business is thriving, but its AI spending has a less certain payoff.
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-01 | 監控 | $633.47 | — | 自動更新 |
+| 2026-12-02 | 監控 | $647.97 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ Meta's ad business is thriving, but its AI spending has a less certain payoff.
 - [TradingView](https://www.tradingview.com/chart/?symbol=META)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-01 21:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-02 07:04 HKT*
