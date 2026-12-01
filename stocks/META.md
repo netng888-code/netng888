@@ -1,6 +1,6 @@
 # META — Meta Platforms
 
-> 最後更新：2026-12-01 07:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-01 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -20,7 +20,7 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $602.94 | — |
+| Gamma Flip | $603.40 | — |
 | Put Wall（支撐） | $600.00 | -5.3% |
 | Call Wall（阻力） | $700.00 | +10.5% |
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Anthropic Stock (ANT) Is Back Above Its IPO Price. Is It Time to Buy?](https://finnhub.io/api/news?id=faa1112d015b53980986036df328eeb0871ce6363f8fac7f704f6389bb45426a)**  
-*Yahoo · 1h前*  
-Anthropic (ANT) stock is back above its initial public offering (IPO) price, but that doesn’t necessarily make it a Buy. The stock has had a wild first six sess…
-
-- **[Wall Street tech stocks suffer worst November in 18 years](https://finnhub.io/api/news?id=6886d541850fae4f8b05ec7e2889fa94e888064396e7df3a089f403a90c9e9c3)**  
+- **[Nvidia Stock At $153: Can Congress Sink It?](https://finnhub.io/api/news?id=e7374298323742a45c9a37c1d6da5b0000e2425e3eb67c703fbc0f6ad743b74d)**  
 *Yahoo · 2h前*  
-Wall Street tech stocks suffered their worst November since the 2008 financial crisis as fears over the sustainability of the AI boom unsettled investors.
+Nvidia CEO Jensen Huang goes before two House committees behind closed doors today, Tuesday, Dec 1. Nvidia stock closed at $152.55 on Monday, Nov 30. It is down…
 
-- **[3 ETFs That Give You Mitsubishi UFJ In Very Different Ways](https://finnhub.io/api/news?id=8926df333a1e103c26d94e6327d2017e7810700e82d3933b2dff60a2f56f185e)**  
+- **[Own Nvidia by Dec. 2 to Qualify for Its Dec. 23 Dividend. Here's How Many Shares You'd Need for $1,000 in Yearly Dividends.](https://finnhub.io/api/news?id=f9dbf5953661cc228b260d22d947bbdc7e3540a64e34795b682d07813412fdde)**  
 *Yahoo · 2h前*  
-Owning Mitsubishi UFJ Financial Group directly means your money rides on its specific issues alone. Simply Wall St flags that it has a low allowance for bad loa…
+Nvidia’s massive buyback program will be even more impactful now that Nvidia has sold off.
+
+- **[Ranking the Best "Magnificent Seven" Stocks to Buy for 2027. Here's My No. 4 Pick.](https://finnhub.io/api/news?id=19247ef8eb53d21b62b049ce92b642ea318c882f2bdbd6a6152ba15821f5eb56)**  
+*Yahoo · 2h前*  
+Meta's ad business is thriving, but its AI spending has a less certain payoff.
 
 ---
 
@@ -59,4 +59,4 @@ Owning Mitsubishi UFJ Financial Group directly means your money rides on its spe
 - [TradingView](https://www.tradingview.com/chart/?symbol=META)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-01 07:05 HKT*
+*由 morning_monitor.py 自動生成　2026-12-01 21:04 HKT*
