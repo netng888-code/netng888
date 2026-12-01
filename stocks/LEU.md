@@ -1,6 +1,6 @@
 # LEU — Centrus Energy
 
-> 最後更新：2026-12-01 21:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-02 07:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$88.33** |
-| 今日變動 | ▲ $2.90　(+3.39%) |
+| 現價 | **$91.72** |
+| 今日變動 | ▲ $3.39　(+3.84%) |
 | 持倉數量 | 8 股 |
 | 平均成本 | $197.500 |
-| 未實現盈虧 | ▼ $873　(▼55.3%) |
+| 未實現盈虧 | ▼ $846　(▼53.6%) |
 
 ---
 
@@ -20,9 +20,9 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $118.36 | — |
-| Put Wall（支撐） | $75.00 | -15.1% |
-| Call Wall（阻力） | $100.00 | +13.2% |
+| Gamma Flip | $116.81 | — |
+| Put Wall（支撐） | $75.00 | -18.2% |
+| Call Wall（阻力） | $100.00 | +9.0% |
 
 **狀態：⚠️ 負Gamma區 🔵 中間地帶**
 
@@ -31,7 +31,7 @@
 ## 📰 最新新聞
 
 - **[Cameco's Uranium Gross Margins Contract in Q3: Is Recovery in Sight?](https://finnhub.io/api/news?id=d12332342aa95487885269031bf6b022c504d38cfd2d3c311dcfd9c2e0ce94ef)**  
-*Yahoo · 21h前*  
+*Yahoo · 1d前*  
 Cameco's uranium gross margin falls to 21% in Q3 as rising costs outpaced price gains. Can tighter cost controls help restore profitability despite pricing supp…
 
 ---
@@ -40,7 +40,7 @@ Cameco's uranium gross margin falls to 21% in Q3 as rising costs outpaced price 
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-01 | 監控 | $88.33 | — | 自動更新 |
+| 2026-12-02 | 監控 | $91.72 | — | 自動更新 |
 
 ---
 
@@ -51,4 +51,4 @@ Cameco's uranium gross margin falls to 21% in Q3 as rising costs outpaced price 
 - [TradingView](https://www.tradingview.com/chart/?symbol=LEU)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-01 21:05 HKT*
+*由 morning_monitor.py 自動生成　2026-12-02 07:04 HKT*
