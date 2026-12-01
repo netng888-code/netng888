@@ -1,6 +1,6 @@
 # NVDA — 英偉達
 
-> 最後更新：2026-12-01 07:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-01 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -20,7 +20,7 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $153.19 | — |
+| Gamma Flip | $155.19 | — |
 | Put Wall（支撐） | $150.00 | -1.7% |
 | Call Wall（阻力） | $170.00 | +11.4% |
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[NVIDIA (NVDA) Is Expanding Its Buyback Program as AI Spending Drives Revenue Growth](https://finnhub.io/api/news?id=de89546928ab6a23e9d80194d5008417acf1262f196175a23b72e622f44985ca)**  
+- **[Nvidia debuts Nemotron 4 family of open AI models at first GTC since CEO saga](https://finnhub.io/api/news?id=98f32fe98cc482928c6af3212ba921160f6f8050c7a88030cd1f070000fc3fba)**  
 *Yahoo · 1h前*  
-TCW Funds, an investment management firm, published its third-quarter 2026 investor letter for the “TCW Durable Growth ETF (GRW)”. A copy of the letter can be d…
+Nvidia debuts latest family of open AI models.
 
-- **[Point72 Makes a Big Bet as NVIDIA (NVDA) Continues to Benefit from Strong AI Demand](https://finnhub.io/api/news?id=907e4c313e4a2d506515e6e0079b59b4b4df4d10d5a0c7f27541cbfea97217c8)**  
+- **[Trump Reportedly ‘Serious’ About US Stake In Nvidia Ahead Of Jensen Huang’s Capitol Hill Appearance](https://finnhub.io/api/news?id=88ced30a8d01fa8553b09fc319e7c991c266860363782a2d2f015ac112d222cb)**  
 *Yahoo · 1h前*  
-We just published our list of Billionaire Steve Cohen’s 10 Biggest New Buys for 2027 and NVIDIA Corporation (NASDAQ:NVDA) ranked 6th on this list. Steve Cohen’s…
+According to Semafor, President Donald Trump has not yet discussed the idea directly with Nvidia.
 
-- **[Broadcom Replaces Nvidia as Morgan Stanley’s Top Chip Pick, Sees 61.7% Upside](https://finnhub.io/api/news?id=d2ff601ef26edb33336a0a49ed2025b7d420dfe55a77618579203b3ca9ca0346)**  
+- **[Tech Recovery Extends on Wall Street Pre-Bell; Asia, Europe Up](https://finnhub.io/api/news?id=79617923ae0fc47df97e7b13c831fc9e71ca53e6a91822f88fb55df4e622cac5)**  
 *Yahoo · 1h前*  
-Morgan Stanley has named Broadcom (AVGO) its new Top Pick in the chip sector, replacing Nvidia (NVDA). Analyst Joseph Moore set a $505 price target on Broadcom,…
+Wall Street futures pointed moderately higher pre-bell Tuesday as traders again embraced tech issues
 
 ---
 
@@ -59,4 +59,4 @@ Morgan Stanley has named Broadcom (AVGO) its new Top Pick in the chip sector, re
 - [TradingView](https://www.tradingview.com/chart/?symbol=NVDA)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-01 07:05 HKT*
+*由 morning_monitor.py 自動生成　2026-12-01 21:04 HKT*
