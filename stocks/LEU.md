@@ -1,6 +1,6 @@
 # LEU — Centrus Energy
 
-> 最後更新：2026-12-01 07:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-01 21:05 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,7 +30,9 @@
 
 ## 📰 最新新聞
 
-- 暫無新聞
+- **[Cameco's Uranium Gross Margins Contract in Q3: Is Recovery in Sight?](https://finnhub.io/api/news?id=d12332342aa95487885269031bf6b022c504d38cfd2d3c311dcfd9c2e0ce94ef)**  
+*Yahoo · 21h前*  
+Cameco's uranium gross margin falls to 21% in Q3 as rising costs outpaced price gains. Can tighter cost controls help restore profitability despite pricing supp…
 
 ---
 
@@ -49,4 +51,4 @@
 - [TradingView](https://www.tradingview.com/chart/?symbol=LEU)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-01 07:05 HKT*
+*由 morning_monitor.py 自動生成　2026-12-01 21:05 HKT*
