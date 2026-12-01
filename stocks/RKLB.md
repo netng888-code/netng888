@@ -1,6 +1,6 @@
 # RKLB — Rocket Lab
 
-> 最後更新：2026-12-01 21:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-02 07:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$54.27** |
-| 今日變動 | ▲ $3.39　(+6.66%) |
+| 現價 | **$58.19** |
+| 今日變動 | ▲ $3.92　(+7.22%) |
 | 持倉數量 | 10 股 |
 | 平均成本 | $76.000 |
-| 未實現盈虧 | ▼ $217　(▼28.6%) |
+| 未實現盈虧 | ▼ $178　(▼23.4%) |
 
 ---
 
@@ -20,27 +20,27 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $54.78 | — |
-| Put Wall（支撐） | $50.00 | -7.9% |
-| Call Wall（阻力） | $55.00 | +1.3% |
+| Gamma Flip | $53.55 | — |
+| Put Wall（支撐） | $50.00 | -14.1% |
+| Call Wall（阻力） | $60.00 | +3.1% |
 
-**狀態：⚠️ 負Gamma區 🔴 逼近Call牆**
+**狀態：✅ 正Gamma區 🔵 中間地帶**
 
 ---
 
 ## 📰 最新新聞
 
-- **[Rocket Lab Surges 8% as Cantor Calls It ‘Materially Undervalued,’ Keeps $111 Target; Intuitive Machines Jumps 12%, Planet Labs Rallies 6%](https://finnhub.io/api/news?id=adb7edf5aa10cf6df44ab130bf3cb6b47b1e80d7b0be198fa1d2e8b155e4f435)**  
-*Yahoo · 19h前*  
-One analyst thinks Wall Street is badly mispricing Rocket Lab, and a pending satellite deal could change what kind of company it is. Before the shares can prove…
+- **[What Just Happened To Rocket Lab Stock?](https://finnhub.io/api/news?id=56a4bbac3b70dd14466cc21d20068c330990d84aead568eb58a071fae32045b0)**  
+*Yahoo · 3h前*  
+Rocket Lab stock rose 6.7% on Monday, November 30. The S&P 500 gained 0.7% that day, and most aerospace and defense stocks rose far less than Rocket Lab. There …
 
-- **[Rocket Lab Plummeted 27% This Year: It Will Double According to This Analyst, Others Close Behind](https://finnhub.io/api/news?id=3cd5124dfd4057f46b39b4542576386a627afbc4d7cd857af9b5331396667a2f)**  
-*Yahoo · 19h前*  
-A record backlog and booming revenue should have sent Rocket Lab soaring. Instead a delayed rocket, thinner margins, and a steady stream of analyst target cuts …
+- **[Rocket Lab’s $3.57 Billion Opportunity Could Make 2027 a Defining Year for Investors](https://finnhub.io/api/news?id=f065c801260176f70a54e47c7e78828dfe0b5d22e46f371c59d49b760c3b38ff)**  
+*Yahoo · 6h前*  
+Rocket Lab's order book has never looked fuller, yet the stock has shed more than a quarter of its value this year. A delayed rocket and a massive share sale si…
 
-- **[Rocket Lab Stock Jumps. Its Next Big Growth Driver Is Still Waiting in the Wings](https://finnhub.io/api/news?id=575cc32bcb449ba1ebfb937dbd6aa0a09b68799ddfe6d042a8f899670bfe90c0)**  
-*Yahoo · 19h前*  
-Rocket Lab Is Gaining Ground After Its 101st Launch. Can Neutron Deliver the Next Breakthrough?
+- **[What Happens To Rocket Lab Stock If Neutron Slips Again?](https://finnhub.io/api/news?id=08bc0ca74d6fe6fb203d382a61ba8f68153e396ddb2006aac140305673902ec6)**  
+*Yahoo · 9h前*  
+For questions about this article or underlying research, email help@trefis.com.
 
 ---
 
@@ -48,7 +48,7 @@ Rocket Lab Is Gaining Ground After Its 101st Launch. Can Neutron Deliver the Nex
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-01 | 監控 | $54.27 | — | 自動更新 |
+| 2026-12-02 | 監控 | $58.19 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ Rocket Lab Is Gaining Ground After Its 101st Launch. Can Neutron Deliver the Nex
 - [TradingView](https://www.tradingview.com/chart/?symbol=RKLB)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-01 21:05 HKT*
+*由 morning_monitor.py 自動生成　2026-12-02 07:04 HKT*
