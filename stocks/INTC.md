@@ -1,6 +1,6 @@
 # INTC — 英特爾 Intel
 
-> 最後更新：2026-12-01 07:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-01 21:05 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Billionaire George Soros’ Fund Grew Its Intel Stake 2,730% to $340 Million, Making It the Top Holding](https://finnhub.io/api/news?id=eba7b821353a990c09e1ef2c1f3eace6f631c3df8c9aa7f83461ad6d7012cb8f)**  
+- **[Trump Reportedly ‘Serious’ About US Stake In Nvidia Ahead Of Jensen Huang’s Capitol Hill Appearance](https://finnhub.io/api/news?id=88ced30a8d01fa8553b09fc319e7c991c266860363782a2d2f015ac112d222cb)**  
 *Yahoo · 1h前*  
-Soros Fund Management made a huge quarter-end bet on a chipmaker in turnaround, then the stock tumbled. Before you copy a billionaire's top pick with your retir…
+According to Semafor, President Donald Trump has not yet discussed the idea directly with Nvidia.
 
-- **[5 Best Stocks to Buy for 2027 According to Jim Simons’ Renaissance](https://finnhub.io/api/news?id=de5689bf381802632b6ff13f2b4622666a27de6c0b776582932170d2248f23e4)**  
+- **[Trump serious about U.S. taking potential stake in Nvidia - Semafor](https://finnhub.io/api/news?id=8054a5bcb4e86ddf3ffa6135936d48d2b784cfa9c44f513940fa883dfd82b39a)**  
 *Yahoo · 1h前*  
-Jim Simons proved that a computer could beat Wall Street. A mathematician and former codebreaker, he founded Renaissance Technologies in 1982 and replaced human…
+Investing.com - U.S. President Donald Trump’s recent comments about potentially taking a stake in chip giant Nvidia should be taken seriously, Semafor reported …
 
-- **[How Risky Is Intel Stock If The Market Turns?](https://finnhub.io/api/news?id=027e2f49728097f4c8b1c68b36bc96a366026032a04cb86fa18a32a37de813ea)**  
-*Yahoo · 4h前*  
-Today's big story: Will The Nasdaq Jump Before Dec 31.
+- **[Trump Suggested US Acquire Equity Stake in Nvidia: Semafor](https://finnhub.io/api/news?id=c2a4b5d457028c071743b2cd00435c0dea8c0ed07aa4e68dbdd3abb54d101a59)**  
+*Yahoo · 2h前*  
+President Donald Trump has raised the idea of the US government acquiring an equity stake in Nvidia, according to Semafor. Tom Mackenzie reports on Bloomberg Te…
 
 ---
 
@@ -59,4 +59,4 @@ Today's big story: Will The Nasdaq Jump Before Dec 31.
 - [TradingView](https://www.tradingview.com/chart/?symbol=INTC)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-01 07:05 HKT*
+*由 morning_monitor.py 自動生成　2026-12-01 21:05 HKT*
