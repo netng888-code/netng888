@@ -1,6 +1,6 @@
 # ISRG — 直覺外科公司
 
-> 最後更新：2026-12-01 21:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-02 07:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$428.83** |
-| 今日變動 | ▼ $1.35　(-0.31%) |
+| 現價 | **$416.49** |
+| 今日變動 | ▼ $12.34　(-2.88%) |
 | 持倉數量 | 2 股 |
 | 平均成本 | $453.100 |
-| 未實現盈虧 | ▼ $49　(▼5.4%) |
+| 未實現盈虧 | ▼ $73　(▼8.1%) |
 
 ---
 
@@ -20,27 +20,27 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $417.28 | — |
-| Put Wall（支撐） | $420.00 | -2.1% |
-| Call Wall（阻力） | $450.00 | +4.9% |
+| Gamma Flip | $417.64 | — |
+| Put Wall（支撐） | $400.00 | -4.0% |
+| Call Wall（阻力） | $450.00 | +8.0% |
 
-**狀態：✅ 正Gamma區 🔵 中間地帶**
+**狀態：⚠️ 負Gamma區 🔵 中間地帶**
 
 ---
 
 ## 📰 最新新聞
 
-- **[Is Intuitive Surgical Stock Riskier When The Fed Hikes?](https://finnhub.io/api/news?id=a11fec95a94689dbae9d4142a33d2e968679282e2f4c933b72def1d7f6d73631)**  
-*Yahoo · 1h前*  
-Intuitive Surgical (ISRG) stock closed at $428.83 on Monday, November 30. That is 27.7% below its January 6 closing high. Over the past year it lost 25.2%, whil…
+- **[What Is The Market Seeing In Intuitive Surgical Stock?](https://finnhub.io/api/news?id=1765a1dbed8202c722334f1915f14ab6fa9538fd2ff01ea76148b5ed070b67b1)**  
+*Yahoo · 8h前*  
+For questions about this article or underlying research, email help@trefis.com.
 
-- **[Zacks Industry Outlook Highlights Glaukos, IDEXX and Intuitive Surgical](https://finnhub.io/api/news?id=52fac6dc08c4b767d23ed98f0e277fea7d09ab51af5a1730adc4e9ad3db84fd9)**  
-*Yahoo · 5h前*  
-GenAI adoption, innovative therapies and robotic surgery advancements position GKOS, IDXX and ISRG to capitalize on growth in medical instruments.
+- **[Global Interventional Robotics Market Report 2026 | Capitalize on 16.5% CAGR as Intuitive Surgical, Stereotaxis, Brainlab and Microbot Medical Advance AI-Guided Surgery](https://finnhub.io/api/news?id=2765636cfab5359798fb86d2406dc04106dbab15ca6de16df2adae85e8c5449d)**  
+*Yahoo · 8h前*  
+Boost ROI with AI and image guidance, single-use procedure-specific robots, optimized workflows, lower radiation exposure, and localized supply chains to contro…
 
-- **[Philips Strengthens Digital Radiography Portfolio With SmartDiagnost](https://finnhub.io/api/news?id=2b9175a3b45297491b29d4f1ff2452f0d6c465fa9b3134e5d55ba41defee2179)**  
-*Yahoo · 21h前*  
-PHG expands its premium imaging portfolio with SmartDiagnost, targeting consistent image quality, streamlined radiology workflows and long-term reliability.
+- **[HealthEquity Broadens Benefits Offering With New GLP-1 HRA Solution](https://finnhub.io/api/news?id=d41a572ccdca81cac8ae2a98d8f1dd8ba83c94d3fd937c20d8dcafa6946eb6ee)**  
+*Yahoo · 8h前*  
+HQY launches a new GLP-1 HRA solution to expand treatment access, simplify healthcare payments and help employers better manage rising healthcare costs.
 
 ---
 
@@ -48,7 +48,7 @@ PHG expands its premium imaging portfolio with SmartDiagnost, targeting consiste
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-01 | 監控 | $428.83 | — | 自動更新 |
+| 2026-12-02 | 監控 | $416.49 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ PHG expands its premium imaging portfolio with SmartDiagnost, targeting consiste
 - [TradingView](https://www.tradingview.com/chart/?symbol=ISRG)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-01 21:05 HKT*
+*由 morning_monitor.py 自動生成　2026-12-02 07:04 HKT*
