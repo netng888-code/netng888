@@ -1,6 +1,6 @@
 # MRVL — 邁威爾科技
 
-> 最後更新：2026-12-01 07:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-01 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[3 Growth Stocks To Own In November 2026](https://finnhub.io/api/news?id=af5ec63c2be871e2f43a30f05d87338d1d4764e7b858dbda7adfa7e17a9a965d)**  
+- **[Own Marvell Or Broadcom? Watch Cash, Not AI Sales](https://finnhub.io/api/news?id=7b4537cb01b3e4cfea4c4e9488979268608ba2adacfade11bffb21264ef7eee7)**  
 *Yahoo · 1h前*  
-AI related stocks have driven a powerful rally that helped Wall Street recover from its toughest November since 2008, putting fast growing, financially solid co…
+Marvell Technology reports its quarterly results after the close on Tuesday, Dec 1. Its stock closed at $144.93 on Monday, up 3.1% for the day but still 54.2% b…
 
-- **[Key earnings reports to watch: AI chips, enterprise software and consumer health](https://finnhub.io/api/news?id=a72353862067b34032e805a9b6b7efaeedb369afd72f3214abd4a0fbeff299d7)**  
+- **[Marvell’s $115 Billion Lumentum Bet Will Overshadow Earnings](https://finnhub.io/api/news?id=f930f844216addce2d2a4f63d49a371ad360608561add8aa1261bf1a28f208e9)**  
 *Yahoo · 2h前*  
-Investing.com -- The calendar is light on mega-caps but heavy on read-throughs. We get AI infrastructure on Tuesday, enterprise software on Wednesday and a cons…
+Marvell is expected to report 52% year-over-year revenue growth, but its deal to acquire Lumentum will take center stage.
 
-- **[Is Jensen Huang's week in Washington a clearing event?](https://finnhub.io/api/news?id=bda2ff0cf61ebaf418c5e484fbbc073fc2e465355e4e7f5849ba0d703421da3e)**  
-*Yahoo · 4h前*  
-Market Hang previews Jensen Huang's testimony before Congress and debates whether a 6-12 month overhang on Nvidia opens the door for AMD, Amazon's chips, and Hu…
+- **[Stock Futures Tick Higher After November’s Choppy AI Trade — NVDA, MRVL, RBRK, NLST In Focus](https://finnhub.io/api/news?id=6cd777e4c0baeba0742e2f797fdd3696db514e6e857e04f02e131d0fa13cb98e)**  
+*Yahoo · 2h前*  
+Brent crude and WTI futures climbed more than 1% as new attacks in the Strait of Hormuz raised supply concerns.
 
 ---
 
@@ -59,4 +59,4 @@ Market Hang previews Jensen Huang's testimony before Congress and debates whethe
 - [TradingView](https://www.tradingview.com/chart/?symbol=MRVL)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-01 07:05 HKT*
+*由 morning_monitor.py 自動生成　2026-12-01 21:04 HKT*
