@@ -1,6 +1,6 @@
 # PLTR — Palantir
 
-> 最後更新：2026-12-01 07:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-01 21:05 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Palantir Technologies Stock: Is It a Buy at Less Than $175?](https://finnhub.io/api/news?id=396648fd952649c091143cfab48d41bd34c83bff4148f7cd3524f012091656f5)**  
-*Yahoo · 3h前*  
-The tech stock is down this year, despite posting some impressive quarterly results.
+- **[Surf Air Mobility Signs OperatorOS Contract with QuikCharter](https://finnhub.io/api/news?id=d66ea4ceeb9ffeb36026453f2bad79309401b80df06d82eff80f26a21dc50714)**  
+*Yahoo · 1h前*  
+LOS ANGELES, December 01, 2026--Surf Air Mobility Inc. (NYSE: SRFM) ("Surf Air Mobility" or the "Company") today announced that the Company has signed a definit…
 
-- **[Is Jensen Huang's week in Washington a clearing event?](https://finnhub.io/api/news?id=bda2ff0cf61ebaf418c5e484fbbc073fc2e465355e4e7f5849ba0d703421da3e)**  
-*Yahoo · 4h前*  
-Market Hang previews Jensen Huang's testimony before Congress and debates whether a 6-12 month overhang on Nvidia opens the door for AMD, Amazon's chips, and Hu…
+- **[Palantir Stock Just Caught 2 More Bullish Calls. It’s a Hot AI Play Again.](https://finnhub.io/api/news?id=6dd2d4ec318948ac36fd070949e79ba29e50f1e007b4c2e40ce56ce8d2df2ef1)**  
+*Yahoo · 2h前*  
+New price targets imply upside of 22% and 63%, respectively.
 
-- **[Palantir Stock Has 40% Upside Potential, According to Wall Street](https://finnhub.io/api/news?id=e4b16e5dc6780ca2491f1656a4f427b45debb1c2165b5bcdc8a976c0db6489fb)**  
-*Yahoo · 5h前*  
-Palantir just posted the fastest growth in its history as a public company, yet the stock keeps sliding while insiders quietly buy. What does the gap between re…
+- **[Palantir bears are winning in 2026. One Wall Street analyst isn't buying it](https://finnhub.io/api/news?id=84b32a2500bdffb8aeec1342167ad93e52c0dcee40c967a836214685234965a2)**  
+*Yahoo · 2h前*  
+Is it time to buy beat up Palantir shares? Possibly.
 
 ---
 
@@ -59,4 +59,4 @@ Palantir just posted the fastest growth in its history as a public company, yet 
 - [TradingView](https://www.tradingview.com/chart/?symbol=PLTR)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-01 07:05 HKT*
+*由 morning_monitor.py 自動生成　2026-12-01 21:05 HKT*
