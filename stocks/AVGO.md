@@ -1,6 +1,6 @@
 # AVGO — 博通
 
-> 最後更新：2026-12-01 07:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-01 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -20,7 +20,7 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $328.55 | — |
+| Gamma Flip | $337.56 | — |
 | Put Wall（支撐） | $300.00 | -7.5% |
 | Call Wall（阻力） | $350.00 | +7.9% |
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Broadcom Replaces Nvidia as Morgan Stanley’s Top Chip Pick, Sees 61.7% Upside](https://finnhub.io/api/news?id=d2ff601ef26edb33336a0a49ed2025b7d420dfe55a77618579203b3ca9ca0346)**  
+- **[Own Marvell Or Broadcom? Watch Cash, Not AI Sales](https://finnhub.io/api/news?id=7b4537cb01b3e4cfea4c4e9488979268608ba2adacfade11bffb21264ef7eee7)**  
 *Yahoo · 1h前*  
-Morgan Stanley has named Broadcom (AVGO) its new Top Pick in the chip sector, replacing Nvidia (NVDA). Analyst Joseph Moore set a $505 price target on Broadcom,…
+Marvell Technology reports its quarterly results after the close on Tuesday, Dec 1. Its stock closed at $144.93 on Monday, up 3.1% for the day but still 54.2% b…
 
-- **[What Does Broadcom (AVGO) Becoming Morgan Stanley’s Top Chip Pick Signal?](https://finnhub.io/api/news?id=750f6a63fb61281678af558e1e818e529b5c9cac363ccc96f92255885a581cc8)**  
-*Yahoo · 1h前*  
-Broadcom (NasdaqGS:AVGO) was named Morgan Stanley's top semiconductor pick, replacing Nvidia, in a new report released this week. The shift comes as memory chip…
-
-- **[5 Stocks That Will Make You Rich in 10 Years](https://finnhub.io/api/news?id=c98f9191549148dba9de42e7a7e6305c7741e8597e3300c92bdf6a9f598191c1)**  
+- **[Should You Buy Broadcom Stock Before the End of 2026?](https://finnhub.io/api/news?id=f1254a5363766141dfcfe6b19d79810c7fa97da499a8022fcf31b6436036c2b7)**  
 *Yahoo · 2h前*  
-The advice from a number of Wall Street’s most prominent investment strategists lately has been pretty much the same: don’t let the short-term market noise get …
+This top chip stock has been struggling over the past year, but its financial performance has been stellar.
+
+- **[Broadcom And 2 Other Top Growth Stocks](https://finnhub.io/api/news?id=e552e999a06120489638b7ad1a0d046aa3fa2dffb05579c262a72dcff735410f)**  
+*Yahoo · 3h前*  
+South Korea’s recent export record on the back of a chip boom shows how fast earnings can scale when demand lines up with the right products. That kind of power…
 
 ---
 
@@ -59,4 +59,4 @@ The advice from a number of Wall Street’s most prominent investment strategist
 - [TradingView](https://www.tradingview.com/chart/?symbol=AVGO)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-01 07:05 HKT*
+*由 morning_monitor.py 自動生成　2026-12-01 21:04 HKT*
