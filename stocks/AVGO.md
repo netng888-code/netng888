@@ -1,6 +1,6 @@
 # AVGO — 博通
 
-> 最後更新：2026-12-01 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-02 07:03 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$324.30** |
-| 今日變動 | ▲ $11.96　(+3.83%) |
+| 現價 | **$341.86** |
+| 今日變動 | ▲ $17.56　(+5.41%) |
 | 持倉數量 | 10 股 |
 | 平均成本 | $378.602 |
-| 未實現盈虧 | ▼ $543　(▼14.3%) |
+| 未實現盈虧 | ▼ $367　(▼9.7%) |
 
 ---
 
@@ -20,27 +20,27 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $337.56 | — |
-| Put Wall（支撐） | $300.00 | -7.5% |
-| Call Wall（阻力） | $350.00 | +7.9% |
+| Gamma Flip | $332.90 | — |
+| Put Wall（支撐） | $300.00 | -12.2% |
+| Call Wall（阻力） | $350.00 | +2.4% |
 
-**狀態：⚠️ 負Gamma區 🔵 中間地帶**
+**狀態：✅ 正Gamma區 🟡 接近Call牆**
 
 ---
 
 ## 📰 最新新聞
 
-- **[Own Marvell Or Broadcom? Watch Cash, Not AI Sales](https://finnhub.io/api/news?id=7b4537cb01b3e4cfea4c4e9488979268608ba2adacfade11bffb21264ef7eee7)**  
+- **[It’s Official: The S&P 500 Just Had Its Worst November Since 2008](https://finnhub.io/api/news?id=4186cac06e436e5863ab9c9248c5be978bb4cd176fed232e24fcf246f65779e7)**  
 *Yahoo · 1h前*  
-Marvell Technology reports its quarterly results after the close on Tuesday, Dec 1. Its stock closed at $144.93 on Monday, up 3.1% for the day but still 54.2% b…
+A record-sized label hides a stranger story: buyers are quietly backing away, Monday's rally left most stocks behind, and one looming Fed date could decide whet…
 
-- **[Should You Buy Broadcom Stock Before the End of 2026?](https://finnhub.io/api/news?id=f1254a5363766141dfcfe6b19d79810c7fa97da499a8022fcf31b6436036c2b7)**  
-*Yahoo · 2h前*  
-This top chip stock has been struggling over the past year, but its financial performance has been stellar.
+- **[Stocks Climb Buoyed By AI Trade as Nvidia Gains on Report of Trump Admin Considering a Stake in the Company](https://finnhub.io/api/news?id=2f1b8ea3ac2b09436585b5c068ddb7ebeb52b591f31cef188af1eb56d5c950e9)**  
+*Yahoo · 1h前*  
+Nvidia's rally came as CEO Jensen Huang defended the company before Congress and an analyst warned that new export restrictions could pose longer-term valuation…
 
-- **[Broadcom And 2 Other Top Growth Stocks](https://finnhub.io/api/news?id=e552e999a06120489638b7ad1a0d046aa3fa2dffb05579c262a72dcff735410f)**  
-*Yahoo · 3h前*  
-South Korea’s recent export record on the back of a chip boom shows how fast earnings can scale when demand lines up with the right products. That kind of power…
+- **[Opinion: SemiAnalysis Sees a Shorter Chip Downturn After the “Worst Start” Since 1994. Nvidia Is the Test](https://finnhub.io/api/news?id=be45dda80ce1185f4e817532b0c848f43e8841a2b81fdb8ab9ad7371017dfc8e)**  
+*Yahoo · 1h前*  
+Key TakeawaysSemiAnalysis says the SOX chip index was down 43% five months after its June peak, the worst start to a chip downturn since 1994. The firm expects …
 
 ---
 
@@ -48,7 +48,7 @@ South Korea’s recent export record on the back of a chip boom shows how fast e
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-01 | 監控 | $324.30 | — | 自動更新 |
+| 2026-12-02 | 監控 | $341.86 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ South Korea’s recent export record on the back of a chip boom shows how fast e
 - [TradingView](https://www.tradingview.com/chart/?symbol=AVGO)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-01 21:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-02 07:03 HKT*
