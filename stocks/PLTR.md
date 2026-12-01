@@ -1,6 +1,6 @@
 # PLTR — Palantir
 
-> 最後更新：2026-12-01 21:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-02 07:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$168.39** |
-| 今日變動 | ▼ $3.78　(-2.20%) |
+| 現價 | **$180.55** |
+| 今日變動 | ▲ $12.16　(+7.22%) |
 | 持倉數量 | 6 股 |
 | 平均成本 | $127.304 |
-| 未實現盈虧 | ▲ $247　(▲32.3%) |
+| 未實現盈虧 | ▲ $319　(▲41.8%) |
 
 ---
 
@@ -20,27 +20,27 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $158.12 | — |
-| Put Wall（支撐） | $160.00 | -5.0% |
-| Call Wall（阻力） | $170.00 | +1.0% |
+| Gamma Flip | $160.23 | — |
+| Put Wall（支撐） | $160.00 | -11.4% |
+| Call Wall（阻力） | $190.00 | +5.2% |
 
-**狀態：✅ 正Gamma區 🔴 逼近Call牆**
+**狀態：✅ 正Gamma區 🔵 中間地帶**
 
 ---
 
 ## 📰 最新新聞
 
-- **[Surf Air Mobility Signs OperatorOS Contract with QuikCharter](https://finnhub.io/api/news?id=d66ea4ceeb9ffeb36026453f2bad79309401b80df06d82eff80f26a21dc50714)**  
+- **[Stocks Climb Buoyed By AI Trade as Nvidia Gains on Report of Trump Admin Considering a Stake in the Company](https://finnhub.io/api/news?id=2f1b8ea3ac2b09436585b5c068ddb7ebeb52b591f31cef188af1eb56d5c950e9)**  
 *Yahoo · 1h前*  
-LOS ANGELES, December 01, 2026--Surf Air Mobility Inc. (NYSE: SRFM) ("Surf Air Mobility" or the "Company") today announced that the Company has signed a definit…
+Nvidia's rally came as CEO Jensen Huang defended the company before Congress and an analyst warned that new export restrictions could pose longer-term valuation…
 
-- **[Palantir Stock Just Caught 2 More Bullish Calls. It’s a Hot AI Play Again.](https://finnhub.io/api/news?id=6dd2d4ec318948ac36fd070949e79ba29e50f1e007b4c2e40ce56ce8d2df2ef1)**  
+- **[Palantir Stock (PLTR) Rises as Bernstein, Stifel Rate It a ‘Buy’; Here’s What’s Driving the Optimism](https://finnhub.io/api/news?id=afede32912118ce4e29b445cfb01ecb03cde3ce98b7be6bcf0010ffc16ccddc5)**  
 *Yahoo · 2h前*  
-New price targets imply upside of 22% and 63%, respectively.
+Palantir Technologies (PLTR) stock trended higher in Tuesday’s premarket trading, as Bernstein and Stifel initiated coverage of the AI-powered data analytics co…
 
-- **[Palantir bears are winning in 2026. One Wall Street analyst isn't buying it](https://finnhub.io/api/news?id=84b32a2500bdffb8aeec1342167ad93e52c0dcee40c967a836214685234965a2)**  
-*Yahoo · 2h前*  
-Is it time to buy beat up Palantir shares? Possibly.
+- **[Palantir Stocks Jump 5.67% as Bernstein Sets $274 Price Target](https://finnhub.io/api/news?id=e6585a325da9782ce10500b9236870c0563528b9b4e4be404e23a55fe36a2886)**  
+*Yahoo · 3h前*  
+Bernstein rates Palantir outperform and projects 54% growth with 69% free cash flow margins next year.
 
 ---
 
@@ -48,7 +48,7 @@ Is it time to buy beat up Palantir shares? Possibly.
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-01 | 監控 | $168.39 | — | 自動更新 |
+| 2026-12-02 | 監控 | $180.55 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ Is it time to buy beat up Palantir shares? Possibly.
 - [TradingView](https://www.tradingview.com/chart/?symbol=PLTR)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-01 21:05 HKT*
+*由 morning_monitor.py 自動生成　2026-12-02 07:04 HKT*
