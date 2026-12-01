@@ -1,6 +1,6 @@
 # INTC — 英特爾 Intel
 
-> 最後更新：2026-12-01 21:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-02 07:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$59.20** |
-| 今日變動 | ▲ $1.80　(+3.14%) |
+| 現價 | **$62.54** |
+| 今日變動 | ▲ $3.34　(+5.64%) |
 | 持倉數量 | 10 股 |
 | 平均成本 | $107.000 |
-| 未實現盈虧 | ▼ $478　(▼44.7%) |
+| 未實現盈虧 | ▼ $445　(▼41.6%) |
 
 ---
 
@@ -20,27 +20,27 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $58.52 | — |
-| Put Wall（支撐） | $55.00 | -7.1% |
-| Call Wall（阻力） | $60.00 | +1.4% |
+| Gamma Flip | $57.90 | — |
+| Put Wall（支撐） | $60.00 | -4.1% |
+| Call Wall（阻力） | $70.00 | +11.9% |
 
-**狀態：✅ 正Gamma區 🔴 逼近Call牆**
+**狀態：✅ 正Gamma區 🔵 中間地帶**
 
 ---
 
 ## 📰 最新新聞
 
-- **[Trump Reportedly ‘Serious’ About US Stake In Nvidia Ahead Of Jensen Huang’s Capitol Hill Appearance](https://finnhub.io/api/news?id=88ced30a8d01fa8553b09fc319e7c991c266860363782a2d2f015ac112d222cb)**  
-*Yahoo · 1h前*  
-According to Semafor, President Donald Trump has not yet discussed the idea directly with Nvidia.
-
-- **[Trump serious about U.S. taking potential stake in Nvidia - Semafor](https://finnhub.io/api/news?id=8054a5bcb4e86ddf3ffa6135936d48d2b784cfa9c44f513940fa883dfd82b39a)**  
-*Yahoo · 1h前*  
-Investing.com - U.S. President Donald Trump’s recent comments about potentially taking a stake in chip giant Nvidia should be taken seriously, Semafor reported …
-
-- **[Trump Suggested US Acquire Equity Stake in Nvidia: Semafor](https://finnhub.io/api/news?id=c2a4b5d457028c071743b2cd00435c0dea8c0ed07aa4e68dbdd3abb54d101a59)**  
+- **[AMD’s Waymo deal: strategic credibility win but limited near-term earnings impact](https://finnhub.io/api/news?id=a4612caf6cd73057b30e839b6cd574c4bd262a55240afd71df27d07d37e946f0)**  
 *Yahoo · 2h前*  
-President Donald Trump has raised the idea of the US government acquiring an equity stake in Nvidia, according to Semafor. Tom Mackenzie reports on Bloomberg Te…
+Investing.com -- Advanced Micro Devices (AMD) is trading at $464.02 (+8.47%) as of Dec 1, 2:48 PM EST. The 52-week range is $188.22–$658.52. The catalyst is a m…
+
+- **[AMD Soars 9% on Multiyear Waymo Chip Deal in One of Physical AI’s “Most Transformative Applications”](https://finnhub.io/api/news?id=3148162f961875761997ce0e0a236db5bc3f052f90b019dc7c3a9429ebf8d742)**  
+*Yahoo · 2h前*  
+Key TakeawaysAMD shares jumped 9% after Waymo picked AMD’s chips for its self-driving platform in a multiyear deal. Neither company gave the deal’s value, and e…
+
+- **[Did President Trump Just Give Another Reason to Buy Nvidia Stock?](https://finnhub.io/api/news?id=b20d5b71e27511d3fccad1898bf71491de67bff423286c2101b476c38ddcf577)**  
+*Yahoo · 2h前*  
+The White House is floating the idea of the government owning a piece of Nvidia. The math makes an actual deal unlikely, but the signal behind it might matter m…
 
 ---
 
@@ -48,7 +48,7 @@ President Donald Trump has raised the idea of the US government acquiring an equ
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-01 | 監控 | $59.20 | — | 自動更新 |
+| 2026-12-02 | 監控 | $62.54 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ President Donald Trump has raised the idea of the US government acquiring an equ
 - [TradingView](https://www.tradingview.com/chart/?symbol=INTC)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-01 21:05 HKT*
+*由 morning_monitor.py 自動生成　2026-12-02 07:04 HKT*
