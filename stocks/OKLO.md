@@ -1,6 +1,6 @@
 # OKLO — Oklo Inc
 
-> 最後更新：2026-12-01 07:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-01 21:05 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Oklo: A Leap Of Faith I Would Not Take](https://finnhub.io/api/news?id=d8898239278902df732684d0b9230fb7a6a78d7adeb2606c80aa96ea11cc31c0)**  
-*SeekingAlpha · 1d前*  
-Oklo's binding 1.2 GW Meta agreement targets first power in 2030, but commercial licensing, interconnection, and fuel remain critical hurdles.
+- **[Abercrombie & Fitch and YETI have been highlighted as Zacks Bull and Bear of the Day](https://finnhub.io/api/news?id=c14a0f62a377082592bdf2944650d89d15c87f8797ea7954ff77c404504db430)**  
+*Yahoo · 6h前*  
+ANF's earnings beat, raised full-year guidance and rising analyst estimates strengthen its growth outlook, while YETI faces demand and cost pressures.
 
-- **[Oklo Wants to Make Nuclear Fuel for Other Companies. Could That Be Its First Real Revenue?](https://finnhub.io/api/news?id=2adc0a456357606a38df318c7589d73187936e9f83cf4a99cd08b5437daa7dd6)**  
-*Yahoo · 1d前*  
-Oklo could sell nuclear fuel before selling electricity.
+- **[Oklo and NuScale Power Climb 6%, Energy Fuels Rises 5%: Is the Worst Over for Nuclear Stocks After Losses of Up to 74% This Year?](https://finnhub.io/api/news?id=ecf514a1eba87dcd0c1e01d1480baabc9d7b2e96a380d5d91d2a82b8ff04313f)**  
+*Yahoo · 19h前*  
+A strong week has lifted three battered nuclear names, but one of them is still carrying a dilution problem and a deal that could slip into 2027. Does the bounc…
 
-- **[Does Oklo (OKLO) Stock Trade Below Fair Value After AI Power Deals?](https://finnhub.io/api/news?id=0d9f464c3138192cdb01339a25d0fc28b12ed43ab2f55216213f6d1315cbe14b)**  
-*Yahoo · 1d前*  
-Oklo has swung sharply in recent years, and with fresh attention on its role in powering energy hungry AI data centers, investors are asking whether the current…
+- **[Nuclear Waste: A Hidden Opportunity to Fuel OKLO's Growth](https://finnhub.io/api/news?id=fdb3a7836434e77c9c161b41743aca1f174c1bd59cb79da9e342e3214b679143)**  
+*Yahoo · 21h前*  
+OKLO plans a 2027 nuclear fuel recycling pilot as it looks to turn spent fuel into a long-term supply source and earn revenue beyond electricity sales.
 
 ---
 
@@ -59,4 +59,4 @@ Oklo has swung sharply in recent years, and with fresh attention on its role in 
 - [TradingView](https://www.tradingview.com/chart/?symbol=OKLO)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-01 07:05 HKT*
+*由 morning_monitor.py 自動生成　2026-12-01 21:05 HKT*
