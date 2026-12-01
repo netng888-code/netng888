@@ -1,6 +1,6 @@
 # NOK — 諾基亞
 
-> 最後更新：2026-12-01 07:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-01 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,9 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Nokia and Utility Connect agree multi-year deal to  modernize the Netherlands critical networks  on 450 MHz band](https://finnhub.io/api/news?id=abc84df06ab5b06788505a1d2f4bebba38b2d6d2de78ad915683fd764fbc9d51)**  
-*Yahoo · 15h前*  
-Press Release Nokia and Utility Connect agree multi-year deal to modernize the Netherlands critical networks on 450 MHz band 30 November 2026 Long-term agreemen…
+- **[Nokia selected by Neysa to scale AI infrastructure in India](https://finnhub.io/api/news?id=81cebd9261b002e777c2cce6040f53b291aff6268090173a49f839b2d60a87d1)**  
+*Yahoo · 6h前*  
+Press Release Nokia selected by Neysa to scale AI infrastructure in India Neysa selects Nokia to provide the AI networking foundation for its AMD Instinct™ MI35…
+
+- **[Nokia Corporation’s Financial Calendar for 2027](https://finnhub.io/api/news?id=f439c28f1d7c1f91410554073ec341b637e9b11cc94a73c778bc68453f8eb49b)**  
+*Yahoo · 7h前*  
+Nokia CorporationStock Exchange Release1 December 2026 at 8:00 EETNokia Corporation’s Financial Calendar for 2027 Espoo, Finland – In this stock exchange releas…
+
+- **[European Equities Traded in the US as American Depositary Receipts Decline in Monday Trading](https://finnhub.io/api/news?id=1f3a4fdcf88a485ec5e2689331709da88f17b2829b610489470461ba64a95871)**  
+*Yahoo · 20h前*  
+European equities traded in the US as American depositary receipts started the week lower late Monda
 
 ---
 
@@ -51,4 +59,4 @@ Press Release Nokia and Utility Connect agree multi-year deal to modernize the N
 - [TradingView](https://www.tradingview.com/chart/?symbol=NOK)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-01 07:05 HKT*
+*由 morning_monitor.py 自動生成　2026-12-01 21:04 HKT*
