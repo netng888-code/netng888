@@ -1,6 +1,6 @@
 # OKLO — Oklo Inc
 
-> 最後更新：2026-12-01 21:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-02 07:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$21.64** |
-| 今日變動 | ▲ $0.79　(+3.79%) |
+| 現價 | **$23.06** |
+| 今日變動 | ▲ $1.42　(+6.56%) |
 | 持倉數量 | 40 股 |
 | 平均成本 | $30.059 |
-| 未實現盈虧 | ▼ $337　(▼28.0%) |
+| 未實現盈虧 | ▼ $280　(▼23.3%) |
 
 ---
 
@@ -20,27 +20,27 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $21.82 | — |
-| Put Wall（支撐） | $20.00 | -7.6% |
-| Call Wall（阻力） | $25.00 | +15.5% |
+| Gamma Flip | $20.95 | — |
+| Put Wall（支撐） | $20.00 | -13.3% |
+| Call Wall（阻力） | $25.00 | +8.4% |
 
-**狀態：⚠️ 負Gamma區 🔵 中間地帶**
+**狀態：✅ 正Gamma區 🔵 中間地帶**
 
 ---
 
 ## 📰 最新新聞
 
+- **[Snap To Rally Over 30%? Here Are 10 Top Analyst Forecasts For Tuesday](https://finnhub.io/api/news?id=ae3002cf8564e7bef600fc3e9b31e6721a5dd178b1b8330523cd6ff179c78eca)**  
+*Benzinga · 13h前*  
+Analysts cut targets for Casey’s, Ashland, Artivion and Vicor; raised targets for Cogent, Cemex and MoonLake, with mixed ratings.
+
+- **[B of A Securities Maintains Buy on Oklo, Lowers Price Target to $40](https://finnhub.io/api/news?id=ca884aa7fa1014c41d95943ea0dc54d4bbb479e5e5e563bd7f65bd770ffc3115)**  
+*Benzinga · 13h前*  
+B of A Securities  analyst Rinny Singh   maintains Oklo (NYSE:OKLO) with a Buy and lowers the price target from $80 to $40.
+
 - **[Abercrombie & Fitch and YETI have been highlighted as Zacks Bull and Bear of the Day](https://finnhub.io/api/news?id=c14a0f62a377082592bdf2944650d89d15c87f8797ea7954ff77c404504db430)**  
-*Yahoo · 6h前*  
+*Yahoo · 16h前*  
 ANF's earnings beat, raised full-year guidance and rising analyst estimates strengthen its growth outlook, while YETI faces demand and cost pressures.
-
-- **[Oklo and NuScale Power Climb 6%, Energy Fuels Rises 5%: Is the Worst Over for Nuclear Stocks After Losses of Up to 74% This Year?](https://finnhub.io/api/news?id=ecf514a1eba87dcd0c1e01d1480baabc9d7b2e96a380d5d91d2a82b8ff04313f)**  
-*Yahoo · 19h前*  
-A strong week has lifted three battered nuclear names, but one of them is still carrying a dilution problem and a deal that could slip into 2027. Does the bounc…
-
-- **[Nuclear Waste: A Hidden Opportunity to Fuel OKLO's Growth](https://finnhub.io/api/news?id=fdb3a7836434e77c9c161b41743aca1f174c1bd59cb79da9e342e3214b679143)**  
-*Yahoo · 21h前*  
-OKLO plans a 2027 nuclear fuel recycling pilot as it looks to turn spent fuel into a long-term supply source and earn revenue beyond electricity sales.
 
 ---
 
@@ -48,7 +48,7 @@ OKLO plans a 2027 nuclear fuel recycling pilot as it looks to turn spent fuel in
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-01 | 監控 | $21.64 | — | 自動更新 |
+| 2026-12-02 | 監控 | $23.06 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ OKLO plans a 2027 nuclear fuel recycling pilot as it looks to turn spent fuel in
 - [TradingView](https://www.tradingview.com/chart/?symbol=OKLO)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-01 21:05 HKT*
+*由 morning_monitor.py 自動生成　2026-12-02 07:04 HKT*
