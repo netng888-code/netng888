@@ -1,6 +1,6 @@
 # GOOGL — 谷歌-A
 
-> 最後更新：2026-12-02 07:03 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-02 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[How Decagon maintains its competitive edge over larger AI builders](https://finnhub.io/api/news?id=c7047e422db9907f816dd0fc5688469eaa38118c3cbee1a2033810c5b07d4527)**  
+- **[Apple Wins Appeal Against $502 Million Patent Fee in Optis Dispute](https://finnhub.io/api/news?id=e66e0373e9084a478111b549625825630d6848e0a229017e8e40ae9af7b58b76)**  
 *Yahoo · 1h前*  
-Decagon co-founder and CEO Jesse Zhang joins Deirdre Bosa for a discussion about the competitive advantage that the AI agent builder tries to maintain over larg…
+Apple (AAPL) won a unanimous UK Supreme Court appeal against a $502 million Optis patent award, with
 
-- **[It’s Official: The S&P 500 Just Had Its Worst November Since 2008](https://finnhub.io/api/news?id=4186cac06e436e5863ab9c9248c5be978bb4cd176fed232e24fcf246f65779e7)**  
-*Yahoo · 1h前*  
-A record-sized label hides a stranger story: buyers are quietly backing away, Monday's rally left most stocks behind, and one looming Fed date could decide whet…
+- **[The Equinix CEO checks 282 data centers before checking her email](https://finnhub.io/api/news?id=ed4f6ca60dfe1adbe02ec87ff1295beae8a13c4e628fe26360c388e70ead8834)**  
+*Yahoo · 2h前*  
+Equinix CEO & President Adaire Fox-Martin takes host Ryan Patel through a day in her life and opens up about being a first-time CEO, navigating the backlash ove…
 
-- **[Ranking the Best "Magnificent Seven" Stocks to Buy for 2027. Here's My No. 1 Pick.](https://finnhub.io/api/news?id=21aa4d6450bdd6fe1b88314d07050ec3f10a752a8808805855bf030cbe6a10fb)**  
-*Yahoo · 1h前*  
-Alphabet spans nearly every layer of AI, from custom chips to self-driving cars.
+- **[Nvidia, Alphabet, Oracle, and Meta Platforms Are Rattling Wall Street With This $20 Billion Warning](https://finnhub.io/api/news?id=18304458f3263a9db4ccd88740852d75b6b71e942001f7ae899e774ac5c42d8f)**  
+*Yahoo · 2h前*  
+The people who know Nvidia, Alphabet, Oracle, and Meta Platforms best are sending all the wrong signals.
 
 ---
 
@@ -59,4 +59,4 @@ Alphabet spans nearly every layer of AI, from custom chips to self-driving cars.
 - [TradingView](https://www.tradingview.com/chart/?symbol=GOOGL)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-02 07:03 HKT*
+*由 morning_monitor.py 自動生成　2026-12-02 21:04 HKT*
