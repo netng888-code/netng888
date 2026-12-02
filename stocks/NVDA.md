@@ -1,6 +1,6 @@
 # NVDA — 英偉達
 
-> 最後更新：2026-12-02 07:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-02 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Dow Jones Futures: Market Clears Key Level As Nvidia, Bloom Energy Lead AI Rebound](https://finnhub.io/api/news?id=bde4974c3daf06e51cc02042986cc2b30b4da5b422cedafa2af27888193e1e69)**  
+- **[Dow Jones Futures Rise, Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96](https://finnhub.io/api/news?id=28fd7ca7437ca467bd3fed7a0a683d0c7cc930c59694ba7503318c9fae235e93)**  
 *Yahoo · 1h前*  
-Dow Jones futures: Stock market indexes cleared a hurdle, but with more to come. Nvidia and Bloom Energy led AI stocks. Okta led earnings movers.
+The market rally cleared a hurdle, with more to come. GitLab, Okta lead key overnight earnings. Warren Buffett has died at age 96.
 
-- **[Vestis Corporation Q4 2026 Earnings Call Summary](https://finnhub.io/api/news?id=afbe2e72e4d903c302171b8dbcf3809075defd5b05a92757f7ca8094ee24cc65)**  
+- **[AI Chips Today - AI-Driven Market Boom Expected in Data Center Growth](https://finnhub.io/api/news?id=01a2796750dc5d662e25aef78459fc3a9da78650ee15fc7da54ed4bbc49f3bcd)**  
 *Yahoo · 1h前*  
-Moby summary of Vestis Corporation's Q4 2026 earnings call
+Recent developments in the AI chips sector highlight significant growth potential within the data center accelerator market, as detailed in a BCC Research repor…
 
-- **[Amber International Holding Ltd Q3 2026 Earnings Call Summary](https://finnhub.io/api/news?id=e542b32d26cd774e419ac32a04ece853c2ba98fefadbb690ed3ab44b569123af)**  
+- **[Palantir Just Got $15 Million Vote of Confidence From Billionaire Stanley Druckenmiller](https://finnhub.io/api/news?id=5b54b468e4b992a02db73d1aa373d52e65aeed0a4f7c013e68a6b9e3556157b4)**  
 *Yahoo · 1h前*  
-Moby summary of Amber International Holding Ltd's Q3 2026 earnings call
+Druckenmiller Snaps Up Palantir Shares After Selling Nvidia and Exiting the AI Stock
 
 ---
 
@@ -59,4 +59,4 @@ Moby summary of Amber International Holding Ltd's Q3 2026 earnings call
 - [TradingView](https://www.tradingview.com/chart/?symbol=NVDA)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-02 07:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-02 21:04 HKT*
