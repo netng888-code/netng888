@@ -1,6 +1,6 @@
 # META — Meta Platforms
 
-> 最後更新：2026-12-02 07:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-02 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[AMD’s AI Growth Could Outrun Wall Street’s Forecasts](https://finnhub.io/api/news?id=b7d1b2c3a40750d8ae105d275f1b09d84a7733879d60c50a5d29027246d38e31)**  
-*Yahoo · 1h前*  
-Advanced Micro Devices (AMD) has two artificial intelligence (AI) businesses gaining momentum, and I think Wall Street may still underestimate their combined ea…
+- **[Nvidia, Alphabet, Oracle, and Meta Platforms Are Rattling Wall Street With This $20 Billion Warning](https://finnhub.io/api/news?id=18304458f3263a9db4ccd88740852d75b6b71e942001f7ae899e774ac5c42d8f)**  
+*Yahoo · 2h前*  
+The people who know Nvidia, Alphabet, Oracle, and Meta Platforms best are sending all the wrong signals.
 
-- **[Ranking the Best "Magnificent Seven" Stocks to Buy for 2027. Here's My No. 1 Pick.](https://finnhub.io/api/news?id=21aa4d6450bdd6fe1b88314d07050ec3f10a752a8808805855bf030cbe6a10fb)**  
-*Yahoo · 1h前*  
-Alphabet spans nearly every layer of AI, from custom chips to self-driving cars.
+- **[Market Chatter: India Gives WhatsApp Deadline to Comply With SIM-Binding Rules](https://finnhub.io/api/news?id=6a3444b366bb1560565e03c0a670a7533fd59f5693b02b38137f8ab749647ec6)**  
+*Yahoo · 2h前*  
+Meta's (META) WhatsApp has resisted India's requirements to stop working when a phone's SIM card is
 
-- **[BTM power sector outlook: GE Vernova, Vertiv, Williams and Liberty Energy compared](https://finnhub.io/api/news?id=2c1b5423595ea856d945ba1584c533f635d6a419b146183c6c55b5610bd283f7)**  
-*Yahoo · 1h前*  
-Investing.com -- Behind-the-meter power generation has become a serious business as data centers look to bypass utility interconnection queues that stretch 24 t…
+- **[Reddit (RDDT) vs. META and PINS: Can Reddit Turn Its Loyal User Base Into a Sustainable Growth Engine?](https://finnhub.io/api/news?id=1b8e6373078cfac1ecd143ff0387631fe2c09228997b6c27dca72713db8ffc78)**  
+*Yahoo · 3h前*  
+Is RDDT a good stock to buy? We came across a bullish thesis on Reddit, Inc. on BSNT Finance’s Substack. Since the thesis was published on August 25th, when RDD…
 
 ---
 
@@ -59,4 +59,4 @@ Investing.com -- Behind-the-meter power generation has become a serious business
 - [TradingView](https://www.tradingview.com/chart/?symbol=META)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-02 07:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-02 21:04 HKT*
