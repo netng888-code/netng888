@@ -1,6 +1,6 @@
 # OKLO — Oklo Inc
 
-> 最後更新：2026-12-02 07:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-02 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Snap To Rally Over 30%? Here Are 10 Top Analyst Forecasts For Tuesday](https://finnhub.io/api/news?id=ae3002cf8564e7bef600fc3e9b31e6721a5dd178b1b8330523cd6ff179c78eca)**  
-*Benzinga · 13h前*  
-Analysts cut targets for Casey’s, Ashland, Artivion and Vicor; raised targets for Cogent, Cemex and MoonLake, with mixed ratings.
+- **[OKLO, SMR Stocks Slump Overnight After Analyst Slashes Price Targets On The Nuclear Companies](https://finnhub.io/api/news?id=a30016cc59256db490fc24d0aee5a50f54f80819f783f194b5b87aedde3dc9a1)**  
+*Yahoo · 8h前*  
+Bank of America slashed the price target on Oklo to $40 and lowered NuScale Power’s target to $4.
 
-- **[B of A Securities Maintains Buy on Oklo, Lowers Price Target to $40](https://finnhub.io/api/news?id=ca884aa7fa1014c41d95943ea0dc54d4bbb479e5e5e563bd7f65bd770ffc3115)**  
-*Benzinga · 13h前*  
-B of A Securities  analyst Rinny Singh   maintains Oklo (NYSE:OKLO) with a Buy and lowers the price target from $80 to $40.
+- **[Oklo (OKLO) Reaches Criticality At First DOE Authorized Private Greenfield Reactor](https://finnhub.io/api/news?id=92e0ca3ab59d68ef0cc76dcfe1d0703d9fe4d1dd8580dd93c9a369bf20b761da)**  
+*Yahoo · 12h前*  
+Oklo (NYSE:OKLO) reported that its Groves Isotope Test Reactor achieved initial criticality on privately owned greenfield land. The reactor is the first to reac…
 
-- **[Abercrombie & Fitch and YETI have been highlighted as Zacks Bull and Bear of the Day](https://finnhub.io/api/news?id=c14a0f62a377082592bdf2944650d89d15c87f8797ea7954ff77c404504db430)**  
+- **[Oklo price target halved by UBS as Aurora reactor timeline slips to 2029](https://finnhub.io/api/news?id=3c9bfb69b3dd490ed9531a50aca539580f99e20abb1adbc285a28659a3b80db0)**  
 *Yahoo · 16h前*  
-ANF's earnings beat, raised full-year guidance and rising analyst estimates strengthen its growth outlook, while YETI faces demand and cost pressures.
+Oklo Inc (NYSE:OKLO) had its price target halved by UBS after the investment bank pushed back its expected first deployment of the company's Aurora nuclear reac…
 
 ---
 
@@ -59,4 +59,4 @@ ANF's earnings beat, raised full-year guidance and rising analyst estimates stre
 - [TradingView](https://www.tradingview.com/chart/?symbol=OKLO)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-02 07:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-02 21:04 HKT*
