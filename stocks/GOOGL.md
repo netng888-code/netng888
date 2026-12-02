@@ -1,6 +1,6 @@
 # GOOGL — 谷歌-A
 
-> 最後更新：2026-12-02 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-03 07:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$299.98** |
-| 今日變動 | ▲ $4.82　(+1.63%) |
+| 現價 | **$291.63** |
+| 今日變動 | ▼ $8.35　(-2.78%) |
 | 持倉數量 | 20 股 |
 | 平均成本 | $245.040 |
-| 未實現盈虧 | ▲ $1,099　(▲22.4%) |
+| 未實現盈虧 | ▲ $932　(▲19.0%) |
 
 ---
 
@@ -20,27 +20,27 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $282.55 | — |
-| Put Wall（支撐） | $290.00 | -3.3% |
-| Call Wall（阻力） | $300.00 | +0.0% |
+| Gamma Flip | $284.01 | — |
+| Put Wall（支撐） | $290.00 | -0.6% |
+| Call Wall（阻力） | $300.00 | +2.9% |
 
-**狀態：✅ 正Gamma區 🔴 逼近Call牆**
+**狀態：✅ 正Gamma區 🟡 接近Call牆**
 
 ---
 
 ## 📰 最新新聞
 
-- **[Apple Wins Appeal Against $502 Million Patent Fee in Optis Dispute](https://finnhub.io/api/news?id=e66e0373e9084a478111b549625825630d6848e0a229017e8e40ae9af7b58b76)**  
+- **[Do enterprises need to have the latest AI models?](https://finnhub.io/api/news?id=7690320c58b6e37c43d86f52a836b137bb10ac3eb0a8e7267b457a32e16e423e)**  
 *Yahoo · 1h前*  
-Apple (AAPL) won a unanimous UK Supreme Court appeal against a $502 million Optis patent award, with
+01 Advisors Co-Founder, Managing Partner, and former Twitter CEO Dick Costolo joins Deirdre Bosa Live to discuss Amazon  (AMZN) and Google's (GOOG) launch of ne…
 
-- **[The Equinix CEO checks 282 data centers before checking her email](https://finnhub.io/api/news?id=ed4f6ca60dfe1adbe02ec87ff1295beae8a13c4e628fe26360c388e70ead8834)**  
-*Yahoo · 2h前*  
-Equinix CEO & President Adaire Fox-Martin takes host Ryan Patel through a day in her life and opens up about being a first-time CEO, navigating the backlash ove…
+- **[Stock Market Today: Dow Jumps 300 Points As Nvidia Slides; Salesforce Slumps On Weak Outlook (Live Coverage)](https://finnhub.io/api/news?id=8f8934d5d8cb288854c0a58a78455442e8afaccfdb3b031530b9771723da8d1c)**  
+*Yahoo · 1h前*  
+The Dow Jones keeps rising on the stock market today, but the Nasdaq is down on tech earnings and lawmakers ripping Nvidia CEO Jensen Huang.
 
-- **[Nvidia, Alphabet, Oracle, and Meta Platforms Are Rattling Wall Street With This $20 Billion Warning](https://finnhub.io/api/news?id=18304458f3263a9db4ccd88740852d75b6b71e942001f7ae899e774ac5c42d8f)**  
-*Yahoo · 2h前*  
-The people who know Nvidia, Alphabet, Oracle, and Meta Platforms best are sending all the wrong signals.
+- **[US Equity Markets Mixed Amid Rising Government Bond Yields, Crude Oil Prices](https://finnhub.io/api/news?id=c3897791c4920ac5d55c74fa5a539c0bdf12a233a3982135f8d44720ebcbd968)**  
+*Yahoo · 1h前*  
+US equity indexes were mixed Wednesday amid gains across all sectors, except communication services
 
 ---
 
@@ -48,7 +48,7 @@ The people who know Nvidia, Alphabet, Oracle, and Meta Platforms best are sendin
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-02 | 監控 | $299.98 | — | 自動更新 |
+| 2026-12-03 | 監控 | $291.63 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ The people who know Nvidia, Alphabet, Oracle, and Meta Platforms best are sendin
 - [TradingView](https://www.tradingview.com/chart/?symbol=GOOGL)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-02 21:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-03 07:04 HKT*
