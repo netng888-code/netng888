@@ -1,6 +1,6 @@
 # PLTR — Palantir
 
-> 最後更新：2026-12-02 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-03 07:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$180.55** |
-| 今日變動 | ▲ $12.16　(+7.22%) |
+| 現價 | **$183.84** |
+| 今日變動 | ▲ $3.29　(+1.82%) |
 | 持倉數量 | 6 股 |
 | 平均成本 | $127.304 |
-| 未實現盈虧 | ▲ $319　(▲41.8%) |
+| 未實現盈虧 | ▲ $339　(▲44.4%) |
 
 ---
 
@@ -20,9 +20,9 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $160.23 | — |
-| Put Wall（支撐） | $160.00 | -11.4% |
-| Call Wall（阻力） | $190.00 | +5.2% |
+| Gamma Flip | $162.32 | — |
+| Put Wall（支撐） | $170.00 | -7.5% |
+| Call Wall（阻力） | $190.00 | +3.4% |
 
 **狀態：✅ 正Gamma區 🔵 中間地帶**
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Palantir Just Got $15 Million Vote of Confidence From Billionaire Stanley Druckenmiller](https://finnhub.io/api/news?id=5b54b468e4b992a02db73d1aa373d52e65aeed0a4f7c013e68a6b9e3556157b4)**  
-*Yahoo · 1h前*  
-Druckenmiller Snaps Up Palantir Shares After Selling Nvidia and Exiting the AI Stock
+- **[Datadog vs. Palantir Technologies: Which Tech Stock Is a Better Buy for 2027?](https://finnhub.io/api/news?id=a213a4da0f26609f88f437d1b96b64fcab229d9a61cf3a0202b93ff5cba5ea3f)**  
+*Yahoo · 2h前*  
+Palantir's revenue growth outpaced Datadog's over the past year, but its valuation multiples tell a very different story for buyers weighing 2027.
 
-- **[Palantir Unveils Major £1.34M Apprenticeship Pledge to Expand the Health and Social Care Workforce Across England](https://finnhub.io/api/news?id=0a7ab50bb4466ea12d3b6a7a70bb126749a8b10ebd3da15e0ed681e54bc1a0d4)**  
-*Yahoo · 1h前*  
-LONDON, December 02, 2026--Palantir has committed up to £1.34 million in apprenticeship levy funding to fully cover the training and assessment costs for appren…
+- **[Palantir Technologies (PLTR) Wins Fresh Analyst Backing, Is The Stock Fully Valued?](https://finnhub.io/api/news?id=e93e69f3661f066632f417dd068442c4f446adeb6004a451c1047ef6d7560642)**  
+*Yahoo · 2h前*  
+Palantir Technologies (PLTR) is back in focus after fresh Buy and Outperform ratings from Bernstein and Stifel, a new multi-year AI deal with FIS in Europe, and…
 
-- **[Cathie Wood Just Sold $8 Million of Palantir Across 2 ARK Funds](https://finnhub.io/api/news?id=00ded717f83a9528b0ff9b2027aadc1677fc19bc431e6871af3c1dd17a2e0476)**  
+- **[AI Partnership Altering The Investment Case For Palantir Stock (PLTR)?](https://finnhub.io/api/news?id=251fefe732dbabd65bafbc9eb3e59457447b26494a9c0957126975e1e11992ae)**  
 *Yahoo · 3h前*  
-Key TakeawaysCathie Wood’s ARK Invest sold 43,566 Palantir shares across two ETFs on Tuesday, worth about $8 million at that day’s close. That’s a small part of…
+Palantir Technologies secured a multi-year AI software partnership with pharmaceutical manufacturer F.I.S. Fabbrica Italiana Sintetici to deploy Foundry and its…
 
 ---
 
@@ -48,7 +48,7 @@ Key TakeawaysCathie Wood’s ARK Invest sold 43,566 Palantir shares across two E
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-02 | 監控 | $180.55 | — | 自動更新 |
+| 2026-12-03 | 監控 | $183.84 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ Key TakeawaysCathie Wood’s ARK Invest sold 43,566 Palantir shares across two E
 - [TradingView](https://www.tradingview.com/chart/?symbol=PLTR)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-02 21:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-03 07:04 HKT*
