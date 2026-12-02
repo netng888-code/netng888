@@ -1,6 +1,6 @@
 # AVGO — 博通
 
-> 最後更新：2026-12-02 07:03 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-02 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[It’s Official: The S&P 500 Just Had Its Worst November Since 2008](https://finnhub.io/api/news?id=4186cac06e436e5863ab9c9248c5be978bb4cd176fed232e24fcf246f65779e7)**  
+- **[AI Chips Today - AI-Driven Market Boom Expected in Data Center Growth](https://finnhub.io/api/news?id=01a2796750dc5d662e25aef78459fc3a9da78650ee15fc7da54ed4bbc49f3bcd)**  
 *Yahoo · 1h前*  
-A record-sized label hides a stranger story: buyers are quietly backing away, Monday's rally left most stocks behind, and one looming Fed date could decide whet…
+Recent developments in the AI chips sector highlight significant growth potential within the data center accelerator market, as detailed in a BCC Research repor…
 
-- **[Stocks Climb Buoyed By AI Trade as Nvidia Gains on Report of Trump Admin Considering a Stake in the Company](https://finnhub.io/api/news?id=2f1b8ea3ac2b09436585b5c068ddb7ebeb52b591f31cef188af1eb56d5c950e9)**  
+- **[Jim Cramer: “Anthropic Is Very Much the Key, Not Nvidia.” Its Stock Is Back Above $100](https://finnhub.io/api/news?id=6d1285074a53fad270ed441895087c29ebb0035bd3998f9896f26846c274f380)**  
 *Yahoo · 1h前*  
-Nvidia's rally came as CEO Jensen Huang defended the company before Congress and an analyst warned that new export restrictions could pose longer-term valuation…
+Key TakeawaysAnthropic closed at a record on Monday after briefly trading below its $83 IPO price last week, then set another record on Tuesday. Jim Cramer says…
 
-- **[Opinion: SemiAnalysis Sees a Shorter Chip Downturn After the “Worst Start” Since 1994. Nvidia Is the Test](https://finnhub.io/api/news?id=be45dda80ce1185f4e817532b0c848f43e8841a2b81fdb8ab9ad7371017dfc8e)**  
+- **[OpenAI Reportedly in Talks to Deploy 300 MW of Custom AI Chips at SB Energy’s Texas Data Centre](https://finnhub.io/api/news?id=adc4fabf6c39413eb35bc4df48992d0b2cce93b22436582008db52d59fa13a7d)**  
 *Yahoo · 1h前*  
-Key TakeawaysSemiAnalysis says the SOX chip index was down 43% five months after its June peak, the worst start to a chip downturn since 1994. The firm expects …
+OpenAI (NASDAQ:OAI) is reportedly negotiating with SoftBank-backed SB Energy to deploy approximately 300 megawatts of its custom-designed Jalapeno chips at a da…
 
 ---
 
@@ -59,4 +59,4 @@ Key TakeawaysSemiAnalysis says the SOX chip index was down 43% five months after
 - [TradingView](https://www.tradingview.com/chart/?symbol=AVGO)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-02 07:03 HKT*
+*由 morning_monitor.py 自動生成　2026-12-02 21:04 HKT*
