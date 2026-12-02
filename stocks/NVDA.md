@@ -1,6 +1,6 @@
 # NVDA — 英偉達
 
-> 最後更新：2026-12-02 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-03 07:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$156.67** |
-| 今日變動 | ▲ $4.12　(+2.70%) |
+| 現價 | **$151.72** |
+| 今日變動 | ▼ $4.95　(-3.16%) |
 | 持倉數量 | 30 股 |
 | 平均成本 | $176.042 |
-| 未實現盈虧 | ▼ $581　(▼11.0%) |
+| 未實現盈虧 | ▼ $730　(▼13.8%) |
 
 ---
 
@@ -20,27 +20,27 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $152.80 | — |
-| Put Wall（支撐） | $150.00 | -4.3% |
-| Call Wall（阻力） | $170.00 | +8.5% |
+| Gamma Flip | $153.36 | — |
+| Put Wall（支撐） | $150.00 | -1.1% |
+| Call Wall（阻力） | $170.00 | +12.0% |
 
-**狀態：✅ 正Gamma區 🔵 中間地帶**
+**狀態：⚠️ 負Gamma區 🟢 逼近Put牆支撐**
 
 ---
 
 ## 📰 最新新聞
 
-- **[Dow Jones Futures Rise, Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96](https://finnhub.io/api/news?id=28fd7ca7437ca467bd3fed7a0a683d0c7cc930c59694ba7503318c9fae235e93)**  
+- **[Signet Jewelers Limited Q3 2027 Earnings Call Summary](https://finnhub.io/api/news?id=c4d1b1b81ab8bbd63c44e1b58bb2245df9144584ebc75be6815e6107d654b73f)**  
 *Yahoo · 1h前*  
-The market rally cleared a hurdle, with more to come. GitLab, Okta lead key overnight earnings. Warren Buffett has died at age 96.
+Moby summary of Signet Jewelers Limited's Q3 2027 earnings call
 
-- **[AI Chips Today - AI-Driven Market Boom Expected in Data Center Growth](https://finnhub.io/api/news?id=01a2796750dc5d662e25aef78459fc3a9da78650ee15fc7da54ed4bbc49f3bcd)**  
+- **[Dow Jones Futures Fall As Salesforce Leads Earnings Movers; Nvidia's Huang Faces Senate Hearing](https://finnhub.io/api/news?id=46e7ee853218cac4823fa5e104747004cb519d226e60ca515408eeb7ebd79e18)**  
 *Yahoo · 1h前*  
-Recent developments in the AI chips sector highlight significant growth potential within the data center accelerator market, as detailed in a BCC Research repor…
+Stocks were mixed but ended off lows. Salesforce led earnings movers late. Nvidia CEO Huang faces a Senate panel Thursday.
 
-- **[Palantir Just Got $15 Million Vote of Confidence From Billionaire Stanley Druckenmiller](https://finnhub.io/api/news?id=5b54b468e4b992a02db73d1aa373d52e65aeed0a4f7c013e68a6b9e3556157b4)**  
+- **[Macy's, Inc. Q3 2026 Earnings Call Summary](https://finnhub.io/api/news?id=9e370c58fa023b5e49a848c8a8dc93ce71f85080bf430244f0174f763cf400c6)**  
 *Yahoo · 1h前*  
-Druckenmiller Snaps Up Palantir Shares After Selling Nvidia and Exiting the AI Stock
+Moby summary of Macy's, Inc.'s Q3 2026 earnings call
 
 ---
 
@@ -48,7 +48,7 @@ Druckenmiller Snaps Up Palantir Shares After Selling Nvidia and Exiting the AI S
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-02 | 監控 | $156.67 | — | 自動更新 |
+| 2026-12-03 | 監控 | $151.72 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ Druckenmiller Snaps Up Palantir Shares After Selling Nvidia and Exiting the AI S
 - [TradingView](https://www.tradingview.com/chart/?symbol=NVDA)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-02 21:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-03 07:04 HKT*
