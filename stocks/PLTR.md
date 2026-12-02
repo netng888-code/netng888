@@ -1,6 +1,6 @@
 # PLTR — Palantir
 
-> 最後更新：2026-12-02 07:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-02 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Stocks Climb Buoyed By AI Trade as Nvidia Gains on Report of Trump Admin Considering a Stake in the Company](https://finnhub.io/api/news?id=2f1b8ea3ac2b09436585b5c068ddb7ebeb52b591f31cef188af1eb56d5c950e9)**  
+- **[Palantir Just Got $15 Million Vote of Confidence From Billionaire Stanley Druckenmiller](https://finnhub.io/api/news?id=5b54b468e4b992a02db73d1aa373d52e65aeed0a4f7c013e68a6b9e3556157b4)**  
 *Yahoo · 1h前*  
-Nvidia's rally came as CEO Jensen Huang defended the company before Congress and an analyst warned that new export restrictions could pose longer-term valuation…
+Druckenmiller Snaps Up Palantir Shares After Selling Nvidia and Exiting the AI Stock
 
-- **[Palantir Stock (PLTR) Rises as Bernstein, Stifel Rate It a ‘Buy’; Here’s What’s Driving the Optimism](https://finnhub.io/api/news?id=afede32912118ce4e29b445cfb01ecb03cde3ce98b7be6bcf0010ffc16ccddc5)**  
-*Yahoo · 2h前*  
-Palantir Technologies (PLTR) stock trended higher in Tuesday’s premarket trading, as Bernstein and Stifel initiated coverage of the AI-powered data analytics co…
+- **[Palantir Unveils Major £1.34M Apprenticeship Pledge to Expand the Health and Social Care Workforce Across England](https://finnhub.io/api/news?id=0a7ab50bb4466ea12d3b6a7a70bb126749a8b10ebd3da15e0ed681e54bc1a0d4)**  
+*Yahoo · 1h前*  
+LONDON, December 02, 2026--Palantir has committed up to £1.34 million in apprenticeship levy funding to fully cover the training and assessment costs for appren…
 
-- **[Palantir Stocks Jump 5.67% as Bernstein Sets $274 Price Target](https://finnhub.io/api/news?id=e6585a325da9782ce10500b9236870c0563528b9b4e4be404e23a55fe36a2886)**  
+- **[Cathie Wood Just Sold $8 Million of Palantir Across 2 ARK Funds](https://finnhub.io/api/news?id=00ded717f83a9528b0ff9b2027aadc1677fc19bc431e6871af3c1dd17a2e0476)**  
 *Yahoo · 3h前*  
-Bernstein rates Palantir outperform and projects 54% growth with 69% free cash flow margins next year.
+Key TakeawaysCathie Wood’s ARK Invest sold 43,566 Palantir shares across two ETFs on Tuesday, worth about $8 million at that day’s close. That’s a small part of…
 
 ---
 
@@ -59,4 +59,4 @@ Bernstein rates Palantir outperform and projects 54% growth with 69% free cash f
 - [TradingView](https://www.tradingview.com/chart/?symbol=PLTR)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-02 07:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-02 21:04 HKT*
