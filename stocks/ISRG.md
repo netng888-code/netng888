@@ -1,6 +1,6 @@
 # ISRG — 直覺外科公司
 
-> 最後更新：2026-12-02 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-03 07:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$416.49** |
-| 今日變動 | ▼ $12.34　(-2.88%) |
+| 現價 | **$420.49** |
+| 今日變動 | ▲ $4.00　(+0.96%) |
 | 持倉數量 | 2 股 |
 | 平均成本 | $453.100 |
-| 未實現盈虧 | ▼ $73　(▼8.1%) |
+| 未實現盈虧 | ▼ $65　(▼7.2%) |
 
 ---
 
@@ -20,27 +20,27 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $417.64 | — |
-| Put Wall（支撐） | $400.00 | -4.0% |
-| Call Wall（阻力） | $450.00 | +8.0% |
+| Gamma Flip | $416.92 | — |
+| Put Wall（支撐） | $400.00 | -4.9% |
+| Call Wall（阻力） | $450.00 | +7.0% |
 
-**狀態：⚠️ 負Gamma區 🔵 中間地帶**
+**狀態：✅ 正Gamma區 🔵 中間地帶**
 
 ---
 
 ## 📰 最新新聞
 
-- **[Intuitive Surgical (ISRG) Stock May Be 11% Undervalued Following AI Surgery Growth News](https://finnhub.io/api/news?id=bdd2c4d33a492322a6f77b96ed533a11cd88cb392e3a5584291efb54c3da5300)**  
-*Yahoo · 7h前*  
-Intuitive Surgical has seen its share price slide in recent months even as attention on surgical robotics and minimally invasive procedures has intensified, whi…
+- **[Veeva's Q3 Earnings: Can CRM Strength Offset R&D Growth Challenges?](https://finnhub.io/api/news?id=3707b536f501a6b84e303cf9b2277c7728fcad344fc93ef2dd301e9164586119)**  
+*Yahoo · 6h前*  
+VEEV's Q3 earnings are likely to reflect strong CRM adoption and Commercial Cloud momentum, but shifting R&D growth drivers and early-stage AI pose challenges.
 
-- **[2 Beaten-Down Stocks to Buy in December and Hold for 10 Years](https://finnhub.io/api/news?id=8d691d47dd5a5e8ee05d16a5cea27f3edc13a7d39b67cf0f1c212e882c5f0a80)**  
-*Yahoo · 14h前*  
-Intuitive Surgical and Novo Nordisk have the tools to prove the market wrong.
+- **[Here's Why You Should Hold Avantor Stock in Your Portfolio for Now](https://finnhub.io/api/news?id=a690927c98c4428153a214af22edeb78668fbd1b8c3d885245f84698ef373a45)**  
+*Yahoo · 6h前*  
+AVTR's robust product portfolio, recovering organic sales and Revival program progress support its growth prospects despite persistent profitability pressures.
 
-- **[What Is The Market Seeing In Intuitive Surgical Stock?](https://finnhub.io/api/news?id=1765a1dbed8202c722334f1915f14ab6fa9538fd2ff01ea76148b5ed070b67b1)**  
-*Yahoo · 22h前*  
-For questions about this article or underlying research, email help@trefis.com.
+- **[Here's Why You Should Add CareDx Stock to Your Portfolio Right Now](https://finnhub.io/api/news?id=88cda7dfeb127108931967c6fab12a0e86d150291a86bf2f432470c7c739cb38)**  
+*Yahoo · 8h前*  
+CDNA gains momentum from robust transplant testing, rising NavDx adoption and pipeline innovations, though reimbursement and commercialization risks persist.
 
 ---
 
@@ -48,7 +48,7 @@ For questions about this article or underlying research, email help@trefis.com.
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-02 | 監控 | $416.49 | — | 自動更新 |
+| 2026-12-03 | 監控 | $420.49 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ For questions about this article or underlying research, email help@trefis.com.
 - [TradingView](https://www.tradingview.com/chart/?symbol=ISRG)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-02 21:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-03 07:04 HKT*
