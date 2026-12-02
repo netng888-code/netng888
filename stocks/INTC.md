@@ -1,6 +1,6 @@
 # INTC — 英特爾 Intel
 
-> 最後更新：2026-12-02 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-03 07:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$62.54** |
-| 今日變動 | ▲ $3.34　(+5.64%) |
+| 現價 | **$60.50** |
+| 今日變動 | ▼ $2.04　(-3.26%) |
 | 持倉數量 | 10 股 |
 | 平均成本 | $107.000 |
-| 未實現盈虧 | ▼ $445　(▼41.6%) |
+| 未實現盈虧 | ▼ $465　(▼43.5%) |
 
 ---
 
@@ -20,27 +20,27 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $57.90 | — |
-| Put Wall（支撐） | $60.00 | -4.1% |
-| Call Wall（阻力） | $70.00 | +11.9% |
+| Gamma Flip | $58.95 | — |
+| Put Wall（支撐） | $60.00 | -0.8% |
+| Call Wall（阻力） | $70.00 | +15.7% |
 
-**狀態：✅ 正Gamma區 🔵 中間地帶**
+**狀態：✅ 正Gamma區 🟢 逼近Put牆支撐**
 
 ---
 
 ## 📰 最新新聞
 
-- **[Hiltzik: How a thuggish White House and feckless board led Intel to give 10% of its stock to Trump for free](https://finnhub.io/api/news?id=08e38d3402927fcb507ab3c4214544daca2bb816510732773c956457aabef908)**  
+- **[ASML vs. Intel: Which Semiconductor Stock Is a Better Buy for 2027?](https://finnhub.io/api/news?id=590cb29539823bd603dd29769b22ad98455d2e1d147e3745d1152bd25eb7e6f9)**  
+*Yahoo · 1h前*  
+ASML sells the only machines that make the world's most advanced chips, while Intel is betting its future on manufacturing for outside customers.
+
+- **[Update: Market Chatter: Tesla, SpaceX Joint Venture Terafab Faces Delays to Kickstart Chip Manufacturing](https://finnhub.io/api/news?id=bee7e85b2266e74a6dff36ec629d76d73a8547a7b14c65181b6e81b7c485dc42)**  
 *Yahoo · 2h前*  
-Intel's board gave the Trump administration 10% of the company in exchange for federal funding it was already owed. Who says this was a good deal?
+(Updates with Taiwan Semiconductor Manufacturing's response in the fourth paragraph.) Tesla (TSLA
 
-- **[Trump Says He “Stopped A Market Collapse” By Stepping In For Jensen Huang. Now The White House Is Reportedly Serious About A U.S. Government Stake In Nvidia](https://finnhub.io/api/news?id=e531328fbcd5e19b2dd8e5ff0464daea93bb04c1fbcedf7d876b1e46dafa06e3)**  
-*Yahoo · 3h前*  
-Trump claims his push to reinstate Jensen Huang saved the market, but Nvidia's share price tells a messier story. Meanwhile, senior White House officials say a …
-
-- **[Nvidia’s Colette Kress Says CPU Demand Is “Far Outstripping Supply.” Good News for Intel and AMD](https://finnhub.io/api/news?id=94b62df107fd0e20d73a21f54a020127712dab55b00e0af250fcf09e4572d9b7)**  
-*Yahoo · 4h前*  
-Key TakeawaysOn Nvidia’s Nov. 17 earnings call, CFO Colette Kress said agentic AI demand for CPUs is far outstripping supply.
+- **[Plot Twist: Tesla Weighs Intel to Make Its AI Chips as Musk’s Terafab Slips](https://finnhub.io/api/news?id=05bae6116348b6ef8dbc2f58df5dae983f9c84e658efd293c15b54bf56567a01)**  
+*Yahoo · 2h前*  
+Key TakeawaysTesla has reportedly held talks with Intel about making its AI chips if Terafab, its chipmaking venture with SpaceX, falls behind schedule. Terafab…
 
 ---
 
@@ -48,7 +48,7 @@ Key TakeawaysOn Nvidia’s Nov. 17 earnings call, CFO Colette Kress said agentic
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-02 | 監控 | $62.54 | — | 自動更新 |
+| 2026-12-03 | 監控 | $60.50 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ Key TakeawaysOn Nvidia’s Nov. 17 earnings call, CFO Colette Kress said agentic
 - [TradingView](https://www.tradingview.com/chart/?symbol=INTC)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-02 21:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-03 07:04 HKT*
