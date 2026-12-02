@@ -1,6 +1,6 @@
 # MRVL — 邁威爾科技
 
-> 最後更新：2026-12-02 07:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-02 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Dow Jones Futures: Market Clears Key Level As Nvidia, Bloom Energy Lead AI Rebound](https://finnhub.io/api/news?id=bde4974c3daf06e51cc02042986cc2b30b4da5b422cedafa2af27888193e1e69)**  
+- **[Dow Jones Futures Rise, Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96](https://finnhub.io/api/news?id=28fd7ca7437ca467bd3fed7a0a683d0c7cc930c59694ba7503318c9fae235e93)**  
 *Yahoo · 1h前*  
-Dow Jones futures: Stock market indexes cleared a hurdle, but with more to come. Nvidia and Bloom Energy led AI stocks. Okta led earnings movers.
+The market rally cleared a hurdle, with more to come. GitLab, Okta lead key overnight earnings. Warren Buffett has died at age 96.
 
-- **[Marvell stock tumbles as Q3 results narrowly top estimates](https://finnhub.io/api/news?id=a023ac7976fcd4ad24c4d5f0b4710fb0065911fe75280f68edd321e29972c5ad)**  
+- **[Marvell CEO delivers a massive $22 billion AI forecast](https://finnhub.io/api/news?id=54c62704077733fd6278008c815a4fa53e25b7f95494b44d19d82b29664bfacd)**  
 *Yahoo · 1h前*  
-Marvell Technology stock slumped in extended trading Tuesday after the chip designer's third quarter results narrowly beat estimates.
+Marvell expects more than $1 billion in annualized cost synergies following the Lumentum transaction.
 
-- **[Marvell Technology Edges Above Q3 Estimates, Tops Views With Outlook](https://finnhub.io/api/news?id=f9013c820da33522bde5fa83e69ca6be9a26f47f10d50f72d0f0861f9f401de6)**  
-*Yahoo · 1h前*  
-Marvell Technology narrowly beat analyst estimates for its fiscal Q3 and guided higher than views for Q4.
+- **[US Futures Fall as Markets Assess Buffett’s Reported Death, Nvidia Scrutiny and Rising AI Spending: Dow Jones, S&P, Nasdaq, Wall Street](https://finnhub.io/api/news?id=ec5cb868fd2db2833663cbae87a34a93ce68af726bf1781c9743f52a71b0ad5c)**  
+*Yahoo · 2h前*  
+US equity futures traded mostly lower on Wednesday as the recent recovery in artificial intelligence-related stocks showed signs of slowing. Investors were also…
 
 ---
 
@@ -59,4 +59,4 @@ Marvell Technology narrowly beat analyst estimates for its fiscal Q3 and guided 
 - [TradingView](https://www.tradingview.com/chart/?symbol=MRVL)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-02 07:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-02 21:04 HKT*
