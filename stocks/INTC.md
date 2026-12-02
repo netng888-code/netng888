@@ -1,6 +1,6 @@
 # INTC — 英特爾 Intel
 
-> 最後更新：2026-12-02 07:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-02 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[AMD’s Waymo deal: strategic credibility win but limited near-term earnings impact](https://finnhub.io/api/news?id=a4612caf6cd73057b30e839b6cd574c4bd262a55240afd71df27d07d37e946f0)**  
+- **[Hiltzik: How a thuggish White House and feckless board led Intel to give 10% of its stock to Trump for free](https://finnhub.io/api/news?id=08e38d3402927fcb507ab3c4214544daca2bb816510732773c956457aabef908)**  
 *Yahoo · 2h前*  
-Investing.com -- Advanced Micro Devices (AMD) is trading at $464.02 (+8.47%) as of Dec 1, 2:48 PM EST. The 52-week range is $188.22–$658.52. The catalyst is a m…
+Intel's board gave the Trump administration 10% of the company in exchange for federal funding it was already owed. Who says this was a good deal?
 
-- **[AMD Soars 9% on Multiyear Waymo Chip Deal in One of Physical AI’s “Most Transformative Applications”](https://finnhub.io/api/news?id=3148162f961875761997ce0e0a236db5bc3f052f90b019dc7c3a9429ebf8d742)**  
-*Yahoo · 2h前*  
-Key TakeawaysAMD shares jumped 9% after Waymo picked AMD’s chips for its self-driving platform in a multiyear deal. Neither company gave the deal’s value, and e…
+- **[Trump Says He “Stopped A Market Collapse” By Stepping In For Jensen Huang. Now The White House Is Reportedly Serious About A U.S. Government Stake In Nvidia](https://finnhub.io/api/news?id=e531328fbcd5e19b2dd8e5ff0464daea93bb04c1fbcedf7d876b1e46dafa06e3)**  
+*Yahoo · 3h前*  
+Trump claims his push to reinstate Jensen Huang saved the market, but Nvidia's share price tells a messier story. Meanwhile, senior White House officials say a …
 
-- **[Did President Trump Just Give Another Reason to Buy Nvidia Stock?](https://finnhub.io/api/news?id=b20d5b71e27511d3fccad1898bf71491de67bff423286c2101b476c38ddcf577)**  
-*Yahoo · 2h前*  
-The White House is floating the idea of the government owning a piece of Nvidia. The math makes an actual deal unlikely, but the signal behind it might matter m…
+- **[Nvidia’s Colette Kress Says CPU Demand Is “Far Outstripping Supply.” Good News for Intel and AMD](https://finnhub.io/api/news?id=94b62df107fd0e20d73a21f54a020127712dab55b00e0af250fcf09e4572d9b7)**  
+*Yahoo · 4h前*  
+Key TakeawaysOn Nvidia’s Nov. 17 earnings call, CFO Colette Kress said agentic AI demand for CPUs is far outstripping supply.
 
 ---
 
@@ -59,4 +59,4 @@ The White House is floating the idea of the government owning a piece of Nvidia.
 - [TradingView](https://www.tradingview.com/chart/?symbol=INTC)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-02 07:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-02 21:04 HKT*
