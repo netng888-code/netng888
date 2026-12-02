@@ -1,6 +1,6 @@
 # ISRG — 直覺外科公司
 
-> 最後更新：2026-12-02 07:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-02 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
+- **[Intuitive Surgical (ISRG) Stock May Be 11% Undervalued Following AI Surgery Growth News](https://finnhub.io/api/news?id=bdd2c4d33a492322a6f77b96ed533a11cd88cb392e3a5584291efb54c3da5300)**  
+*Yahoo · 7h前*  
+Intuitive Surgical has seen its share price slide in recent months even as attention on surgical robotics and minimally invasive procedures has intensified, whi…
+
+- **[2 Beaten-Down Stocks to Buy in December and Hold for 10 Years](https://finnhub.io/api/news?id=8d691d47dd5a5e8ee05d16a5cea27f3edc13a7d39b67cf0f1c212e882c5f0a80)**  
+*Yahoo · 14h前*  
+Intuitive Surgical and Novo Nordisk have the tools to prove the market wrong.
+
 - **[What Is The Market Seeing In Intuitive Surgical Stock?](https://finnhub.io/api/news?id=1765a1dbed8202c722334f1915f14ab6fa9538fd2ff01ea76148b5ed070b67b1)**  
-*Yahoo · 8h前*  
+*Yahoo · 22h前*  
 For questions about this article or underlying research, email help@trefis.com.
-
-- **[Global Interventional Robotics Market Report 2026 | Capitalize on 16.5% CAGR as Intuitive Surgical, Stereotaxis, Brainlab and Microbot Medical Advance AI-Guided Surgery](https://finnhub.io/api/news?id=2765636cfab5359798fb86d2406dc04106dbab15ca6de16df2adae85e8c5449d)**  
-*Yahoo · 8h前*  
-Boost ROI with AI and image guidance, single-use procedure-specific robots, optimized workflows, lower radiation exposure, and localized supply chains to contro…
-
-- **[HealthEquity Broadens Benefits Offering With New GLP-1 HRA Solution](https://finnhub.io/api/news?id=d41a572ccdca81cac8ae2a98d8f1dd8ba83c94d3fd937c20d8dcafa6946eb6ee)**  
-*Yahoo · 8h前*  
-HQY launches a new GLP-1 HRA solution to expand treatment access, simplify healthcare payments and help employers better manage rising healthcare costs.
 
 ---
 
@@ -59,4 +59,4 @@ HQY launches a new GLP-1 HRA solution to expand treatment access, simplify healt
 - [TradingView](https://www.tradingview.com/chart/?symbol=ISRG)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-02 07:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-02 21:04 HKT*
