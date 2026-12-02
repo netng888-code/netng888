@@ -1,6 +1,6 @@
 # RDW — Redwire
 
-> 最後更新：2026-12-02 07:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-02 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -39,7 +39,7 @@ Tim Muchmore, Vice President and General Manager of Redwire Defense Tech's Ontar
 Today's big story: Will The Nasdaq Jump Before Dec 31.
 
 - **[Redwire’s Ontario Facility Qualifies for Canada’s Defence Drone Initiative Marketplace, Bringing Combat Proven UAS Experience from Ukraine](https://finnhub.io/api/news?id=f7b5638f4e84e2be82699a91b95caa06e4a0571353a7014f0ba4615e4b70438d)**  
-*Yahoo · 1d前*  
+*Yahoo · 2d前*  
 OTTAWA, Ontario, November 30, 2026--Redwire today announced it has been awarded a Supply Arrangement under the Government of Canada's Defence Drone Initiative (…
 
 ---
@@ -59,4 +59,4 @@ OTTAWA, Ontario, November 30, 2026--Redwire today announced it has been awarded 
 - [TradingView](https://www.tradingview.com/chart/?symbol=RDW)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-02 07:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-02 21:04 HKT*
