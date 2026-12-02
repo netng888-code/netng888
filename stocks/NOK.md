@@ -1,6 +1,6 @@
 # NOK — 諾基亞
 
-> 最後更新：2026-12-02 07:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-02 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,16 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Nokia Corporation’s Financial Calendar for 2027](https://finnhub.io/api/news?id=e8dcb73236829d18a43e8bdd512765ab3e32ab104ec1c95cfd5f384e08fdef8d)**  
-*Fintel · 10h前*
+- **[NOK Stock Kicks Off December With A Pop — Nokia, Nvidia Push AI-RAN Forward With Real-World Physical AI Trials](https://finnhub.io/api/news?id=b244e1137a67496869d98f8555c823ebfb428713ba171a05650b4c5ff88c58b1)**  
+*Yahoo · 8h前*  
+Nokia's stadium trial shows how shared networks can power AI cameras and interactive robots to support real-world Physical AI applications.
 
-- **[Nokia Expands AI Infrastructure Business Through Nvidia, Neysa Deals](https://finnhub.io/api/news?id=f049416adc9a402a30422d0242fdddcce79022f5952d3b684d14eb5bede2581a)**  
-*Benzinga · 15h前*  
-Nokia shares traded higher premarket after expanding its NVIDIA and T-Mobile AI-RAN partnership and securing an AI infrastructure contract with India&#39;s Neys…
+- **[Will AI Networking Wins Change Nokia's (HLSE:NOKIA) Narrative](https://finnhub.io/api/news?id=374513ff7101eea1e079e5da926844aaa2de0379c6dfce2a2b58e2b3b89ede7f)**  
+*Yahoo · 15h前*  
+Nokia Oyj has recently announced several multi year agreements, including supplying AI networking for Neysa Networks' AMD Instinct MI350X GPU cluster in India a…
 
-- **[Nokia selected by Neysa to scale AI infrastructure in India](https://finnhub.io/api/news?id=81cebd9261b002e777c2cce6040f53b291aff6268090173a49f839b2d60a87d1)**  
+- **[Is Nokia Oyj (HLSE:NOKIA) Cheap Following Its New AI Network Deal?](https://finnhub.io/api/news?id=161773faf763c63492c772d2e3f77c009474b029bfd00870eb19b4c6e14a0fea)**  
 *Yahoo · 16h前*  
-Press Release Nokia selected by Neysa to scale AI infrastructure in India Neysa selects Nokia to provide the AI networking foundation for its AMD Instinct™ MI35…
+Nokia Oyj (HLSE:NOKIA) has been selected by Neysa Networks to supply the AI networking backbone for Neysa's AMD Instinct MI350X GPU cluster in India, expanding …
 
 ---
 
@@ -58,4 +59,4 @@ Press Release Nokia selected by Neysa to scale AI infrastructure in India Neysa 
 - [TradingView](https://www.tradingview.com/chart/?symbol=NOK)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-02 07:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-02 21:04 HKT*
