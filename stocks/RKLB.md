@@ -1,6 +1,6 @@
 # RKLB — Rocket Lab
 
-> 最後更新：2026-12-02 07:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-02 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[What Just Happened To Rocket Lab Stock?](https://finnhub.io/api/news?id=56a4bbac3b70dd14466cc21d20068c330990d84aead568eb58a071fae32045b0)**  
-*Yahoo · 3h前*  
-Rocket Lab stock rose 6.7% on Monday, November 30. The S&P 500 gained 0.7% that day, and most aerospace and defense stocks rose far less than Rocket Lab. There …
+- **[SpaceX's $24 Billion AI Supercomputer Plan Sends Space Stocks Higher](https://finnhub.io/api/news?id=354394679b21d02a0958fa51cd0726f3c172e9970a63ec0d2e8f6c22d55da0f4)**  
+*Yahoo · 1h前*  
+Space Stocks Rally on SpaceX AI Data Center News. Rocket Lab Leads the Charge
 
-- **[Rocket Lab’s $3.57 Billion Opportunity Could Make 2027 a Defining Year for Investors](https://finnhub.io/api/news?id=f065c801260176f70a54e47c7e78828dfe0b5d22e46f371c59d49b760c3b38ff)**  
-*Yahoo · 6h前*  
-Rocket Lab's order book has never looked fuller, yet the stock has shed more than a quarter of its value this year. A delayed rocket and a massive share sale si…
+- **[Rocket Lab (RKLB) Could Be 36% Undervalued As Valuation Views Split](https://finnhub.io/api/news?id=866286232bd52d1e28e108b0b105b362d87ca4f292b5fd4862271328175f835f)**  
+*Yahoo · 1h前*  
+Rocket Lab (RKLB) just completed its 101st mission, an Electron launch that placed Synspective’s 14th StriX radar satellite into low Earth orbit and extended th…
 
-- **[What Happens To Rocket Lab Stock If Neutron Slips Again?](https://finnhub.io/api/news?id=08bc0ca74d6fe6fb203d382a61ba8f68153e396ddb2006aac140305673902ec6)**  
+- **[Tesla, SpaceX, and Rocket Lab Stock: Only 1 Is a Buy to Me](https://finnhub.io/api/news?id=97afddec33d3d72c2b614beaaa2e3cb2abca29f39071f3112f777df6511ff3f9)**  
 *Yahoo · 9h前*  
-For questions about this article or underlying research, email help@trefis.com.
+Two of these stocks are priced for a future their latest results don't show yet.
 
 ---
 
@@ -59,4 +59,4 @@ For questions about this article or underlying research, email help@trefis.com.
 - [TradingView](https://www.tradingview.com/chart/?symbol=RKLB)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-02 07:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-02 21:04 HKT*
