@@ -783,13 +783,26 @@
     （http打開先fetch到），fetch唔到就用內嵌CDS_NEWS_EMBED。其餘14隻冇CDS新聞嘅股票畫面冇變。唔使升級futu_bridge。
   v5.53（2026-12-03）：頁頂「快速連結」bar（最新息率後面）加「🏦 FedWatch」連結——CME FedWatch Tool，
     睇聯邦基金利率期貨隱含嘅下次FOMC加／減息機率。純外鏈（新tab開），唔embed、唔使升級futu_bridge。
+  v5.54（2026-12-03）：配合Nasdaq／NYSE Arca 23/5交易（2026-12-06週日21:00 ET起；週日21:00至週五20:00 ET，
+    每個交易日20:00–21:00 ET暫停一個鐘，夜盤21:00–04:00 ET歸入下一個曆日嘅交易日）：
+    (1) 新增session「暫停」(pause)：週一至週四（及假期前一晚除外）20:00–21:00 ET；現時冬令＝香港09:00–10:00。
+        週五20:00後仍然係週末；週日20:00–21:00仍未開市＝週末（舊版20:00起即判夜盤，週日會早一個鐘）。
+    (2) 夜盤label由20:00改21:00–04:00 ET；持倉總覽圖例加「暫停」。
+    (3) 暫停期間T1仍用overnight_price（冇就after_price），因Blue Ocean ATS未必跟交易所一齊暫停；
+        標示「T1 暫停中」。⚠️ 週日夜要用Field Inspector核實Futu嘅overnight_price喺暫停嗰個鐘有冇更新。
+    (4) 延長時段（盤前／盤後／夜盤／暫停）薄價：Gamma狀態卡嘅「已確認突破／跌穿」加註「延長時段薄價，待盤中確認」，
+        到期日曆快照嘅Wall提示加「（延長時段價）」。判斷門檻本身（BREAKOUT_BUFFER_PCT 0.5%）冇改。
+    (5) 暫停期間持倉總覽刷新60秒（週末維持300秒、其他30秒）。
+    (6) 頁頂「GEX TERMINAL」旁加細字版號＋更新日期。
+    ⚠️ 假期前夜（例如2027-01-17週日晚、2026-12-24晚）有冇夜盤，交易所未有明確資料，暫時按「下一曆日係假期＝冇夜盤」處理，
+    日後核實後改detectSessionAt()。futu_bridge／telegram_bot嘅session函數仍要同步改（等Futu確認）。
   ═══════════════════════════════════════════════════
 -->
 <html lang="zh-HK">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>GEX Chart — Futu Bridge (v5.53)</title>
+<title>GEX Chart — Futu Bridge (v5.54)</title>
 <script>
 // v5.30：render前先set好data-theme，避免先閃一下預設色（flash of wrong theme）
 (function(){
@@ -862,6 +875,7 @@ body::before{content:'';position:fixed;inset:0;pointer-events:none;z-index:0;
 header{display:flex;align-items:flex-end;justify-content:space-between;
   border-bottom:1px solid var(--border);padding-bottom:16px;margin-bottom:20px;}
 .h-left h1{font-family:var(--font-display);font-size:24px;font-weight:800;color:var(--white);}
+.h-left h1 .ver-tag{font-family:var(--font-mono);font-size:11px;font-weight:400;color:var(--muted);letter-spacing:.02em;margin-left:10px;vertical-align:middle;white-space:nowrap;}
 .h-left .sub{font-size:11px;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;margin-top:3px;}
 #clock{font-size:18px;color:var(--green);letter-spacing:.05em;}
 
@@ -1165,6 +1179,7 @@ input[type=range]{accent-color:var(--green);width:120px;}
 .sess-regular{background:rgba(0,212,170,.12);color:var(--green);}
 .sess-after{background:rgba(245,166,35,.12);color:var(--amber);}
 .sess-overnight{background:rgba(163,137,250,.12);color:var(--purple);}
+.sess-pause{background:var(--bg3);color:var(--faint);border:1px solid var(--border);}
 .sess-weekend{background:var(--bg3);color:var(--muted);}
 
 /* Tabs */
@@ -1193,7 +1208,7 @@ input[type=range]{accent-color:var(--green);width:120px;}
 .leg{display:flex;align-items:center;gap:4px;}
 .leg::before{content:'●';font-size:10px;}
 .leg-pre::before{color:var(--blue);} .leg-reg::before{color:var(--green);}
-.leg-aft::before{color:var(--amber);} .leg-ovn::before{color:var(--purple);}
+.leg-aft::before{color:var(--amber);} .leg-ovn::before{color:var(--purple);} .leg-pau::before{color:var(--faint);}
 
 /* 持倉總覽：表格 */
 .tbl-wrap{background:var(--bg2);border:1px solid var(--border);border-radius:8px;overflow-x:auto;margin-bottom:16px;}
@@ -1286,7 +1301,7 @@ footer{margin-top:20px;display:flex;align-items:center;justify-content:space-bet
 
 <header>
   <div class="h-left">
-    <h1>GEX TERMINAL</h1>
+    <h1>GEX TERMINAL<span class="ver-tag">v5.54 · 更新 2026-12-03</span></h1>
     <div class="sub">Futu Bridge · 持倉總覽 + GEX + K線 + Money Flow</div>
   </div>
   <div style="text-align:right">
@@ -1662,6 +1677,7 @@ footer{margin-top:20px;display:flex;align-items:center;justify-content:space-bet
       <span class="leg leg-reg">盤中</span>
       <span class="leg leg-aft">盤後</span>
       <span class="leg leg-ovn">夜盤</span>
+      <span class="leg leg-pau">暫停</span>
     </div>
     <span style="font-size:11px;color:var(--muted);margin-left:auto" id="us-src">—</span>
   </div>
@@ -2015,7 +2031,8 @@ const SESS_CFG = {
   premarket:  {label:'盤前 PRE-MARKET 04:00-09:30 ET', cls:'sess-pre',       icon:'🌅', rowCls:'t1-pre'},
   regular:    {label:'盤中 REGULAR 09:30-16:00 ET',    cls:'sess-regular',   icon:'☀️', rowCls:'t1-reg'},
   afterhours: {label:'盤後 AFTER-HOURS 16:00-20:00 ET',cls:'sess-after',     icon:'🌆', rowCls:'t1-aft'},
-  overnight:  {label:'夜盤 OVERNIGHT 20:00-04:00 ET',  cls:'sess-overnight', icon:'🌙', rowCls:'t1-ovn'},
+  overnight:  {label:'夜盤 OVERNIGHT 21:00-04:00 ET',  cls:'sess-overnight', icon:'🌙', rowCls:'t1-ovn'},
+  pause:      {label:'暫停 PAUSE 20:00-21:00 ET',      cls:'sess-pause',     icon:'⏸', rowCls:'t1-ovn'},
   weekend:    {label:'週末 WEEKEND',                    cls:'sess-weekend',   icon:'🗓', rowCls:'t1-reg'},
 };
 
@@ -2059,7 +2076,10 @@ function detectSessionAt(et) {
   const m = et.getHours()*60 + et.getMinutes();
   if (m >= 1200) {
     const nxt = new Date(et.getFullYear(), et.getMonth(), et.getDate() + 1);
-    return isNyseTradingDayET(nxt) ? 'overnight' : 'weekend';
+    if (!isNyseTradingDayET(nxt)) return 'weekend';
+    // v5.54：23/5——20:00–21:00 ET每日暫停；21:00起夜盤。週日20:00–21:00未開市＝週末。
+    if (m < 1260) return isNyseTradingDayET(et) ? 'pause' : 'weekend';
+    return 'overnight';
   }
   if (!isNyseTradingDayET(et)) return 'weekend';
   if (m < 240) return 'overnight';
@@ -2075,6 +2095,8 @@ function getT1(rec, sess) {
   if (sess==='premarket')   return {price: rec.pre_price,       chgRate: rec.pre_change_rate};
   if (sess==='afterhours')  return {price: rec.after_price,     chgRate: rec.after_change_rate};
   if (sess==='overnight')   return {price: rec.overnight_price, chgRate: rec.overnight_change_rate};
+  if (sess==='pause')       return rec.overnight_price ? {price: rec.overnight_price, chgRate: rec.overnight_change_rate}
+                                                       : {price: rec.after_price,     chgRate: rec.after_change_rate};
   return {price: rec.last_price, chgRate: rec.change_rate};
 }
 
@@ -2086,7 +2108,7 @@ let curSession = 'weekend';
 // 嘅刷新頻率隨curSession動態調整，唔使再喺市場已經收咗市嗰陣仲
 // 扮緊「實時交易」咁密call。
 function getRefreshSec() {
-  return curSession === 'weekend' ? 300 : 30;
+  return curSession === 'weekend' ? 300 : (curSession === 'pause' ? 60 : 30);
 }
 
 // v5.16新增：分析生成時間／頁頂時鐘統一強制用Asia/Hong_Kong時區
@@ -3103,7 +3125,7 @@ async function getLiveT1(sym) {
       // v5.47：session一律由detectSession()判斷（假期／提早收市／夜盤owning-day邏輯只維護一份，唔再複製）；
       // 週末／假期路徑亦帶T3（前日收盤），俾renderAll()計漲跌（Bug1）
       const sess = detectSession();
-      const icon = {premarket:'🌅', regular:'☀️', afterhours:'🌆', overnight:'🌙', weekend:'🗓'}[sess] || '☀️';
+      const icon = {premarket:'🌅', regular:'☀️', afterhours:'🌆', overnight:'🌙', pause:'⏸', weekend:'🗓'}[sess] || '☀️';
       const T1 = getT1(rec, sess).price || rec.last_price;
       return {T1, T2:rec.last_price, T3:rec.prev_close_price, sess, icon,
               chgRate:rec.change_rate, name:rec.name};
@@ -3558,7 +3580,7 @@ function renderAll(d, lq, sym) {
   const callWall  = d.call_wall;
   const putWall   = d.put_wall;
   const sessIcon  = lq?.icon || '☀️';
-  const sessLabel = {regular:'盤中',premarket:'盤前',afterhours:'盤後',overnight:'夜盤',weekend:'週末'}[lq?.sess||'regular'];
+  const sessLabel = {regular:'盤中',premarket:'盤前',afterhours:'盤後',overnight:'夜盤',pause:'暫停中',weekend:'週末'}[lq?.sess||'regular'];
   const stockName = lq?.name || sym;
 
   // Status pills
@@ -3586,7 +3608,7 @@ function renderAll(d, lq, sym) {
   // detectSession()已經識判斷weekend，呢度直接攞嚟決定顯示邊句
   // label，兩個位置（搜尋列badge + Key Levels卡）同步改。
   const isClosed = (lq?.sess === 'weekend');
-  const t1LabelTxt = isClosed ? 'T1 收盤價' : 'T1 LIVE 股價';
+  const t1LabelTxt = isClosed ? 'T1 收盤價' : (lq?.sess === 'pause' ? 'T1 暫停中' : 'T1 LIVE 股價');
   const lvSpotLabelTxt = isClosed ? 'T1 收盤價' : 'T1 Live 現價';
   document.getElementById('lv-spot').textContent = `$${f2(spot)}`;
   document.getElementById('lv-spot-sub').textContent = `${sessIcon} ${sessLabel} ${spotChg!=null?fp(spotChg)+' '+_chgLbl:''}`;
@@ -3674,8 +3696,10 @@ function renderAll(d, lq, sym) {
     document.getElementById('lv-call-sub').textContent = `⚠ 失真，唔作突破判斷（現價${cwNote}）`;
     document.getElementById('lv-put-sub').textContent  = `⚠ 失真，唔作跌穿判斷（現價${pwNote}）`;
   }
+  const extHrs = ['premarket','afterhours','overnight','pause'].indexOf(lq?.sess) >= 0;   // v5.54
+  if (extHrs && !wallsBad && /已確認/.test(statusStr)) statusStr += '\n⚠ 延長時段薄價，待盤中確認';
   document.getElementById('lv-status').innerHTML = statusStr.replace(/\n/g,'<br>');
-  document.getElementById('lv-status-sub').textContent = wallsBad ? wallsBad : (gconf ? 'Flip睇價位、Net GEX睇總量，兩者方向相反' : `Futu Live GEX`);
+  document.getElementById('lv-status-sub').textContent = wallsBad ? wallsBad : (gconf ? 'Flip睇價位、Net GEX睇總量，兩者方向相反' : (extHrs ? 'Futu Live GEX · 延長時段流動性低' : `Futu Live GEX`));
 
   // Chart
   document.getElementById('chart-wrap').style.display='';
@@ -4421,6 +4445,7 @@ function calSnapshotCellHtml(sym) {
       else if (dd > 0) wallNote = ' 🟠測試Put支撐';
       else if (-dd < 1.5) wallNote = ' 🟢逼近Put';
     }
+    if (wallNote && ['premarket','afterhours','overnight','pause'].indexOf(curSession) >= 0) wallNote += '（延長時段價）';   // v5.54
     if (_bad) { gammaTxt = '⚠️GEX失真'; wallNote = ` ${_bad}，唔作突破判斷`; }
     const biasTag = s.dealer_bias ? ` <span style="color:var(--muted)">(${s.dealer_bias==='LONG_GAMMA'?'Long':'Short'}Gamma)</span>` : '';
     lines.push(`${gammaTxt}${wallNote}${biasTag}`);
