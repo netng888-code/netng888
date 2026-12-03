@@ -1,6 +1,6 @@
 # NVDA — 英偉達
 
-> 最後更新：2026-12-03 07:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-03 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Signet Jewelers Limited Q3 2027 Earnings Call Summary](https://finnhub.io/api/news?id=c4d1b1b81ab8bbd63c44e1b58bb2245df9144584ebc75be6815e6107d654b73f)**  
+- **[Tencent Stocks Slip 1.43% as It Weighs Moving Half Its Nvidia Budget Home](https://finnhub.io/api/news?id=98ab9d9517a9a813565d2931cebb5a6fc900320338e760de753ba9b7cbd4a5a1)**  
 *Yahoo · 1h前*  
-Moby summary of Signet Jewelers Limited's Q3 2027 earnings call
+Tencent had planned to spend at least 30 billion yuan on Nvidia chips next year, Reuters reported.
 
-- **[Dow Jones Futures Fall As Salesforce Leads Earnings Movers; Nvidia's Huang Faces Senate Hearing](https://finnhub.io/api/news?id=46e7ee853218cac4823fa5e104747004cb519d226e60ca515408eeb7ebd79e18)**  
+- **[Why Wealthy Investors Own 500 Individual Stocks Instead of an S&P 500 Fund: The Losers Erase the Tax Bill on the Winners](https://finnhub.io/api/news?id=5862c314db9248a0d665ae0f6507acc8240864947aeb0ee39c2d50d07b267c2d)**  
 *Yahoo · 1h前*  
-Stocks were mixed but ended off lows. Salesforce led earnings movers late. Nvidia CEO Huang faces a Senate panel Thursday.
+A $5 million brokerage account, a 61-day trap in the tax code, and one wrong dividend reinvestment can wipe out a year of planning. Learn how a couple's losing …
 
-- **[Macy's, Inc. Q3 2026 Earnings Call Summary](https://finnhub.io/api/news?id=9e370c58fa023b5e49a848c8a8dc93ce71f85080bf430244f0174f763cf400c6)**  
+- **[Will The New Permitting Bill Cut Your Power Bill?](https://finnhub.io/api/news?id=842a0e5ee09237fff45d0611243a97322ee57705f63b399222322deab106a81d)**  
 *Yahoo · 1h前*  
-Moby summary of Macy's, Inc.'s Q3 2026 earnings call
+Today's big story: Buy, Sell Or Hold Nvidia Stock At $152.
 
 ---
 
@@ -59,4 +59,4 @@ Moby summary of Macy's, Inc.'s Q3 2026 earnings call
 - [TradingView](https://www.tradingview.com/chart/?symbol=NVDA)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-03 07:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-03 21:04 HKT*
