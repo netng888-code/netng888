@@ -1,6 +1,6 @@
 # INTC — 英特爾 Intel
 
-> 最後更新：2026-12-03 07:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-03 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[ASML vs. Intel: Which Semiconductor Stock Is a Better Buy for 2027?](https://finnhub.io/api/news?id=590cb29539823bd603dd29769b22ad98455d2e1d147e3745d1152bd25eb7e6f9)**  
+- **[Why Wealthy Investors Own 500 Individual Stocks Instead of an S&P 500 Fund: The Losers Erase the Tax Bill on the Winners](https://finnhub.io/api/news?id=5862c314db9248a0d665ae0f6507acc8240864947aeb0ee39c2d50d07b267c2d)**  
 *Yahoo · 1h前*  
-ASML sells the only machines that make the world's most advanced chips, while Intel is betting its future on manufacturing for outside customers.
+A $5 million brokerage account, a 61-day trap in the tax code, and one wrong dividend reinvestment can wipe out a year of planning. Learn how a couple's losing …
 
-- **[Update: Market Chatter: Tesla, SpaceX Joint Venture Terafab Faces Delays to Kickstart Chip Manufacturing](https://finnhub.io/api/news?id=bee7e85b2266e74a6dff36ec629d76d73a8547a7b14c65181b6e81b7c485dc42)**  
-*Yahoo · 2h前*  
-(Updates with Taiwan Semiconductor Manufacturing's response in the fourth paragraph.) Tesla (TSLA
+- **[Intel Stocks Fall 3.02% Despite Report of Tesla Chipmaking Talks](https://finnhub.io/api/news?id=0fb1d54ab78306306b4913f3535d073bcca959a0f8c2108032b4a8defa3dfb86)**  
+*Yahoo · 1h前*  
+Tesla reportedly discussed building AI chips at Intel if Terafab slips, but no contract, volume or revenue has been disclosed.
 
-- **[Plot Twist: Tesla Weighs Intel to Make Its AI Chips as Musk’s Terafab Slips](https://finnhub.io/api/news?id=05bae6116348b6ef8dbc2f58df5dae983f9c84e658efd293c15b54bf56567a01)**  
-*Yahoo · 2h前*  
-Key TakeawaysTesla has reportedly held talks with Intel about making its AI chips if Terafab, its chipmaking venture with SpaceX, falls behind schedule. Terafab…
+- **[Tesla Stocks Slip 1.15% as Terafab Chip Plant Faces Delays](https://finnhub.io/api/news?id=ab7b4c3fe79a45b1b1b4d8a768c67e489196ec61c1ac452374b6692fc7c37324)**  
+*Yahoo · 1h前*  
+A key ASML tool slipped to early 2027, pushing Tesla to explore Intel as a backup manufacturer for its AI chips.
 
 ---
 
@@ -59,4 +59,4 @@ Key TakeawaysTesla has reportedly held talks with Intel about making its AI chip
 - [TradingView](https://www.tradingview.com/chart/?symbol=INTC)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-03 07:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-03 21:04 HKT*
