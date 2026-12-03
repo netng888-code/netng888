@@ -1,6 +1,6 @@
 # ISRG — 直覺外科公司
 
-> 最後更新：2026-12-03 07:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-03 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -31,15 +31,15 @@
 ## 📰 最新新聞
 
 - **[Veeva's Q3 Earnings: Can CRM Strength Offset R&D Growth Challenges?](https://finnhub.io/api/news?id=3707b536f501a6b84e303cf9b2277c7728fcad344fc93ef2dd301e9164586119)**  
-*Yahoo · 6h前*  
+*Yahoo · 20h前*  
 VEEV's Q3 earnings are likely to reflect strong CRM adoption and Commercial Cloud momentum, but shifting R&D growth drivers and early-stage AI pose challenges.
 
 - **[Here's Why You Should Hold Avantor Stock in Your Portfolio for Now](https://finnhub.io/api/news?id=a690927c98c4428153a214af22edeb78668fbd1b8c3d885245f84698ef373a45)**  
-*Yahoo · 6h前*  
+*Yahoo · 20h前*  
 AVTR's robust product portfolio, recovering organic sales and Revival program progress support its growth prospects despite persistent profitability pressures.
 
 - **[Here's Why You Should Add CareDx Stock to Your Portfolio Right Now](https://finnhub.io/api/news?id=88cda7dfeb127108931967c6fab12a0e86d150291a86bf2f432470c7c739cb38)**  
-*Yahoo · 8h前*  
+*Yahoo · 22h前*  
 CDNA gains momentum from robust transplant testing, rising NavDx adoption and pipeline innovations, though reimbursement and commercialization risks persist.
 
 ---
@@ -59,4 +59,4 @@ CDNA gains momentum from robust transplant testing, rising NavDx adoption and pi
 - [TradingView](https://www.tradingview.com/chart/?symbol=ISRG)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-03 07:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-03 21:04 HKT*
