@@ -1,6 +1,6 @@
 # RDW — Redwire
 
-> 最後更新：2026-12-03 07:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-03 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Why Is Redwire Stock Rising on Tuesday?](https://finnhub.io/api/news?id=8237a19e3557afb678e5cb164e53da01dc5076fd1cab576c4e455d826f7950da)**  
-*Benzinga · 1d前*  
-Redwire Corporation (NYSE: RDW) stock continues moving higher on Tuesday following Monday&#39;s announcement that its Ontario facility qualified for Canada&#39;…
+- **[Redwire vs. Rocket Lab: Which Space Infrastructure Is a Better Buy for 2027?](https://finnhub.io/api/news?id=e5b1eea37fa7fc6d1e0d157ebee38441380330718164eb1d62bca8885d6cb9ac)**  
+*Yahoo · 14h前*  
+Redwire and Rocket Lab take different routes to orbit, one selling the components that keep satellites running and the other building both rockets and spacecraf…
 
-- **[Redwire Qualifies For Canada’s Defence Drone Marketplace After Supplying 300-Plus Drones To Ukraine – What Investors Need To Know](https://finnhub.io/api/news?id=94280eaacdc2f4b77627cdfd704a99eafc5ad2ad29ec3fce0203c9eb654baa87)**  
-*Yahoo · 2d前*  
-Tim Muchmore, Vice President and General Manager of Redwire Defense Tech's Ontario facility, said the company's experience and lessons from drone operations in …
+- **[Intuitive Machines vs. Redwire: Intuitive Machines Had Higher Revenue in 4 of 8 Quarters](https://finnhub.io/api/news?id=d5a99465b2f073bb6e70e747c21cda1b85e369b941ca75abf3273965d0089fce)**  
+*Yahoo · 14h前*  
+Intuitive Machines outpaced Redwire on sales in half the quarters, yet Redwire's recent run has changed the picture.
 
-- **[What Really Moved Rocket Lab Stock On Friday?](https://finnhub.io/api/news?id=f623802ae03d06f531b705ce4729ea882b4fbdf871fa0766d2d2884f6ee0678b)**  
-*Yahoo · 2d前*  
-Today's big story: Will The Nasdaq Jump Before Dec 31.
+- **[Redwire Just Won a NASA Contract to Power a Moon Base. The Stock Trades Near $7.](https://finnhub.io/api/news?id=0cd78c90ebe4fdc8ad643fc7ab208099d72ac8f51229703d025b2a584e520709)**  
+*Yahoo · 20h前*  
+A $40 million contract builds on Redwire's space technology business, but is the stock worth investing in right now?
 
 ---
 
@@ -59,4 +59,4 @@ Today's big story: Will The Nasdaq Jump Before Dec 31.
 - [TradingView](https://www.tradingview.com/chart/?symbol=RDW)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-03 07:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-03 21:04 HKT*
