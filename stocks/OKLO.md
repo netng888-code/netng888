@@ -1,6 +1,6 @@
 # OKLO — Oklo Inc
 
-> 最後更新：2026-12-03 07:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-03 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
+- **[Ranking 3 Nuclear Stocks By How Soon They Make Money: Oklo, X-Energy, and BWX Technologies](https://finnhub.io/api/news?id=3fce56729d3f071cfd2da333fa858bcb3678238fc05893f8adb76668b9bf7f41)**  
+*Yahoo · 12h前*  
+BWX is already profitable, while X-energy and Oklo are still on their way. See how each one's timeline, valuation, and risk compare.
+
+- **[Oklo Soars 19% in a Week, NuScale Up 9%, as Nuclear Stocks Shrug Off BofA’s Target Cuts. Time to Buy?](https://finnhub.io/api/news?id=ba2f0393fb6e0e45b62df91e399d678323e2e02de8413426a5bdcc54dcf41c58)**  
+*Yahoo · 21h前*  
+Key TakeawaysOklo rose 19% in the past week as nuclear stocks, NuScale Power among them, bounced back from a selloff. BofA halved its Oklo price target to $40 f…
+
 - **[OKLO, SMR Stocks Slump Overnight After Analyst Slashes Price Targets On The Nuclear Companies](https://finnhub.io/api/news?id=a30016cc59256db490fc24d0aee5a50f54f80819f783f194b5b87aedde3dc9a1)**  
-*Yahoo · 18h前*  
-Bank of America slashed the price target on Oklo to $40 and lowered NuScale Power’s target to $4.
-
-- **[Oklo (OKLO) Reaches Criticality At First DOE Authorized Private Greenfield Reactor](https://finnhub.io/api/news?id=92e0ca3ab59d68ef0cc76dcfe1d0703d9fe4d1dd8580dd93c9a369bf20b761da)**  
-*Yahoo · 22h前*  
-Oklo (NYSE:OKLO) reported that its Groves Isotope Test Reactor achieved initial criticality on privately owned greenfield land. The reactor is the first to reac…
-
-- **[Oklo price target halved by UBS as Aurora reactor timeline slips to 2029](https://finnhub.io/api/news?id=3c9bfb69b3dd490ed9531a50aca539580f99e20abb1adbc285a28659a3b80db0)**  
 *Yahoo · 1d前*  
-Oklo Inc (NYSE:OKLO) had its price target halved by UBS after the investment bank pushed back its expected first deployment of the company's Aurora nuclear reac…
+Bank of America slashed the price target on Oklo to $40 and lowered NuScale Power’s target to $4.
 
 ---
 
@@ -59,4 +59,4 @@ Oklo Inc (NYSE:OKLO) had its price target halved by UBS after the investment ban
 - [TradingView](https://www.tradingview.com/chart/?symbol=OKLO)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-03 07:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-03 21:04 HKT*
