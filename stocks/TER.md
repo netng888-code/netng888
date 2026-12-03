@@ -1,6 +1,6 @@
 # TER — 泰瑞達
 
-> 最後更新：2026-12-03 07:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-03 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -35,11 +35,11 @@
 Robotics and automation stocks rebounded sharply, but weak longer-term trends make upcoming Teradyne, Rockwell and Omnicell earnings key rally tests.
 
 - **[These 5 S&P 500 Stocks Have a History of December Gains](https://finnhub.io/api/news?id=63284c186c87b5eec422e391c0449d00b69f8853ecfc902b9c7549f06669bf25)**  
-*Yahoo · 1d前*  
+*Yahoo · 2d前*  
 Wall Street's December Winners Are Taking Shape. These 5 Stocks Stand Out
 
 - **[Teradyne Sees Record Backlog as AI Demand Fuels Growth Into 2027](https://finnhub.io/api/news?id=2a2f3257a3d19e68cfd51dcc11598afee328d70e875acede56d8ab0f56f992c9)**  
-*Yahoo · 1d前*  
+*Yahoo · 2d前*  
 Teradyne (NASDAQ:TER) expects artificial intelligence demand to continue supporting growth, with customer plans unchanged and its backlog on course to reach a r…
 
 ---
@@ -59,4 +59,4 @@ Teradyne (NASDAQ:TER) expects artificial intelligence demand to continue support
 - [TradingView](https://www.tradingview.com/chart/?symbol=TER)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-03 07:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-03 21:04 HKT*
