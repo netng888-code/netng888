@@ -1,6 +1,6 @@
 # AVGO — 博通
 
-> 最後更新：2026-12-03 07:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-03 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Tech firms extend rally as AI trade picks up pace](https://finnhub.io/api/news?id=70977406a9e3027656e1d05e68ee0a65a757e5c5fbb88a00b09f7aa341cea070)**  
+- **[Prediction: This Will Be Taiwan Semiconductor's Stock Price by the End of 2027](https://finnhub.io/api/news?id=4694cf1fd9fa8166cf5bf2f00ad1b271165b6f1f902934664f54923d8ed0a205)**  
 *Yahoo · 1h前*  
-Firms tied to the artificial intelligence boom rose again Wednesday to build on a rally that started at the end of last week, with traders welcoming positive an…
+Taiwan Semiconductor has plunged in recent months.
 
-- **[Broadcom Poised for Quarterly Beat Amid Robust AI Demand, Oppenheimer Says](https://finnhub.io/api/news?id=7aeaa1f9897eceac4bb090a89831c15c0cb17b7c7d73b6ae3eec3513f72afe3e)**  
-*Yahoo · 2h前*  
-Broadcom's (AVGO) fiscal fourth-quarter results could top Wall Street's views amid strong demand for
+- **[Should Nvidia Owners Worry About Broadcom's Report?](https://finnhub.io/api/news?id=a4e9d68c447d4ee9fe23b4ed2ce031eb60a71c7552f1c7d704b0fca47ef32d8f)**  
+*Yahoo · 1h前*  
+If you own Nvidia, it's fair to wonder whether Broadcom's report on Wednesday, Dec 9 could drag your stock along with it. The record says it mostly doesn't. Aft…
 
-- **[Google Overtook Anthropic in AI Model Spending on OpenRouter “for the First Time in 2026.” That’s Great News for Alphabet](https://finnhub.io/api/news?id=89e79817fea3189652d0843ecb943dde5356e54ebad79f056dcf14c52fba09f2)**  
-*Yahoo · 2h前*  
-Key TakeawaysOn Sunday, Google’s models took 51. 5% of what OpenRouter users spent on Google and Anthropic models, passing Anthropic there for the first time th…
+- **[Opinion: “75%” of Broadcom’s AI Revenue Will be Tied to Frontier Labs by 2028, per Stacy Rasgon. That’s a Huge, Concentrated Risk Tied to Anthropic](https://finnhub.io/api/news?id=94fbd0263445e9c844b93bb0468542b3884339dcecd5a0e52a7e8178a7ddbc49)**  
+*Yahoo · 1h前*  
+Key TakeawaysBernstein analyst Stacy Rasgon expects frontier labs like Anthropic and OpenAI to make up 75% of Broadcom’s AI revenue in 2028. That puts most of B…
 
 ---
 
@@ -59,4 +59,4 @@ Key TakeawaysOn Sunday, Google’s models took 51. 5% of what OpenRouter users s
 - [TradingView](https://www.tradingview.com/chart/?symbol=AVGO)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-03 07:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-03 21:04 HKT*
