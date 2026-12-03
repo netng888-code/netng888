@@ -1,6 +1,6 @@
 # NOK — 諾基亞
 
-> 最後更新：2026-12-03 07:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-03 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[NOK Stock Kicks Off December With A Pop — Nokia, Nvidia Push AI-RAN Forward With Real-World Physical AI Trials](https://finnhub.io/api/news?id=b244e1137a67496869d98f8555c823ebfb428713ba171a05650b4c5ff88c58b1)**  
-*Yahoo · 18h前*  
-Nokia's stadium trial shows how shared networks can power AI cameras and interactive robots to support real-world Physical AI applications.
+- **[European Equities Traded in the US as American Depositary Receipts Rise Sharply in Wednesday Trading](https://finnhub.io/api/news?id=57612a8a3fcdd5909081dc7eba07a32ffa364ba88997211276ebe0a6f9315330)**  
+*Yahoo · 20h前*  
+European equities traded in the US as American depositary receipts were moving sharply higher late W
 
-- **[Will AI Networking Wins Change Nokia's (HLSE:NOKIA) Narrative](https://finnhub.io/api/news?id=374513ff7101eea1e079e5da926844aaa2de0379c6dfce2a2b58e2b3b89ede7f)**  
-*Yahoo · 1d前*  
-Nokia Oyj has recently announced several multi year agreements, including supplying AI networking for Neysa Networks' AMD Instinct MI350X GPU cluster in India a…
+- **[Is Inseego Stock Near $4 Cheap For A Reason?](https://finnhub.io/api/news?id=18c75fda8efaf105f70c172230d8d8269e05a5b839f1174cd5c72bdcfa661a5f)**  
+*Yahoo · 21h前*  
+If you own Inseego shares, one question decides how this goes for your money: can the business finally turn its sales into cash? So far the answer is no. Inseeg…
 
-- **[Is Nokia Oyj (HLSE:NOKIA) Cheap Following Its New AI Network Deal?](https://finnhub.io/api/news?id=161773faf763c63492c772d2e3f77c009474b029bfd00870eb19b4c6e14a0fea)**  
+- **[Bell and Nokia bring AI-powered network technology to Bell's commercial 5G network](https://finnhub.io/api/news?id=138199c67396be8c8ccf116686628aa972262bc53916c9ea54cf60649fc50870)**  
 *Yahoo · 1d前*  
-Nokia Oyj (HLSE:NOKIA) has been selected by Neysa Networks to supply the AI networking backbone for Neysa's AMD Instinct MI350X GPU cluster in India, expanding …
+Bell and Nokia today announced a milestone in bringing artificial intelligence into the mobile network with the successful completion of a 5G call using AI-RAN …
 
 ---
 
@@ -59,4 +59,4 @@ Nokia Oyj (HLSE:NOKIA) has been selected by Neysa Networks to supply the AI netw
 - [TradingView](https://www.tradingview.com/chart/?symbol=NOK)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-03 07:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-03 21:04 HKT*
