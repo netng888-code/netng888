@@ -1,6 +1,6 @@
 # MRVL — 邁威爾科技
 
-> 最後更新：2026-12-03 07:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-03 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Stock Market Today: Dow Jumps 300 Points As Nvidia Slides; Salesforce Slumps On Weak Outlook (Live Coverage)](https://finnhub.io/api/news?id=8f8934d5d8cb288854c0a58a78455442e8afaccfdb3b031530b9771723da8d1c)**  
+- **[Opinion: “75%” of Broadcom’s AI Revenue Will be Tied to Frontier Labs by 2028, per Stacy Rasgon. That’s a Huge, Concentrated Risk Tied to Anthropic](https://finnhub.io/api/news?id=94fbd0263445e9c844b93bb0468542b3884339dcecd5a0e52a7e8178a7ddbc49)**  
 *Yahoo · 1h前*  
-The Dow Jones keeps rising on the stock market today, but the Nasdaq is down on tech earnings and lawmakers ripping Nvidia CEO Jensen Huang.
+Key TakeawaysBernstein analyst Stacy Rasgon expects frontier labs like Anthropic and OpenAI to make up 75% of Broadcom’s AI revenue in 2028. That puts most of B…
 
-- **[Wall Street Is Missing the Bigger Picture on Marvell Technology's AI Surge](https://finnhub.io/api/news?id=44311400758fce180e2e77477aa5142fc9aab45ded6faae4614318c7763d175a)**  
+- **[After Marvell’s $80B Lumentum Bet, STMicroelectronics Snaps Up Photonics Startup: AAOI, COHR, LITE Gain Overnight](https://finnhub.io/api/news?id=a33a29a2d37fcddb60156eb135edab666df3c2762102db87435c4f588a11803b)**  
 *Yahoo · 3h前*  
-Marvell Technology posted record third-quarter results and hiked its fiscal 2028 revenue outlook above $22 billion, yet shares slipped as Wall Street focused on…
+STMicroelectronics is buying photonics specialist PICadvanced for an undisclosed sum.
 
-- **[Marvell: 3 Key Takeaways for Long-Term Investors](https://finnhub.io/api/news?id=ac494d406345d275c05fb75ae7d30ee5663e5332900538499ae6a98a5636d57f)**  
-*Yahoo · 4h前*  
-Management's long-term EPS target rises above $35 only if a proposed Lumentum deal closes, leaving that upside still unconfirmed.
+- **[Marvell Erases a 6% Premarket Drop as Its Record Quarter Outweighs Doubts About the Lumentum Deal’s Math](https://finnhub.io/api/news?id=602900e254f4250d8f0ed2b49dc01753ab3affaf9af3f16c737633ff8709933f)**  
+*Yahoo · 10h前*  
+Key TakeawaysMarvell fell about 6% before the open, then closed up slightly, after record revenue of $3. 155 billion, up 52%, and a raised outlook.
 
 ---
 
@@ -59,4 +59,4 @@ Management's long-term EPS target rises above $35 only if a proposed Lumentum de
 - [TradingView](https://www.tradingview.com/chart/?symbol=MRVL)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-03 07:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-03 21:04 HKT*
