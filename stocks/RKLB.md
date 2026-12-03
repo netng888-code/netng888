@@ -1,6 +1,6 @@
 # RKLB — Rocket Lab
 
-> 最後更新：2026-12-03 07:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-03 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
+- **[Within 5 Years, Musk Sees SpaceX Launching More AI Each Year Than “the Cumulative Total on Earth”](https://finnhub.io/api/news?id=cdae2b068f60ad60693d517ec4a1829173d281729a97584ce7c266b589ef86e8)**  
+*Yahoo · 2h前*  
+Key TakeawaysElon Musk predicted in February that within five years, SpaceX will launch more AI computing each year than “the cumulative total on Earth,” and he…
+
+- **[Redwire vs. Rocket Lab: Which Space Infrastructure Is a Better Buy for 2027?](https://finnhub.io/api/news?id=e5b1eea37fa7fc6d1e0d157ebee38441380330718164eb1d62bca8885d6cb9ac)**  
+*Yahoo · 14h前*  
+Redwire and Rocket Lab take different routes to orbit, one selling the components that keep satellites running and the other building both rockets and spacecraf…
+
 - **[SpaceX Is Building “Something Truly Extraordinary” in Louisiana. That’s Another Long-Dated Bill for SpaceX](https://finnhub.io/api/news?id=2cce2b216290bd2e3d4c5a22c469d074a12bf52568f64fff3c55690e0dc25065)**  
-*Yahoo · 2h前*  
+*Yahoo · 16h前*  
 Key TakeawaysSpaceX has paid Louisiana’s Vermilion Parish $20 million ahead of Starbase Louisiana, a second Starship site reportedly set to launch in 2029. It’s…
-
-- **[AST SpaceMobile Just Rallied 28% in a Week. Can ASTS Stock Make a ‘Forever Floor’ Out of $30?](https://finnhub.io/api/news?id=1c44ed931d497fc7b75cc455f43ba7332361c19b1de98a759fee7d4d0a869542)**  
-*Yahoo · 2h前*  
-A sharp rebound has carried AST SpaceMobile (NASDAQ:ASTS) back to the exact price two Wall Street firms just set as their target. AST SpaceMobile stock is up 28…
-
-- **[Down 66%, Is Rocket Lab Stock a Buy for 2027?](https://finnhub.io/api/news?id=5a132d9543d2c0740a797bf653172ee7407f406875dbb31eb8f0834ee8d5f60d)**  
-*Yahoo · 3h前*  
-Neutron's slip into 2027 hurt the shares, but a sold-out launch manifest and a growing services plan point to a bigger long-term story.
 
 ---
 
@@ -59,4 +59,4 @@ Neutron's slip into 2027 hurt the shares, but a sold-out launch manifest and a g
 - [TradingView](https://www.tradingview.com/chart/?symbol=RKLB)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-03 07:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-03 21:04 HKT*
