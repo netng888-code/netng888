@@ -781,13 +781,15 @@
     搵到嘅CDS新聞快照（新聞引述，非自家報價，唔參與燈號計算）。顯示：(1)「持倉總覽」同「到期日曆」信用行下面加一行「CDS新聞 約129bp · 11-25」，
     撳入去開新聞連結，滑鼠停喺上面睇多條新聞要點；(2)「GEX + K線」信用風險卡細字加同一行。數據優先用credit.json入面嘅cds_news
     （http打開先fetch到），fetch唔到就用內嵌CDS_NEWS_EMBED。其餘14隻冇CDS新聞嘅股票畫面冇變。唔使升級futu_bridge。
+  v5.53（2026-12-03）：頁頂「快速連結」bar（最新息率後面）加「🏦 FedWatch」連結——CME FedWatch Tool，
+    睇聯邦基金利率期貨隱含嘅下次FOMC加／減息機率。純外鏈（新tab開），唔embed、唔使升級futu_bridge。
   ═══════════════════════════════════════════════════
 -->
 <html lang="zh-HK">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>GEX Chart — Futu Bridge (v5.52)</title>
+<title>GEX Chart — Futu Bridge (v5.53)</title>
 <script>
 // v5.30：render前先set好data-theme，避免先閃一下預設色（flash of wrong theme）
 (function(){
@@ -1308,6 +1310,8 @@ footer{margin-top:20px;display:flex;align-items:center;justify-content:space-bet
   <a class="ql-link" href="global-indices.html"><span class="ql-icon">🌍</span>Global Indices</a>
   <div class="ql-divider"></div>
   <a class="ql-link" href="premarket-rates-monitor.html"><span class="ql-icon">🏛</span>最新息率</a>
+  <div class="ql-divider"></div>
+  <a class="ql-link" href="https://www.cmegroup.com/cn-t/markets/interest-rates/cme-fedwatch-tool.html" target="_blank" rel="noopener" title="CME FedWatch Tool：聯邦基金利率期貨隱含嘅加／減息機率"><span class="ql-icon">🏦</span>FedWatch</a>
   <div class="ql-divider"></div>
   <a class="ql-link" href="https://www.tradingview.com" target="_blank" rel="noopener"><span class="ql-icon">📺</span>TradingView</a>
   <div class="ql-divider"></div>
