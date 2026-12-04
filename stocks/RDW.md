@@ -1,6 +1,6 @@
 # RDW — Redwire
 
-> 最後更新：2026-12-04 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-04 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -31,7 +31,7 @@
 ## 📰 最新新聞
 
 - **[Redwire Awarded Follow-On Orders to Modernize and Sustain Stalker UAS Capability Across Existing Marine Corps Fleet](https://finnhub.io/api/news?id=b3b19c1e26af586b85c5fc650145080a9edf4467ce727177e7088f28b3b2d0ea)**  
-*Yahoo · 13h前*  
+*Yahoo · 1d前*  
 JACKSONVILLE, Fla., December 03, 2026--Redwire Corporation (NYSE: RDW), a global leader in space and defense technology solutions, today announced it received a…
 
 - **[Redwire vs. Rocket Lab: Which Space Infrastructure Is a Better Buy for 2027?](https://finnhub.io/api/news?id=e5b1eea37fa7fc6d1e0d157ebee38441380330718164eb1d62bca8885d6cb9ac)**  
@@ -59,4 +59,4 @@ Intuitive Machines outpaced Redwire on sales in half the quarters, yet Redwire's
 - [TradingView](https://www.tradingview.com/chart/?symbol=RDW)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-04 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-04 21:04 HKT*
