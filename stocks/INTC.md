@@ -1,6 +1,6 @@
 # INTC — 英特爾 Intel
 
-> 最後更新：2026-12-04 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-04 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[3 Top Automation Stocks With Up To 82% Earnings Growth](https://finnhub.io/api/news?id=f6931c7b830fe11b65d460b0e2df98a97aba955d287e6ce6bd65d586a59818b6)**  
+- **[Does Intel's Server Boom Outweigh Its PC Slump?](https://finnhub.io/api/news?id=1eb33916f553d6362bb15636a9c25a1d713ef6d7a2518f5cae691230bf241604)**  
 *Yahoo · 1h前*  
-Quantum safe encryption is suddenly urgent. The NSA is calling for a rapid shift away from vulnerable cryptography, and big tech is backing the move. That kind …
+Intel stock is a hard call right now. Intel's server-chip sales are growing so fast that management says demand is running ahead of what it can make. Yet the st…
 
-- **[Nvidia admits its chips reach China: What that costs shareholders](https://finnhub.io/api/news?id=211bf5a920d99ea3d1011fa92e9c49f6030245a8f45a8845538be041d53d9750)**  
+- **[Intel CFO reveals a surprising development in its chipmaking business](https://finnhub.io/api/news?id=9e3e80265acc4fcc11d3e185f7a1c1e8d0410e6ad9e4ba3c748e19a3b36df570)**  
+*Yahoo · 1h前*  
+Potential customer investments could strengthen foundry partnerships.
+
+- **[Global AI chip stocks fall on report OpenAI revenue missed internal target](https://finnhub.io/api/news?id=9d8c47dac2103bc894b7c5f115a2f823315a857835278b11c273cc14b99ff4ea)**  
 *Yahoo · 2h前*  
-Jensen Huang said something on Capitol Hill today that hits Nvidia's business directly: for the first time, he publicly admitted computers loaded with Nvidia ch…
-
-- **[Intel (INTC) Stock May Trade At A Discount After Foundry Backup Talks](https://finnhub.io/api/news?id=aa9a0f0a030f075e67374fce4e4cf64d0095b7e1fdac7541868277162c8b2c70)**  
-*Yahoo · 4h前*  
-Intel Corporation has delivered a strong year so far, and with the stock last closing at US$60.50 after a series of high profile headlines, the key question for…
+Investing.com -- Global AI chip stocks fell on Friday after the Wall Street Journal reported that OpenAI’s annualised revenue has stalled at about $50 billion, …
 
 ---
 
@@ -59,4 +59,4 @@ Intel Corporation has delivered a strong year so far, and with the stock last cl
 - [TradingView](https://www.tradingview.com/chart/?symbol=INTC)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-04 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-04 21:04 HKT*
