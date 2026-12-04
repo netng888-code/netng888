@@ -1,6 +1,6 @@
 # AVGO — 博通
 
-> 最後更新：2026-12-03 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-04 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$340.36** |
-| 今日變動 | ▼ $1.50　(-0.44%) |
+| 現價 | **$344.08** |
+| 今日變動 | ▲ $3.72　(+1.09%) |
 | 持倉數量 | 10 股 |
 | 平均成本 | $378.602 |
-| 未實現盈虧 | ▼ $382　(▼10.1%) |
+| 未實現盈虧 | ▼ $345　(▼9.1%) |
 
 ---
 
@@ -20,9 +20,9 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $335.32 | — |
-| Put Wall（支撐） | $300.00 | -11.9% |
-| Call Wall（阻力） | $350.00 | +2.8% |
+| Gamma Flip | $331.43 | — |
+| Put Wall（支撐） | $300.00 | -12.8% |
+| Call Wall（阻力） | $350.00 | +1.7% |
 
 **狀態：✅ 正Gamma區 🟡 接近Call牆**
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Prediction: This Will Be Taiwan Semiconductor's Stock Price by the End of 2027](https://finnhub.io/api/news?id=4694cf1fd9fa8166cf5bf2f00ad1b271165b6f1f902934664f54923d8ed0a205)**  
-*Yahoo · 1h前*  
-Taiwan Semiconductor has plunged in recent months.
+- **[Marvell (MRVL) Makes a Buy Case Even for the Reluctant AI Bull](https://finnhub.io/api/news?id=a5fd83bdd9da856e6b79ac24a04bb7f45387ae7aa08df5009f8767eb79e2b1b6)**  
+*Yahoo · 2h前*  
+Marvell Technology (MRVL) makes a compelling Buy case, even for investors growing skeptical of the artificial intelligence (AI) boom. The semiconductor company …
 
-- **[Should Nvidia Owners Worry About Broadcom's Report?](https://finnhub.io/api/news?id=a4e9d68c447d4ee9fe23b4ed2ce031eb60a71c7552f1c7d704b0fca47ef32d8f)**  
-*Yahoo · 1h前*  
-If you own Nvidia, it's fair to wonder whether Broadcom's report on Wednesday, Dec 9 could drag your stock along with it. The record says it mostly doesn't. Aft…
+- **[Broadcom (AVGO) Heads Into December 9 Earnings With AI Chip Demand In Focus](https://finnhub.io/api/news?id=1249c3a2cb72a972bf3d85eb371a96ec0d211481bfaeca57f18c00a201028e86)**  
+*Yahoo · 2h前*  
+Broadcom (NasdaqGS:AVGO) is scheduled to report Q4 and FY2026 results on 9 December. Analyst focus is on Broadcom's custom AI chips, with demand from customers …
 
-- **[Opinion: “75%” of Broadcom’s AI Revenue Will be Tied to Frontier Labs by 2028, per Stacy Rasgon. That’s a Huge, Concentrated Risk Tied to Anthropic](https://finnhub.io/api/news?id=94fbd0263445e9c844b93bb0468542b3884339dcecd5a0e52a7e8178a7ddbc49)**  
-*Yahoo · 1h前*  
-Key TakeawaysBernstein analyst Stacy Rasgon expects frontier labs like Anthropic and OpenAI to make up 75% of Broadcom’s AI revenue in 2028. That puts most of B…
+- **[Jensen Huang’s Senate Hearing Shows Nvidia’s Woes Are Far From Over](https://finnhub.io/api/news?id=aad3abcd2860cd693cc3adbaccf246f6e4047317a54228855462de46f5e56ec2)**  
+*Yahoo · 3h前*  
+While Jensen Huang is back in charge at Nvidia, Thursday’s hearing indicates the chip maker faces a continued firestorm in Washington.
 
 ---
 
@@ -48,7 +48,7 @@ Key TakeawaysBernstein analyst Stacy Rasgon expects frontier labs like Anthropic
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-03 | 監控 | $340.36 | — | 自動更新 |
+| 2026-12-04 | 監控 | $344.08 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ Key TakeawaysBernstein analyst Stacy Rasgon expects frontier labs like Anthropic
 - [TradingView](https://www.tradingview.com/chart/?symbol=AVGO)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-03 21:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-04 09:04 HKT*
