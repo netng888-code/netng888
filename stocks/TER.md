@@ -1,6 +1,6 @@
 # TER — 泰瑞達
 
-> 最後更新：2026-12-04 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-04 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
+- **[3 AI Stocks With Revenue Growth Over 14%](https://finnhub.io/api/news?id=59533403fd13dfa68b63b5dd4ded12bea880f50718f1e506bbda35a0ec3903c1)**  
+*Yahoo · 7h前*  
+Bitcoin recently hit a two year low as worries grow that AI could weaken today’s online security. That same push to rethink digital defenses is pushing investor…
+
 - **[Teradyne (TER) Sees AI Demand And Record Backlog, Is It Still A Bargain?](https://finnhub.io/api/news?id=8ac5ec2d0304b4477f464ab32c8b565c6d5ae8e7b89430a1b4ce58b641bccd1d)**  
-*Yahoo · 3h前*  
+*Yahoo · 15h前*  
 AI demand and backlog set the tone Teradyne (TER) has drawn fresh attention after management highlighted sustained artificial intelligence demand, a record back…
 
 - **[FormFactor (FORM) Stock May Be 15% Undervalued On Record Q3 Revenue](https://finnhub.io/api/news?id=07ea4013a5f958cb37b481c1ce7d1f0fe077deb746f594e9f1900e818b1b9295)**  
-*Yahoo · 6h前*  
+*Yahoo · 18h前*  
 FormFactor has ridden a powerful three year share price run, helped by strong interest in semiconductor test equipment and fresh corporate developments. The liv…
-
-- **[Robotics Stocks’ Sharp Rebound Faces Earnings Test From Teradyne, Rockwell and Omnicell](https://finnhub.io/api/news?id=52ea230345b40d8bd0890e1fd4e7748c655f22d8be4666a186a22c9e3e8d16be)**  
-*ChartMill · 2d前*  
-Robotics and automation stocks rebounded sharply, but weak longer-term trends make upcoming Teradyne, Rockwell and Omnicell earnings key rally tests.
 
 ---
 
@@ -59,4 +59,4 @@ Robotics and automation stocks rebounded sharply, but weak longer-term trends ma
 - [TradingView](https://www.tradingview.com/chart/?symbol=TER)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-04 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-04 21:04 HKT*
