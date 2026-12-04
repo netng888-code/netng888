@@ -1,6 +1,6 @@
 # NVDA — 英偉達
 
-> 最後更新：2026-12-04 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-04 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[4 Monthly Dividend Stocks to Buy That Yield 5% to 10%](https://finnhub.io/api/news?id=38bf3e18d7556ea5cba49990bba90273c8ab6fc26bac8c52290ebae537ecf174)**  
-*Yahoo · 0h前*  
-Realty Income, EPR Properties, Main Street, and Gladstone are all reliable income plays.
+- **[Stock Market Today: Quantum Fears Lift Cybersecurity and Sink Bitcoin as Huang Faces the Senate](https://finnhub.io/api/news?id=046cdb0bc414109592604f56f41b6bd1b70a10e751c5263b5e38a5ce33fce00c)**  
+*ChartMill · 1h前*  
+A call from the NSA to speed up the move to post-quantum cryptography sent cybersecurity stocks soaring and pushed bitcoin to a two-year low. Nvidia slipped aft…
 
-- **[Nvidia Trading is Over 70% Cheaper On-Chain Than at Major CFD Brokers](https://finnhub.io/api/news?id=f70bcd1c72fcea5aee4fceb3a74560d61e9991f8921f1fcffae5bf450fae4ec4)**  
-*Yahoo · 0h前*  
-BeInCrypto Research finds Nvidia trading was up to 76% cheaper on-chain than at major CFD brokers, revealing a growing challenge for traditional finance.
+- **[Dow Jones Futures Rise But Techs Tumble As OpenAI News Hit Anthropic, Nvidia, Other AI Stocks](https://finnhub.io/api/news?id=d67e2afd03e138a21e16b28440e52ceba129b300cdf30cb5b3fac5f2d138d7ba)**  
+*Yahoo · 1h前*  
+Tech futures tumble as OpenAI news hits Anthropic, Nvidia on renewed AI fears. The jobs report looms.
 
-- **[Argan Q3 Earnings Call Highlights](https://finnhub.io/api/news?id=27fd6a152563ce1836f0b12aa69ab05204cafea5b9d0f8a6a19039659bd799e0)**  
-*Yahoo · 0h前*  
-Argan (NYSE:AGX) reported record revenue and earnings for its fiscal third quarter as growth across its power, industrial and teledata businesses helped offset …
+- **[Why 1 Great Bank Stock Can Beat a Bank ETF](https://finnhub.io/api/news?id=a7d545351af3a0d9ae915f7a8e7ab0f837903642e8772b4dfb4e1d0f2588a7f6)**  
+*Yahoo · 1h前*  
+If your dollars are concentrated in one stock instead of an ETF, you can enjoy greater gains -- though potentially also greater losses.
 
 ---
 
@@ -59,4 +59,4 @@ Argan (NYSE:AGX) reported record revenue and earnings for its fiscal third quart
 - [TradingView](https://www.tradingview.com/chart/?symbol=NVDA)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-04 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-04 21:04 HKT*
