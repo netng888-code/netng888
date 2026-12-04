@@ -1,6 +1,6 @@
 # META — Meta Platforms
 
-> 最後更新：2026-12-04 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-04 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[S&P 500, Nasdaq End Higher As Investors Digest Jensen Huang’s Public Testimony —  NVDA, COIN, AI, TSLA In Focus](https://finnhub.io/api/news?id=0f6a7e308d8e6876ad86375d81026ed8256eb02879f80836b9c70d5ea4ce7845)**  
-*Yahoo · 1h前*  
-Nvidia CEO Jensen Huang acknowledged on Thursday that computers containing the company’s chips are being smuggled.
+- **[Stock Market Today: Quantum Fears Lift Cybersecurity and Sink Bitcoin as Huang Faces the Senate](https://finnhub.io/api/news?id=046cdb0bc414109592604f56f41b6bd1b70a10e751c5263b5e38a5ce33fce00c)**  
+*ChartMill · 1h前*  
+A call from the NSA to speed up the move to post-quantum cryptography sent cybersecurity stocks soaring and pushed bitcoin to a two-year low. Nvidia slipped aft…
 
-- **[Meta Announces Quarterly Cash Dividend](https://finnhub.io/api/news?id=f79251c83142908bee3194cb7215bc8ff8127703cafe89518ed2f033dd831653)**  
+- **[Wall Street Wrap: Goldman, Scotiabank See Bargains In MU And META Stocks While TMUS Faces A Starlink Reckoning](https://finnhub.io/api/news?id=49b7828114fecace4b9984c39f7c10eeb84eb70da938a7ce66e13a797585cd19)**  
 *Yahoo · 2h前*  
-The Meta Platforms, Inc. (Nasdaq: META) board of directors today declared a quarterly cash dividend of $0.525 per share of the company's outstanding Class A com…
+Analysts upgraded Micron, Meta and Nio on valuation, growth and risk-reward.
 
-- **[Aptos points to its post-quantum plan amid encryption fears](https://finnhub.io/api/news?id=7361da7ff17a1d2b79a6b960cb74228b729338f8a6bebd3654c6144435262725)**  
-*Yahoo · 2h前*  
-Aptos’s accepted AIP-137 would let accounts add post-quantum signatures while keeping the same address and assets, once governance enables it.
+- **[Zelestra secures $754m financing for three Texas solar projects](https://finnhub.io/api/news?id=6b8de454bcc4e88a7ec202032a7a903eda64ae9e1ed4c7658848e6a65c9c8c71)**  
+*Yahoo · 4h前*  
+The financing covers the Solex Ridge (126MW), Skull Creek (176MW), and Hancock Springs (187MW) sites.
 
 ---
 
@@ -59,4 +59,4 @@ Aptos’s accepted AIP-137 would let accounts add post-quantum signatures while 
 - [TradingView](https://www.tradingview.com/chart/?symbol=META)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-04 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-04 21:04 HKT*
