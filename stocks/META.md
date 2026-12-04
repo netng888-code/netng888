@@ -1,6 +1,6 @@
 # META — Meta Platforms
 
-> 最後更新：2026-12-03 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-04 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$646.30** |
-| 今日變動 | ▼ $1.67　(-0.26%) |
+| 現價 | **$627.51** |
+| 今日變動 | ▼ $18.79　(-2.91%) |
 | 持倉數量 | 3 股 |
 | 平均成本 | $606.333 |
-| 未實現盈虧 | ▲ $120　(▲6.6%) |
+| 未實現盈虧 | ▲ $64　(▲3.5%) |
 
 ---
 
@@ -20,9 +20,9 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $620.10 | — |
-| Put Wall（支撐） | $600.00 | -7.2% |
-| Call Wall（阻力） | $700.00 | +8.3% |
+| Gamma Flip | $613.18 | — |
+| Put Wall（支撐） | $600.00 | -4.4% |
+| Call Wall（阻力） | $700.00 | +11.6% |
 
 **狀態：✅ 正Gamma區 🔵 中間地帶**
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Meta Faces EU Scrutiny Over Failure to Address Scam Advertisements](https://finnhub.io/api/news?id=8f3bb4135a341e1e1d83439569573aaaebb40f815d058e6a73efcf3d201989ae)**  
+- **[S&P 500, Nasdaq End Higher As Investors Digest Jensen Huang’s Public Testimony —  NVDA, COIN, AI, TSLA In Focus](https://finnhub.io/api/news?id=0f6a7e308d8e6876ad86375d81026ed8256eb02879f80836b9c70d5ea4ce7845)**  
 *Yahoo · 1h前*  
-Meta Platforms (META) was preliminarily found to have breached the EU's Digital Services Act by fail
+Nvidia CEO Jensen Huang acknowledged on Thursday that computers containing the company’s chips are being smuggled.
 
-- **[EU says Meta failing to protect Facebook, Instagram users from scam ads](https://finnhub.io/api/news?id=3841d1bfd7465c8ad488ea1e93ad3c8f90e9661e4edc6c8fbcd8a441df2015e8)**  
-*Yahoo · 1h前*  
-The EU accused Meta on Thursday of failing to protect people from scam advertisements on Facebook and Instagram, putting the company at risk of a large fine.The…
+- **[Meta Announces Quarterly Cash Dividend](https://finnhub.io/api/news?id=f79251c83142908bee3194cb7215bc8ff8127703cafe89518ed2f033dd831653)**  
+*Yahoo · 2h前*  
+The Meta Platforms, Inc. (Nasdaq: META) board of directors today declared a quarterly cash dividend of $0.525 per share of the company's outstanding Class A com…
 
-- **[Meta’s Muse Charm Is “the Clearest Sign Yet” AI Devices Could Take Over Phones. That’s a Risk for Apple](https://finnhub.io/api/news?id=79c9aa0449d0fa7fcd4b61c9343e5962d115ee72e7c8c45fe310ddc58469d44e)**  
-*Yahoo · 1h前*  
-Key TakeawaysMeta began selling its $299 Muse Charm on Dec. 1, a pocket-sized device that runs its Muse AI agent without a phone once set up, with 12 months of …
+- **[Aptos points to its post-quantum plan amid encryption fears](https://finnhub.io/api/news?id=7361da7ff17a1d2b79a6b960cb74228b729338f8a6bebd3654c6144435262725)**  
+*Yahoo · 2h前*  
+Aptos’s accepted AIP-137 would let accounts add post-quantum signatures while keeping the same address and assets, once governance enables it.
 
 ---
 
@@ -48,7 +48,7 @@ Key TakeawaysMeta began selling its $299 Muse Charm on Dec. 1, a pocket-sized de
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-03 | 監控 | $646.30 | — | 自動更新 |
+| 2026-12-04 | 監控 | $627.51 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ Key TakeawaysMeta began selling its $299 Muse Charm on Dec. 1, a pocket-sized de
 - [TradingView](https://www.tradingview.com/chart/?symbol=META)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-03 21:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-04 09:04 HKT*
