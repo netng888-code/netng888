@@ -1,6 +1,6 @@
 # LEU — Centrus Energy
 
-> 最後更新：2026-12-04 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-04 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -35,7 +35,7 @@
 Key TakeawaysOklo rose 19% in the past week as nuclear stocks, NuScale Power among them, bounced back from a selloff. BofA halved its Oklo price target to $40 f…
 
 - **[Could Oklo Actually Climb 85% After Bank of America Halved Its Target? Or Is BofA Totally Wrong?](https://finnhub.io/api/news?id=7c7456c8795950c6aa42193e78f5110666b639a07a568498bf51b1fb76a5ab6d)**  
-*Yahoo · 1d前*  
+*Yahoo · 2d前*  
 Key TakeawaysBank of America cut its Oklo price target to $40 from $80 on Dec. 1 and kept its Buy rating, after pushing back its assumed start for Oklo’s first …
 
 - **[Can Centrus Energy (LEU) Make a Comeback in 2027?](https://finnhub.io/api/news?id=725cf40016ae2c4f1217b69291b981b7cc8b189f09671fece7ab62c00aadefe6)**  
@@ -59,4 +59,4 @@ We just published our list, 10 Best Nuclear Power Stocks to Buy for 2027, and Ce
 - [TradingView](https://www.tradingview.com/chart/?symbol=LEU)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-04 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-04 21:04 HKT*
