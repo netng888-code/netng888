@@ -1,6 +1,6 @@
 # RKLB — Rocket Lab
 
-> 最後更新：2026-12-04 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-04 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
+- **[SpaceX’s Week Brings An Nvidia Orbital Computer And Tesla Merger Talks — But RKLB, FLY And ASTS Leave It In The Dust](https://finnhub.io/api/news?id=102ccb8df7f1eb6346159ab59ea4a5db0aebe1f3cb3b45981728b28225279910)**  
+*Yahoo · 7h前*  
+Rocket Lab has 16 Neutron flights booked before its debut. Deutsche Bank sees a launch opportunity for RKLB and FLY as SpaceX shifts to Starship.
+
 - **[Rocket Lab Stock Is Down Over 60% From Its Peak, but Customers Are Paying More to Wait in Line](https://finnhub.io/api/news?id=3277df431b6f00e9ccd5823c4997681990a86dfbf6f0ff1acd3867ef0358f68e)**  
-*Yahoo · 4h前*  
+*Yahoo · 16h前*  
 Record sales and sold-out rocket launches have not stopped the stock sell-off. Rising prices and a pending satellite deal may show why investors are right to be…
 
 - **[Rocket Lab Rises 5%, AST SpaceMobile Advances 4% as Space Stocks Extend a Weeklong Rally; SpaceX Dips](https://finnhub.io/api/news?id=273a57c9e152bd2bbb59dd3b0cbf5c6c9db1a75f90acf84344c868a9dd99622d)**  
-*Yahoo · 7h前*  
+*Yahoo · 19h前*  
 Space stocks are adding to a strong week, and the smaller names are doing most of the lifting. Rocket Lab (NASDAQ:RKLB) stock is at $61.37, up 5% in afternoon t…
-
-- **[Yorkville Ives Initiates Coverage Of RKLB Stock – Highlights Market’s Recognition Of Generational Shift In US Military, Space Technology](https://finnhub.io/api/news?id=e50c5ed6bf4cfacf1ec62a0cadc238a9cceab8d3cc1eb878331387e7f017525d)**  
-*Yahoo · 7h前*  
-Yorkville Ives initiated coverage of Rocket Lab with an Outperform rating and $80 price target, according to The Fly.
 
 ---
 
@@ -59,4 +59,4 @@ Yorkville Ives initiated coverage of Rocket Lab with an Outperform rating and $8
 - [TradingView](https://www.tradingview.com/chart/?symbol=RKLB)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-04 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-04 21:04 HKT*
