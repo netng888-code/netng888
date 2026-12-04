@@ -1,6 +1,6 @@
 # INTC — 英特爾 Intel
 
-> 最後更新：2026-12-03 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-04 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$60.50** |
-| 今日變動 | ▼ $2.04　(-3.26%) |
+| 現價 | **$63.06** |
+| 今日變動 | ▲ $2.56　(+4.23%) |
 | 持倉數量 | 10 股 |
 | 平均成本 | $107.000 |
-| 未實現盈虧 | ▼ $465　(▼43.5%) |
+| 未實現盈虧 | ▼ $439　(▼41.1%) |
 
 ---
 
@@ -20,27 +20,27 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $58.95 | — |
-| Put Wall（支撐） | $60.00 | -0.8% |
-| Call Wall（阻力） | $70.00 | +15.7% |
+| Gamma Flip | $58.62 | — |
+| Put Wall（支撐） | $60.00 | -4.9% |
+| Call Wall（阻力） | $70.00 | +11.0% |
 
-**狀態：✅ 正Gamma區 🟢 逼近Put牆支撐**
+**狀態：✅ 正Gamma區 🔵 中間地帶**
 
 ---
 
 ## 📰 最新新聞
 
-- **[Why Wealthy Investors Own 500 Individual Stocks Instead of an S&P 500 Fund: The Losers Erase the Tax Bill on the Winners](https://finnhub.io/api/news?id=5862c314db9248a0d665ae0f6507acc8240864947aeb0ee39c2d50d07b267c2d)**  
+- **[3 Top Automation Stocks With Up To 82% Earnings Growth](https://finnhub.io/api/news?id=f6931c7b830fe11b65d460b0e2df98a97aba955d287e6ce6bd65d586a59818b6)**  
 *Yahoo · 1h前*  
-A $5 million brokerage account, a 61-day trap in the tax code, and one wrong dividend reinvestment can wipe out a year of planning. Learn how a couple's losing …
+Quantum safe encryption is suddenly urgent. The NSA is calling for a rapid shift away from vulnerable cryptography, and big tech is backing the move. That kind …
 
-- **[Intel Stocks Fall 3.02% Despite Report of Tesla Chipmaking Talks](https://finnhub.io/api/news?id=0fb1d54ab78306306b4913f3535d073bcca959a0f8c2108032b4a8defa3dfb86)**  
-*Yahoo · 1h前*  
-Tesla reportedly discussed building AI chips at Intel if Terafab slips, but no contract, volume or revenue has been disclosed.
+- **[Nvidia admits its chips reach China: What that costs shareholders](https://finnhub.io/api/news?id=211bf5a920d99ea3d1011fa92e9c49f6030245a8f45a8845538be041d53d9750)**  
+*Yahoo · 2h前*  
+Jensen Huang said something on Capitol Hill today that hits Nvidia's business directly: for the first time, he publicly admitted computers loaded with Nvidia ch…
 
-- **[Tesla Stocks Slip 1.15% as Terafab Chip Plant Faces Delays](https://finnhub.io/api/news?id=ab7b4c3fe79a45b1b1b4d8a768c67e489196ec61c1ac452374b6692fc7c37324)**  
-*Yahoo · 1h前*  
-A key ASML tool slipped to early 2027, pushing Tesla to explore Intel as a backup manufacturer for its AI chips.
+- **[Intel (INTC) Stock May Trade At A Discount After Foundry Backup Talks](https://finnhub.io/api/news?id=aa9a0f0a030f075e67374fce4e4cf64d0095b7e1fdac7541868277162c8b2c70)**  
+*Yahoo · 4h前*  
+Intel Corporation has delivered a strong year so far, and with the stock last closing at US$60.50 after a series of high profile headlines, the key question for…
 
 ---
 
@@ -48,7 +48,7 @@ A key ASML tool slipped to early 2027, pushing Tesla to explore Intel as a backu
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-03 | 監控 | $60.50 | — | 自動更新 |
+| 2026-12-04 | 監控 | $63.06 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ A key ASML tool slipped to early 2027, pushing Tesla to explore Intel as a backu
 - [TradingView](https://www.tradingview.com/chart/?symbol=INTC)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-03 21:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-04 09:04 HKT*
