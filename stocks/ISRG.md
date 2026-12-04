@@ -1,6 +1,6 @@
 # ISRG — 直覺外科公司
 
-> 最後更新：2026-12-04 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-04 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -31,15 +31,15 @@
 ## 📰 最新新聞
 
 - **[DexCom's CGM Partnership With Sequel Expands Diabetes Care Options](https://finnhub.io/api/news?id=34c64e538c9c8419e711ec0f01e326ccd6feecf807ed6b953e07c92fff61d9c3)**  
-*Yahoo · 9h前*  
+*Yahoo · 21h前*  
 DXCM's partnership with Sequel Med Tech aims to expand CGM adoption and patient choice by integrating its G7 sensors with automated insulin delivery.
 
 - **[OPK Stock Climbs 50.8% YTD: What's Driving the Rally in 2026?](https://finnhub.io/api/news?id=d9515820ad4fa96de124d8bd0f5de53be07f5dd49083f375d34a045b66b112e8)**  
-*Yahoo · 9h前*  
+*Yahoo · 21h前*  
 OPKO Health soars 50.8% year to date, fueled by an advancing clinical pipeline and strategic deals, but execution risks could temper further gains.
 
 - **[What Would A Short Seller Say About Stryker Now?](https://finnhub.io/api/news?id=05b601c3119c2b44c5bd60aa1a3b288e39b8a4dd849e1448b4ddd7f25a84895d)**  
-*Yahoo · 11h前*  
+*Yahoo · 23h前*  
 Stryker shareholders have had a hard year. The stock lost about 14% over the past year, counting dividends, while the S&P 500 returned about 10%. On its October…
 
 ---
@@ -59,4 +59,4 @@ Stryker shareholders have had a hard year. The stock lost about 14% over the pas
 - [TradingView](https://www.tradingview.com/chart/?symbol=ISRG)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-04 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-04 21:04 HKT*
