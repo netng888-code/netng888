@@ -1,6 +1,6 @@
 # NOK — 諾基亞
 
-> 最後更新：2026-12-04 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-04 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[European Equities Traded in the US as American Depositary Receipts Rise Sharply in Wednesday Trading](https://finnhub.io/api/news?id=57612a8a3fcdd5909081dc7eba07a32ffa364ba88997211276ebe0a6f9315330)**  
-*Yahoo · 1d前*  
-European equities traded in the US as American depositary receipts were moving sharply higher late W
+- **[Nokia Factory Upgrade Could Be A Big Moment For Nokian Tyres Stock](https://finnhub.io/api/news?id=a607ed82e5a6dffa45f7f70d018131c14c52e802fc14f8edefc57fa115cf75ac)**  
+*Yahoo · 11h前*  
+Nokian Renkaat Oyj’s subsidiary Nokian Tyres plc has committed €65 million over four years to upgrade R&D and component manufacturing at its Nokia, Finland fact…
 
-- **[Is Inseego Stock Near $4 Cheap For A Reason?](https://finnhub.io/api/news?id=18c75fda8efaf105f70c172230d8d8269e05a5b839f1174cd5c72bdcfa661a5f)**  
-*Yahoo · 1d前*  
-If you own Inseego shares, one question decides how this goes for your money: can the business finally turn its sales into cash? So far the answer is no. Inseeg…
+- **[European Equities Traded in the US as American Depositary Receipts Edge Higher in Thursday Trading](https://finnhub.io/api/news?id=b352ba600fb3e3995ae965d4bc729588b311de50cbf193b5c2f2a426f2d2c9fe)**  
+*Yahoo · 20h前*  
+European equities traded in the US as American depositary receipts were marginally higher late Thurs
 
-- **[Bell and Nokia bring AI-powered network technology to Bell's commercial 5G network](https://finnhub.io/api/news?id=138199c67396be8c8ccf116686628aa972262bc53916c9ea54cf60649fc50870)**  
-*Yahoo · 1d前*  
-Bell and Nokia today announced a milestone in bringing artificial intelligence into the mobile network with the successful completion of a 5G call using AI-RAN …
+- **[Core Network Software Market Report 2026 Forecasts Growth from $20.77 Billion (2025) to $31.82 Billion by 2030, Profiling Ericsson, Huawei, Nokia, Cisco, Samsung, Oracle & Other Key Players](https://finnhub.io/api/news?id=23d795bbe72a864808685fc99490f3f1e6328a6aa2397d5bfc024a564ff8cfdc)**  
+*Yahoo · 22h前*  
+Asia-Pacific is the largest and fastest-growing region, as network function virtualization, 5G scalability, autonomous orchestration and zero-trust security sha…
 
 ---
 
@@ -59,4 +59,4 @@ Bell and Nokia today announced a milestone in bringing artificial intelligence i
 - [TradingView](https://www.tradingview.com/chart/?symbol=NOK)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-04 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-04 21:04 HKT*
