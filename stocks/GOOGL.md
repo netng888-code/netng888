@@ -1,6 +1,6 @@
 # GOOGL — 谷歌-A
 
-> 最後更新：2026-12-03 21:03 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-04 09:03 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$291.63** |
-| 今日變動 | ▼ $8.35　(-2.78%) |
+| 現價 | **$291.71** |
+| 今日變動 | ▲ $0.08　(+0.03%) |
 | 持倉數量 | 20 股 |
 | 平均成本 | $245.040 |
-| 未實現盈虧 | ▲ $932　(▲19.0%) |
+| 未實現盈虧 | ▲ $933　(▲19.0%) |
 
 ---
 
@@ -20,9 +20,9 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $284.01 | — |
+| Gamma Flip | $282.55 | — |
 | Put Wall（支撐） | $290.00 | -0.6% |
-| Call Wall（阻力） | $300.00 | +2.9% |
+| Call Wall（阻力） | $300.00 | +2.8% |
 
 **狀態：✅ 正Gamma區 🟡 接近Call牆**
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Bitcoin Crashes Below $54K To Two-Year Low, $1.8B In Crypto Liquidations Hit Traders: Arthur Hayes Says ‘Rip Up Your Charts’](https://finnhub.io/api/news?id=2824d2311c16b356de9096ae8ffdc075fdbc3749bca266e295aece64e829dfae)**  
+- **[SendTech Launches Three Free Email Deliverability Tools to Test Inbox Placement Across Google and Microsoft](https://finnhub.io/api/news?id=ff8f55d9e57683c8071705845a4a6411992dd5ec55760b4d9c3e2f9a24dda0d5)**  
 *Yahoo · 1h前*  
-The sell-off in cryptocurrencies came after an appeal by eight tech companies to accelerate the shift to post-quantum cryptography.
+SendTech introduces three free email deliverability tools to help businesses discover whether their emails are reaching prospects, identify hidden infrastructur…
 
-- **[Bitcoin Dives, Cryptocurrency Stocks Jump: Tech Giants, U.S. Government Urge 'Post Quantum' Shift Amid AI Gains](https://finnhub.io/api/news?id=c86dcfc4bc478c74a769f78dd87585e0454a6c02ad5f352083f98dd1e3ab88b8)**  
+- **[Google-recognized token rallies amid crypto's quantum crash](https://finnhub.io/api/news?id=22b14ef1b43ba2768d7568e36f1f344dd6c2aba2396a6a8ba24ddee9f6a53af0)**  
 *Yahoo · 1h前*  
-Tech giants and the U.S. government told organizations to move faster on post-quantum cryptography standards amid rapid improvements in artificial intelligence.
+Quantum fears are reshaping the crypto leaderboard.
 
-- **[Cybersecurity Stocks Surge As Apple, Google And Other Tech Giants Back Encryption Upgrades Amid AI Threats](https://finnhub.io/api/news?id=4d4c81007b531bfca8ac22c4287b9399f41248fb742b5cacac32b724800df629)**  
-*Yahoo · 1h前*  
-U.S. cyber agencies said recent discoveries by U.S. AI companies had implications for existing cryptographic systems but did not pose an "immediate and widespre…
+- **[Waymo Reportedly Eyes $140B Valuation In Employee Tender Talks Amid Rising Competition, Regulatory Scrutiny](https://finnhub.io/api/news?id=313b6aea34432d103b287d9bee2362f990e24e5b408c77049f03a87270710ed6)**  
+*Yahoo · 2h前*  
+Waymo is discussing an employee tender that would value the company at roughly $140 billion and raise about $500 million, Bloomberg reported.
 
 ---
 
@@ -48,7 +48,7 @@ U.S. cyber agencies said recent discoveries by U.S. AI companies had implication
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-03 | 監控 | $291.63 | — | 自動更新 |
+| 2026-12-04 | 監控 | $291.71 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ U.S. cyber agencies said recent discoveries by U.S. AI companies had implication
 - [TradingView](https://www.tradingview.com/chart/?symbol=GOOGL)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-03 21:03 HKT*
+*由 morning_monitor.py 自動生成　2026-12-04 09:03 HKT*
