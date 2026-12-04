@@ -1,6 +1,6 @@
 # PLTR — Palantir
 
-> 最後更新：2026-12-04 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-04 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Cathie Wood sells $10.9 million of surging AI stock](https://finnhub.io/api/news?id=df6797cc31129a262952deac728a86df3a1f5c3b9c1eecef0b76cb24e85daa2d)**  
-*Yahoo · 2h前*  
-Here are Ark Investment Management’s Cathie Wood’s latest moves.
+- **[Cathie Wood buys $36.7 million worth of crypto dip](https://finnhub.io/api/news?id=4abf957c9d4bef6c4ebd447bef8b526f10bffecc1e5d8d9269b96559c8388072)**  
+*Yahoo · 1h前*  
+ARK Invest CEO Cathie Wood boosts crypto stakes and trims exposure to Palantir and Cloudflare.
 
-- **[C3.ai Stock Plunges 19% After Hours as It Pulls Its Full-Year Forecast](https://finnhub.io/api/news?id=0cb8eb7bfad7ac0e8f907d7d4b442954c30d5e405fe675e77d925fec8c40accf)**  
-*Yahoo · 6h前*  
-C3.ai hit its own quarterly targets, yet investors still bolted for the exits. A radical new self-serve product is rewriting the business, and the company just …
+- **[Can You Justify Buying Palantir Stock Today?](https://finnhub.io/api/news?id=4ca94d1a3c16ce716bb72830001f61847736c436d1fd9587843a3af869cdd50e)**  
+*Yahoo · 1h前*  
+For questions about this article or underlying research, email help@trefis.com.
 
-- **[Ondas Gains 5% as It Unveils Palantir-Backed AI Battle Planning Platform; Red Cat Climbs 7%, Unusual Machines Rises 6%](https://finnhub.io/api/news?id=8e1f0e1838df112485ac7e1094ff57872642d62b3e36cd1280c5e56e7397dfe3)**  
-*Yahoo · 7h前*  
-Ondas just wired Palantir's platforms into a battlefield AI planner, yet the stock still sits far below where the year began. Can software finally fix the thin …
+- **[Surf Air Mobility Provides Commercial Progress Update and Highlights SurfOS Efficiencies For On Demand and Airline Businesses](https://finnhub.io/api/news?id=eee2a9104bdd08ecf833d935de11234fb60b4638a1554762f3ce8946f90099a7)**  
+*Yahoo · 1h前*  
+LOS ANGELES, December 04, 2026--Surf Air Mobility Inc. (NYSE: SRFM) ("Surf Air Mobility" or the "Company"), a leading air mobility platform, today provided an u…
 
 ---
 
@@ -59,4 +59,4 @@ Ondas just wired Palantir's platforms into a battlefield AI planner, yet the sto
 - [TradingView](https://www.tradingview.com/chart/?symbol=PLTR)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-04 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-04 21:04 HKT*
