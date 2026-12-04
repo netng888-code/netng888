@@ -1,6 +1,6 @@
 # OKLO — Oklo Inc
 
-> 最後更新：2026-12-04 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-04 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -39,7 +39,7 @@ BWX is already profitable, while X-energy and Oklo are still on their way. See h
 Key TakeawaysOklo rose 19% in the past week as nuclear stocks, NuScale Power among them, bounced back from a selloff. BofA halved its Oklo price target to $40 f…
 
 - **[OKLO, SMR Stocks Slump Overnight After Analyst Slashes Price Targets On The Nuclear Companies](https://finnhub.io/api/news?id=a30016cc59256db490fc24d0aee5a50f54f80819f783f194b5b87aedde3dc9a1)**  
-*Yahoo · 1d前*  
+*Yahoo · 2d前*  
 Bank of America slashed the price target on Oklo to $40 and lowered NuScale Power’s target to $4.
 
 ---
@@ -59,4 +59,4 @@ Bank of America slashed the price target on Oklo to $40 and lowered NuScale Powe
 - [TradingView](https://www.tradingview.com/chart/?symbol=OKLO)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-04 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-04 21:04 HKT*
