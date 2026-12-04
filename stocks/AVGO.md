@@ -1,6 +1,6 @@
 # AVGO — 博通
 
-> 最後更新：2026-12-04 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-04 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Marvell (MRVL) Makes a Buy Case Even for the Reluctant AI Bull](https://finnhub.io/api/news?id=a5fd83bdd9da856e6b79ac24a04bb7f45387ae7aa08df5009f8767eb79e2b1b6)**  
+- **[Why Nvidia Stock Is Down Today and Broadcom, Oracle and AMD Are Falling With It After a Report That OpenAI’s Revenue Stalled at $50 Billion](https://finnhub.io/api/news?id=de7584ab79459def408cea0493914833d62db9251f91fb2d5554598b4869e6df)**  
 *Yahoo · 2h前*  
-Marvell Technology (MRVL) makes a compelling Buy case, even for investors growing skeptical of the artificial intelligence (AI) boom. The semiconductor company …
+Nvidia is down 3.5% before the bell and Broadcom, Oracle and AMD are falling with it after The Wall Street Journal reported that OpenAI's annualized revenue sta…
 
-- **[Broadcom (AVGO) Heads Into December 9 Earnings With AI Chip Demand In Focus](https://finnhub.io/api/news?id=1249c3a2cb72a972bf3d85eb371a96ec0d211481bfaeca57f18c00a201028e86)**  
+- **[Global AI chip stocks fall on report OpenAI revenue missed internal target](https://finnhub.io/api/news?id=9d8c47dac2103bc894b7c5f115a2f823315a857835278b11c273cc14b99ff4ea)**  
 *Yahoo · 2h前*  
-Broadcom (NasdaqGS:AVGO) is scheduled to report Q4 and FY2026 results on 9 December. Analyst focus is on Broadcom's custom AI chips, with demand from customers …
+Investing.com -- Global AI chip stocks fell on Friday after the Wall Street Journal reported that OpenAI’s annualised revenue has stalled at about $50 billion, …
 
-- **[Jensen Huang’s Senate Hearing Shows Nvidia’s Woes Are Far From Over](https://finnhub.io/api/news?id=aad3abcd2860cd693cc3adbaccf246f6e4047317a54228855462de46f5e56ec2)**  
-*Yahoo · 3h前*  
-While Jensen Huang is back in charge at Nvidia, Thursday’s hearing indicates the chip maker faces a continued firestorm in Washington.
+- **[NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target](https://finnhub.io/api/news?id=97dcba2049f25eb1452869d0c785e6d843403619178e1f3b543d8d226b93ba7f)**  
+*Yahoo · 6h前*  
+OpenAI has reportedly struggled to increase its revenue in part due to the lackluster debut of its latest model, GPT-6.2, The Wall Street Journal reported.
 
 ---
 
@@ -59,4 +59,4 @@ While Jensen Huang is back in charge at Nvidia, Thursday’s hearing indicates t
 - [TradingView](https://www.tradingview.com/chart/?symbol=AVGO)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-04 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-04 21:04 HKT*
