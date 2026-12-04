@@ -1,6 +1,6 @@
 # ISRG — 直覺外科公司
 
-> 最後更新：2026-12-03 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-04 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$420.49** |
-| 今日變動 | ▲ $4.00　(+0.96%) |
+| 現價 | **$419.00** |
+| 今日變動 | ▼ $1.49　(-0.35%) |
 | 持倉數量 | 2 股 |
 | 平均成本 | $453.100 |
-| 未實現盈虧 | ▼ $65　(▼7.2%) |
+| 未實現盈虧 | ▼ $68　(▼7.5%) |
 
 ---
 
@@ -20,9 +20,9 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $416.92 | — |
-| Put Wall（支撐） | $400.00 | -4.9% |
-| Call Wall（阻力） | $450.00 | +7.0% |
+| Gamma Flip | $414.92 | — |
+| Put Wall（支撐） | $400.00 | -4.5% |
+| Call Wall（阻力） | $450.00 | +7.4% |
 
 **狀態：✅ 正Gamma區 🔵 中間地帶**
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Veeva's Q3 Earnings: Can CRM Strength Offset R&D Growth Challenges?](https://finnhub.io/api/news?id=3707b536f501a6b84e303cf9b2277c7728fcad344fc93ef2dd301e9164586119)**  
-*Yahoo · 20h前*  
-VEEV's Q3 earnings are likely to reflect strong CRM adoption and Commercial Cloud momentum, but shifting R&D growth drivers and early-stage AI pose challenges.
+- **[DexCom's CGM Partnership With Sequel Expands Diabetes Care Options](https://finnhub.io/api/news?id=34c64e538c9c8419e711ec0f01e326ccd6feecf807ed6b953e07c92fff61d9c3)**  
+*Yahoo · 9h前*  
+DXCM's partnership with Sequel Med Tech aims to expand CGM adoption and patient choice by integrating its G7 sensors with automated insulin delivery.
 
-- **[Here's Why You Should Hold Avantor Stock in Your Portfolio for Now](https://finnhub.io/api/news?id=a690927c98c4428153a214af22edeb78668fbd1b8c3d885245f84698ef373a45)**  
-*Yahoo · 20h前*  
-AVTR's robust product portfolio, recovering organic sales and Revival program progress support its growth prospects despite persistent profitability pressures.
+- **[OPK Stock Climbs 50.8% YTD: What's Driving the Rally in 2026?](https://finnhub.io/api/news?id=d9515820ad4fa96de124d8bd0f5de53be07f5dd49083f375d34a045b66b112e8)**  
+*Yahoo · 9h前*  
+OPKO Health soars 50.8% year to date, fueled by an advancing clinical pipeline and strategic deals, but execution risks could temper further gains.
 
-- **[Here's Why You Should Add CareDx Stock to Your Portfolio Right Now](https://finnhub.io/api/news?id=88cda7dfeb127108931967c6fab12a0e86d150291a86bf2f432470c7c739cb38)**  
-*Yahoo · 22h前*  
-CDNA gains momentum from robust transplant testing, rising NavDx adoption and pipeline innovations, though reimbursement and commercialization risks persist.
+- **[What Would A Short Seller Say About Stryker Now?](https://finnhub.io/api/news?id=05b601c3119c2b44c5bd60aa1a3b288e39b8a4dd849e1448b4ddd7f25a84895d)**  
+*Yahoo · 11h前*  
+Stryker shareholders have had a hard year. The stock lost about 14% over the past year, counting dividends, while the S&P 500 returned about 10%. On its October…
 
 ---
 
@@ -48,7 +48,7 @@ CDNA gains momentum from robust transplant testing, rising NavDx adoption and pi
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-03 | 監控 | $420.49 | — | 自動更新 |
+| 2026-12-04 | 監控 | $419.00 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ CDNA gains momentum from robust transplant testing, rising NavDx adoption and pi
 - [TradingView](https://www.tradingview.com/chart/?symbol=ISRG)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-03 21:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-04 09:04 HKT*
