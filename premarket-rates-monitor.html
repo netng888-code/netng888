@@ -82,13 +82,20 @@
       maybeRenderSpread()（兩地snapshot都攞到先計算嗰個function）
       尾段call render，同表格/headline stat共用返同一個「等待兩地
       數據」離線判斷，唔會半桶水噉顯示得一邊。
+  v6（2026-12-04）：【診斷用】美債/日債圖「未連接」提示改為顯示真實失敗原因。
+      背景：舊版任何錯誤（timeout／HTTP 404／500／backend回error／Treasury
+      或MOF攞唔到）都一律顯示「本機Futu Bridge未連接」，令人誤以為bridge
+      壞咗（用戶實測：同一個bridge JGB圖有數、美債圖冇，bridge明顯係通嘅）。
+      而家分類顯示：連唔到127.0.0.1:8888／40秒冇回應／HTTP狀態碼+回應內容
+      ／backend回傳嘅error字串。日債圖若現在有數但1個月前／1年前攞唔到，
+      會喺表格下面顯示bridge回傳嘅warnings。純顯示改動，數據邏輯冇變。
   ═══════════════════════════════════════════════════
 -->
 <html lang="zh-Hant"><head>
 <meta http-equiv="content-type" content="text/html; charset=UTF-8">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>美日息率 — 最新息率監測 (v4)</title>
+<title>美日息率 — 最新息率監測 (v6)</title>
 <script>
 // 主題（v4新增）：頁面render前就讀返localStorage揀嘅主題set落
 // <html data-theme>，避免CSS variables先用預設黑夜色render一瞬先
@@ -382,6 +389,21 @@ function ycRenderOffline(msg) {
   setYcStatus(false, '未連接');
 }
 
+// v6：失敗原因分類（唔好一律叫「未連接」）
+async function ycHttpErr(r) {
+  let body = '';
+  try { body = (await r.text()).replace(/\s+/g, ' ').slice(0, 200); } catch (e) {}
+  const hint = r.status === 404 ? '（bridge冇呢個endpoint——bridge版本太舊／未重啟）'
+             : r.status >= 500 ? '（bridge內部error，睇bridge終端機）' : '';
+  return `HTTP ${r.status}${hint}${body ? ' · ' + body : ''}`;
+}
+function ycErrReason(e) {
+  if (e && (e.name === 'TimeoutError' || e.name === 'AbortError'))
+    return '40秒內冇回應（bridge連到，但backend攞官方數據好慢或者卡住／被對方擋）';
+  if (e instanceof TypeError) return '連唔到 ' + BRIDGE + '（bridge未開或port唔啱）';
+  return (e && e.message) ? e.message : String(e);
+}
+
 async function loadYieldCurve() {
   setYcStatus(false, '載入中...');
   try {
@@ -391,16 +413,17 @@ async function loadYieldCurve() {
     // 用ThreadPoolExecutor並行攞三個快照，worst case壓縮到約
     // 30秒，呢度放寬到40秒留返安全buffer，詳見頁首v3 changelog。
     const r = await fetch(`${BRIDGE}/api/yield_curve`, {signal: AbortSignal.timeout(40000)});
-    if (!r.ok) throw new Error(`HTTP ${r.status}`);
+    if (!r.ok) throw new Error(await ycHttpErr(r));
     const d = await r.json();
-    if (!d.current) throw new Error(d.error || '無數據');
+    if (!d.current) throw new Error(d.error || 'bridge有回應但冇current數據（可能Treasury.gov攞唔到／被擋）');
     lastUsYc = d;
     renderYieldCurve(d);
     setYcStatus(true, `已更新 · ${new Date().toLocaleTimeString('en-US',{hour12:false})}${d.cached ? ' (緩存)' : ''}`);
     maybeRenderSpread();
   } catch (e) {
     lastUsYc = null;
-    ycRenderOffline('本機Futu Bridge未連接，或Treasury.gov暫時攞唔到數據 —— 呢個圖表需要bridge運行先有數據（避免瀏覽器CORS限制，由bridge server-side攞Treasury官方XML）');
+    console.warn('US yield curve failed:', e);
+    ycRenderOffline('美債孳息曲線載入失敗 —— <b>' + ycErrReason(e) + '</b><br><span style="font-size:11px;color:var(--muted)">數據由bridge server-side攞Treasury官方XML；可以直接開 ' + BRIDGE + '/api/yield_curve 睇原始回應，同bridge終端機有冇error。</span>');
     maybeRenderSpread();
   }
 }
@@ -430,18 +453,25 @@ async function loadJpYieldCurve() {
     // 數據，理論上唔會好似Treasury三快照咁慢，但留返同一個buffer
     // 保險。
     const r = await fetch(`${BRIDGE}/api/yield_curve_jp`, {signal: AbortSignal.timeout(40000)});
-    if (!r.ok) throw new Error(`HTTP ${r.status}`);
+    if (!r.ok) throw new Error(await ycHttpErr(r));
     const d = await r.json();
-    if (!d.current) throw new Error(d.error || '無數據');
+    if (!d.current) throw new Error(d.error || 'bridge有回應但冇current數據（可能MOF CSV攞唔到）');
     lastJpYc = d;
     renderJpYieldCurve(d);
     if (dot) dot.className = 'yc-dot live';
     if (label) label.textContent = `已更新 · ${new Date().toLocaleTimeString('en-US',{hour12:false})}${d.cached ? ' (緩存)' : ''}`;
     if (d.warnings && d.warnings.length) console.warn('JGB yield curve:', d.warnings.join('；'));
+    const _jpMissing = !(d.month_ago && d.month_ago.rates) || !(d.year_ago && d.year_ago.rates);
+    if (_jpMissing) {
+      const _w = (d.warnings && d.warnings.length) ? d.warnings.join('；') : '（bridge冇回傳warnings）';
+      document.getElementById('yc-jp-table-wrap').insertAdjacentHTML('beforeend',
+        '<div style="font-size:11.5px;color:var(--warn-fg);margin-top:8px">⚠ 1個月前／1年前攞唔到：' + _w + '</div>');
+    }
     maybeRenderSpread();
   } catch (e) {
     lastJpYc = null;
-    ycJpRenderOffline('本機Futu Bridge未連接，或MOF(日本財務省)官方CSV暫時攞唔到數據 —— 呢個圖表需要bridge運行先有數據');
+    console.warn('JGB yield curve failed:', e);
+    ycJpRenderOffline('日債孳息曲線載入失敗 —— <b>' + ycErrReason(e) + '</b>');
     maybeRenderSpread();
   }
 }
