@@ -89,13 +89,19 @@
       而家分類顯示：連唔到127.0.0.1:8888／40秒冇回應／HTTP狀態碼+回應內容
       ／backend回傳嘅error字串。日債圖若現在有數但1個月前／1年前攞唔到，
       會喺表格下面顯示bridge回傳嘅warnings。純顯示改動，數據邏輯冇變。
+  v7（2026-12-05）：白天／陰天主題下Chart.js legend字、tooltip、座標軸字、格線
+      原本寫死黑夜主題顏色（#d7dee8淺灰字／#1a2233深色格線），淺色底下幾乎睇唔清。
+      改為CSS變量（--chart-text／--chart-muted／--chart-grid／--chart-tipbg／
+      --chart-tipborder），三套主題各自定義，黑夜主題數值同v6完全一樣；
+      切換主題時已畫好嘅圖即時更新（ycRefreshChartTheme）。同類修正：連結卡
+      .link-title原本寫死#fff（白底白字睇唔到）、warn-banner細字改用變量。
   ═══════════════════════════════════════════════════
 -->
 <html lang="zh-Hant"><head>
 <meta http-equiv="content-type" content="text/html; charset=UTF-8">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>美日息率 — 最新息率監測 (v6)</title>
+<title>美日息率 — 最新息率監測 (v7)</title>
 <script>
 // 主題（v4新增）：頁面render前就讀返localStorage揀嘅主題set落
 // <html data-theme>，避免CSS variables先用預設黑夜色render一瞬先
@@ -118,6 +124,9 @@
     --tag-low-bg: #1d3b34; --tag-low-fg: #4fd1a8;
     --tag-mid-bg: #3b3320; --tag-mid-fg: #e0c068;
     --tag-high-bg: #3b2020; --tag-high-fg: #ef7b72;
+    --chart-text: #d7dee8; --chart-muted: #7c8aa0; --chart-grid: #1a2233;
+    --chart-tipbg: #131a26; --chart-tipborder: #232c3d;
+    --strong: #ffffff; --warn-soft: #d7a8a4;
     --mono: 'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace;
     --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang HK', 'Microsoft JhengHei', sans-serif;
   }
@@ -128,6 +137,9 @@
     --tag-low-bg: #e3f7f1; --tag-low-fg: #0d9488;
     --tag-mid-bg: #fdf3d8; --tag-mid-fg: #a8710a;
     --tag-high-bg: #fdecea; --tag-high-fg: #b3261e;
+    --chart-text: #1a2233; --chart-muted: #475569; --chart-grid: rgba(15,23,42,.10);
+    --chart-tipbg: #ffffff; --chart-tipborder: #c6cedb;
+    --strong: #0f172a; --warn-soft: #8a3a32;
   }
   :root[data-theme="cloudy"] {
     --bg: #dde3ea; --panel: #eef1f5; --panel-hover: #e2e7ee; --border: #c6cedb;
@@ -136,6 +148,9 @@
     --tag-low-bg: #d7ece6; --tag-low-fg: #2f8f70;
     --tag-mid-bg: #ece3ca; --tag-mid-fg: #8a6a1f;
     --tag-high-bg: #ecd9d6; --tag-high-fg: #8a3a32;
+    --chart-text: #2b3542; --chart-muted: #4a5462; --chart-grid: rgba(15,23,42,.12);
+    --chart-tipbg: #eef1f5; --chart-tipborder: #b4bdcc;
+    --strong: #1b2430; --warn-soft: #8a3a32;
   }
   * { box-sizing: border-box; }
   body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--sans); padding: 28px; transition: background .2s, color .2s; }
@@ -162,7 +177,7 @@
     border-radius: 8px; padding: 12px 16px; font-size: 13px; line-height: 1.6;
     margin: 14px 0 20px; font-weight: 600;
   }
-  .warn-banner span.small { display:block; font-weight: 400; color: #d7a8a4; font-size: 12px; margin-top: 4px; }
+  .warn-banner span.small { display:block; font-weight: 400; color: var(--warn-soft); font-size: 12px; margin-top: 4px; }
 
   .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 22px; }
   a.link-card {
@@ -172,7 +187,7 @@
   }
   a.link-card:hover { background: var(--panel-hover); border-color: var(--accent); transform: translateY(-1px); }
   .link-tenor { font-family: var(--mono); font-size: 11px; color: var(--muted); margin-bottom: 8px; }
-  .link-title { font-size: 17px; font-weight: 700; color: #fff; margin-bottom: 4px; }
+  .link-title { font-size: 17px; font-weight: 700; color: var(--strong); margin-bottom: 4px; }
   .link-sub { font-size: 12px; color: var(--muted); }
   .link-arrow { position: absolute; top: 18px; right: 18px; color: var(--muted); font-size: 16px; transition: color .15s; }
   a.link-card:hover .link-arrow { color: var(--accent); }
@@ -353,6 +368,7 @@ function applyTheme(theme) {
   else document.documentElement.setAttribute('data-theme', theme);
   document.querySelectorAll('.theme-btn').forEach(b => b.classList.toggle('active', b.dataset.theme === theme));
   localStorage.setItem(THEME_KEY, theme);
+  try { ycRefreshChartTheme(); } catch (e) { /* 頁面剛載入、圖表未建立：忽略 */ }
 }
 document.querySelectorAll('.theme-btn').forEach(btn => {
   btn.addEventListener('click', () => applyTheme(btn.dataset.theme));
@@ -368,6 +384,29 @@ const YC_JP_TENOR_LABELS = ['1Y','2Y','3Y','4Y','5Y','6Y','7Y','8Y','9Y','10Y','
 // 美日兩地CSV都有出現嘅共同年期（v4新增，美日息差比較用）
 const US_JP_COMMON_TENORS = ['1Y','2Y','3Y','5Y','7Y','10Y','20Y','30Y'];
 let ycChart = null, ycJpChart = null, ycOverlayChart = null;
+
+// v7：Chart.js畫喺canvas，唔識讀CSS var()，所以用getComputedStyle讀返當前主題嘅顏色
+function ycTheme() {
+  const cs = getComputedStyle(document.documentElement);
+  const g = n => cs.getPropertyValue(n).trim();
+  return { text: g('--chart-text'), muted: g('--chart-muted'), grid: g('--chart-grid'),
+           tipBg: g('--chart-tipbg'), tipBorder: g('--chart-tipborder') };
+}
+// 切換主題時，將已經畫好嘅三個圖即時改色（唔使重新整理／重新攞數據）
+function ycRefreshChartTheme() {
+  const t = ycTheme();
+  [ycChart, ycJpChart, ycOverlayChart].forEach(ch => {
+    if (!ch) return;
+    const o = ch.options;
+    o.plugins.legend.labels.color = t.text;
+    o.plugins.tooltip.backgroundColor = t.tipBg;
+    o.plugins.tooltip.borderColor = t.tipBorder;
+    o.plugins.tooltip.titleColor = t.text;
+    o.plugins.tooltip.bodyColor = t.text;
+    ['x', 'y'].forEach(a => { o.scales[a].ticks.color = t.muted; o.scales[a].grid.color = t.grid; });
+    ch.update('none');
+  });
+}
 let lastUsYc = null, lastJpYc = null;  // v4新增：兩份最新snapshot都存低，等兩邊都攞到先計得到美日息差
 
 function ycFmtDate(iso) {
@@ -499,16 +538,16 @@ function renderJpYieldCurve(d) {
       responsive: true, maintainAspectRatio: false,
       interaction: { mode: 'index', intersect: false },
       plugins: {
-        legend: { labels: { color:'#d7dee8', font:{size:11,family:"'IBM Plex Mono',monospace"} } },
+        legend: { labels: { color:ycTheme().text, font:{size:12,family:"'IBM Plex Mono',monospace"} } },
         tooltip: {
-          backgroundColor:'#131a26', borderColor:'#232c3d', borderWidth:1,
-          titleColor:'#d7dee8', bodyColor:'#d7dee8',
+          backgroundColor:ycTheme().tipBg, borderColor:ycTheme().tipBorder, borderWidth:1,
+          titleColor:ycTheme().text, bodyColor:ycTheme().text,
           callbacks: { label: c => `${c.dataset.label}: ${c.parsed.y!=null ? c.parsed.y.toFixed(3)+'%' : '—'}` }
         }
       },
       scales: {
-        x: { ticks:{color:'#7c8aa0',font:{size:11}}, grid:{color:'#1a2233'} },
-        y: { ticks:{color:'#7c8aa0',font:{size:11},callback:v=>v.toFixed(1)+'%'}, grid:{color:'#1a2233'} }
+        x: { ticks:{color:ycTheme().muted,font:{size:11}}, grid:{color:ycTheme().grid} },
+        y: { ticks:{color:ycTheme().muted,font:{size:11},callback:v=>v.toFixed(1)+'%'}, grid:{color:ycTheme().grid} }
       }
     }
   });
@@ -630,10 +669,10 @@ function renderYieldOverlayChart() {
       responsive: true, maintainAspectRatio: false,
       interaction: { mode: 'index', intersect: false },
       plugins: {
-        legend: { labels: { color:'#d7dee8', font:{size:11,family:"'IBM Plex Mono',monospace"} } },
+        legend: { labels: { color:ycTheme().text, font:{size:12,family:"'IBM Plex Mono',monospace"} } },
         tooltip: {
-          backgroundColor:'#131a26', borderColor:'#232c3d', borderWidth:1,
-          titleColor:'#d7dee8', bodyColor:'#d7dee8',
+          backgroundColor:ycTheme().tipBg, borderColor:ycTheme().tipBorder, borderWidth:1,
+          titleColor:ycTheme().text, bodyColor:ycTheme().text,
           callbacks: {
             label: c => `${c.dataset.label}: ${c.parsed.y!=null ? c.parsed.y.toFixed(3)+'%' : '—'}`,
             afterBody: items => {
@@ -647,8 +686,8 @@ function renderYieldOverlayChart() {
         }
       },
       scales: {
-        x: { ticks:{color:'#7c8aa0',font:{size:11}}, grid:{color:'#1a2233'} },
-        y: { ticks:{color:'#7c8aa0',font:{size:11},callback:v=>v.toFixed(1)+'%'}, grid:{color:'#1a2233'} }
+        x: { ticks:{color:ycTheme().muted,font:{size:11}}, grid:{color:ycTheme().grid} },
+        y: { ticks:{color:ycTheme().muted,font:{size:11},callback:v=>v.toFixed(1)+'%'}, grid:{color:ycTheme().grid} }
       }
     }
   });
@@ -677,16 +716,16 @@ function renderYieldCurve(d) {
       responsive: true, maintainAspectRatio: false,
       interaction: { mode: 'index', intersect: false },
       plugins: {
-        legend: { labels: { color:'#d7dee8', font:{size:11,family:"'IBM Plex Mono',monospace"} } },
+        legend: { labels: { color:ycTheme().text, font:{size:12,family:"'IBM Plex Mono',monospace"} } },
         tooltip: {
-          backgroundColor:'#131a26', borderColor:'#232c3d', borderWidth:1,
-          titleColor:'#d7dee8', bodyColor:'#d7dee8',
+          backgroundColor:ycTheme().tipBg, borderColor:ycTheme().tipBorder, borderWidth:1,
+          titleColor:ycTheme().text, bodyColor:ycTheme().text,
           callbacks: { label: c => `${c.dataset.label}: ${c.parsed.y!=null ? c.parsed.y.toFixed(3)+'%' : '—'}` }
         }
       },
       scales: {
-        x: { ticks:{color:'#7c8aa0',font:{size:11}}, grid:{color:'#1a2233'} },
-        y: { ticks:{color:'#7c8aa0',font:{size:11},callback:v=>v.toFixed(1)+'%'}, grid:{color:'#1a2233'} }
+        x: { ticks:{color:ycTheme().muted,font:{size:11}}, grid:{color:ycTheme().grid} },
+        y: { ticks:{color:ycTheme().muted,font:{size:11},callback:v=>v.toFixed(1)+'%'}, grid:{color:ycTheme().grid} }
       }
     }
   });
