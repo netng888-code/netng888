@@ -1,6 +1,6 @@
 # MRVL — 邁威爾科技
 
-> 最後更新：2026-12-04 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-07 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$161.45** |
-| 今日變動 | ▲ $7.53　(+4.89%) |
+| 現價 | **$151.91** |
+| 今日變動 | ▼ $9.54　(-5.91%) |
 | 持倉數量 | 10 股 |
 | 平均成本 | $223.912 |
-| 未實現盈虧 | ▼ $625　(▼27.9%) |
+| 未實現盈虧 | ▼ $720　(▼32.2%) |
 
 ---
 
@@ -20,27 +20,27 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $154.45 | — |
-| Put Wall（支撐） | $150.00 | -7.1% |
-| Call Wall（阻力） | $170.00 | +5.3% |
+| Gamma Flip | $156.09 | — |
+| Put Wall（支撐） | $150.00 | -1.3% |
+| Call Wall（阻力） | $152.50 | +0.4% |
 
-**狀態：✅ 正Gamma區 🔵 中間地帶**
+**狀態：⚠️ 負Gamma區 🔴 逼近Call牆**
 
 ---
 
 ## 📰 最新新聞
 
-- **[Anthropic Stock Will Join the Nasdaq 100 Early. There’s More Good News.](https://finnhub.io/api/news?id=21b93aea582d492ed522df28ef396e5c0561c2a5380be953fe1547f96f8c77bc)**  
-*Yahoo · 1h前*  
-Early inclusion in the tech-heavy index bodes well for the shares, even as OpenAI’s revenue woes spark a broader selloff.
+- **[5 Jim Cramer Stock Picks With the Most Upside Heading Into 2027](https://finnhub.io/api/news?id=f580ee46a4ac3359ff8aeae51d03be3df1c5e9f762cf17ff9e5d641c95d28ce7)**  
+*Yahoo · 9h前*  
+The S&P 500 closed November at 7,344.73, up 7.3% for 2026 even after losing 3.1% during the month. The sell-off hit technology stocks as investors weighed how m…
 
-- **[The Zacks Analyst Blog Highlights Eli Lilly, Mastercard, Marvell and Spruce Power](https://finnhub.io/api/news?id=056e5e7625d831c48df3fa6f1ec2a03de9d3f158eba5ab8a54a86e3ad66a2972)**  
-*Yahoo · 5h前*  
-LLY, MA, MRVL and SPRU feature in new analyst reports, highlighting growth drivers, strategic opportunities and key business risks.
+- **[Prediction: This Will Be Marvell's Stock Price by the End of 2027](https://finnhub.io/api/news?id=ffb6586b2283b84a02e5e345b55b1ae6b7cc6a0a6d56b93fb134c822d07a4893)**  
+*Yahoo · 10h前*  
+Marvell Technology is poised to deliver terrific gains over the coming year.
 
-- **[Credo Technology Is Down 40% in a Year as Revenue Doubles. Time to Buy?](https://finnhub.io/api/news?id=778cec8ccbbd1851098447bff36d49a4167dab1a926e14b50a7d3d2743326179)**  
-*Yahoo · 14h前*  
-Key TakeawaysCredo Technology shares are down 40% over the past year, even though second-quarter revenue rose 101. 5% to $540.
+- **[Not Good: TSMC’s C.C. Wei Told Broadcom’s Hock Tan He Has “Other Good Friends.” Broadcom Needs More Wafers](https://finnhub.io/api/news?id=642b003ede8c11b7989ff8bba947dac9da6c8566c96fd8f5ee44a9f03d9acf0c)**  
+*Yahoo · 10h前*  
+Key TakeawaysAt TSMC’s Arizona groundbreaking, CEO C. C.
 
 ---
 
@@ -48,7 +48,7 @@ Key TakeawaysCredo Technology shares are down 40% over the past year, even thoug
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-04 | 監控 | $161.45 | — | 自動更新 |
+| 2026-12-07 | 監控 | $151.91 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ Key TakeawaysCredo Technology shares are down 40% over the past year, even thoug
 - [TradingView](https://www.tradingview.com/chart/?symbol=MRVL)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-04 21:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-07 09:04 HKT*
