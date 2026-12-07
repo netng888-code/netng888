@@ -1,6 +1,6 @@
 # LEU — Centrus Energy
 
-> 最後更新：2026-12-04 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-07 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$90.96** |
-| 今日變動 | ▲ $2.66　(+3.01%) |
+| 現價 | **$83.50** |
+| 今日變動 | ▼ $7.46　(-8.20%) |
 | 持倉數量 | 8 股 |
 | 平均成本 | $197.500 |
-| 未實現盈虧 | ▼ $852　(▼53.9%) |
+| 未實現盈虧 | ▼ $912　(▼57.7%) |
 
 ---
 
@@ -20,27 +20,27 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $109.21 | — |
-| Put Wall（支撐） | $90.00 | -1.1% |
-| Call Wall（阻力） | $100.00 | +9.9% |
+| Gamma Flip | $106.26 | — |
+| Put Wall（支撐） | $75.00 | -10.2% |
+| Call Wall（阻力） | $100.00 | +19.8% |
 
-**狀態：⚠️ 負Gamma區 🟢 逼近Put牆支撐**
+**狀態：⚠️ 負Gamma區 🔵 中間地帶**
 
 ---
 
 ## 📰 最新新聞
 
-- **[Oklo Soars 19% in a Week, NuScale Up 9%, as Nuclear Stocks Shrug Off BofA’s Target Cuts. Time to Buy?](https://finnhub.io/api/news?id=ba2f0393fb6e0e45b62df91e399d678323e2e02de8413426a5bdcc54dcf41c58)**  
+- **[MarketBeat Week In Review - Nov. 30 - Dec. 4](https://finnhub.io/api/news?id=cd47f79fbf9eb39eb185d994882e0e863f1a70615386b5077c0a179b4014b1d9)**  
 *Yahoo · 1d前*  
-Key TakeawaysOklo rose 19% in the past week as nuclear stocks, NuScale Power among them, bounced back from a selloff. BofA halved its Oklo price target to $40 f…
+Warren Buffett's death, NVIDIA's congressional testimony, a weak jobs report ahead of the Fed meeting, and MarketBeat analysts' latest coverage of stocks like S…
 
-- **[Could Oklo Actually Climb 85% After Bank of America Halved Its Target? Or Is BofA Totally Wrong?](https://finnhub.io/api/news?id=7c7456c8795950c6aa42193e78f5110666b639a07a568498bf51b1fb76a5ab6d)**  
-*Yahoo · 2d前*  
-Key TakeawaysBank of America cut its Oklo price target to $40 from $80 on Dec. 1 and kept its Buy rating, after pushing back its assumed start for Oklo’s first …
+- **[UBS Just Cut Its Oklo Target From $41 to $26](https://finnhub.io/api/news?id=500935512eeaa434269aee1c7d848beeb4604c13cbf954ee025a9828d5bc36eb)**  
+*Yahoo · 1d前*  
+Key TakeawaysUBS cut its Oklo price target to $26 from $41 on Dec. 4 and kept its Neutral rating, and Oklo closed down 13% that day.
 
-- **[Can Centrus Energy (LEU) Make a Comeback in 2027?](https://finnhub.io/api/news?id=725cf40016ae2c4f1217b69291b981b7cc8b189f09671fece7ab62c00aadefe6)**  
+- **[Oklo (OKLO) Has $3.13 Billion in Cash and Securities. Its CEO Sees a “Massive Shortage.” Is It a Buy?](https://finnhub.io/api/news?id=53771a86288349ec724fde130a9508ca7ed28deb652bc942e73c79ac26460253)**  
 *Yahoo · 2d前*  
-We just published our list, 10 Best Nuclear Power Stocks to Buy for 2027, and Centrus Energy Corp. ranked 7th on this list. The nuclear power industry is gainin…
+Key TakeawaysOklo (OKLO) closed at $22. 72 on December 3 as investors weighed growing nuclear power demand against construction costs and project delays.
 
 ---
 
@@ -48,7 +48,7 @@ We just published our list, 10 Best Nuclear Power Stocks to Buy for 2027, and Ce
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-04 | 監控 | $90.96 | — | 自動更新 |
+| 2026-12-07 | 監控 | $83.50 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ We just published our list, 10 Best Nuclear Power Stocks to Buy for 2027, and Ce
 - [TradingView](https://www.tradingview.com/chart/?symbol=LEU)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-04 21:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-07 09:04 HKT*
