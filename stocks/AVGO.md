@@ -1,6 +1,6 @@
 # AVGO — 博通
 
-> 最後更新：2026-12-04 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-07 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$344.08** |
-| 今日變動 | ▲ $3.72　(+1.09%) |
+| 現價 | **$317.18** |
+| 今日變動 | ▼ $26.90　(-7.82%) |
 | 持倉數量 | 10 股 |
 | 平均成本 | $378.602 |
-| 未實現盈虧 | ▼ $345　(▼9.1%) |
+| 未實現盈虧 | ▼ $614　(▼16.2%) |
 
 ---
 
@@ -20,27 +20,27 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $331.43 | — |
-| Put Wall（支撐） | $300.00 | -12.8% |
-| Call Wall（阻力） | $350.00 | +1.7% |
+| Gamma Flip | $331.60 | — |
+| Put Wall（支撐） | $300.00 | -5.4% |
+| Call Wall（阻力） | $350.00 | +10.3% |
 
-**狀態：✅ 正Gamma區 🟡 接近Call牆**
+**狀態：⚠️ 負Gamma區 🔵 中間地帶**
 
 ---
 
 ## 📰 最新新聞
 
-- **[Why Nvidia Stock Is Down Today and Broadcom, Oracle and AMD Are Falling With It After a Report That OpenAI’s Revenue Stalled at $50 Billion](https://finnhub.io/api/news?id=de7584ab79459def408cea0493914833d62db9251f91fb2d5554598b4869e6df)**  
-*Yahoo · 2h前*  
-Nvidia is down 3.5% before the bell and Broadcom, Oracle and AMD are falling with it after The Wall Street Journal reported that OpenAI's annualized revenue sta…
+- **[Why Are Broadcom (AVGO) Shares Falling On AI Demand And Regulatory Worries?](https://finnhub.io/api/news?id=541982b6dd6f8674190832c2ee452b07a4cba229ae115ce1b1bd9a0458e29f22)**  
+*Yahoo · 1h前*  
+Broadcom (NasdaqGS: AVGO) dropped sharply after news that OpenAI missed internal revenue targets, triggering a sector-wide semiconductor sell-off. The sell-off …
 
-- **[Global AI chip stocks fall on report OpenAI revenue missed internal target](https://finnhub.io/api/news?id=9d8c47dac2103bc894b7c5f115a2f823315a857835278b11c273cc14b99ff4ea)**  
+- **[Nvidia Turned $1,000 Into $62,810 in 10 Years, Even After Falling 42% Since October](https://finnhub.io/api/news?id=121dcbdbb21d347fc4e47d0882e418cba4fb02605e4f9e1b18427b9fa93f366f)**  
 *Yahoo · 2h前*  
-Investing.com -- Global AI chip stocks fell on Friday after the Wall Street Journal reported that OpenAI’s annualised revenue has stalled at about $50 billion, …
+Key Takeaways$1,000 put into Nvidia 10 years ago is now worth $62,810, against $3,329 in the S&P 500 index, even after a 42% fall since October. AI data centers…
 
-- **[NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target](https://finnhub.io/api/news?id=97dcba2049f25eb1452869d0c785e6d843403619178e1f3b543d8d226b93ba7f)**  
-*Yahoo · 6h前*  
-OpenAI has reportedly struggled to increase its revenue in part due to the lackluster debut of its latest model, GPT-6.2, The Wall Street Journal reported.
+- **[Broadcom's $115B AI promise faces its biggest test yet](https://finnhub.io/api/news?id=fb33ba743658e65e8c2cfb6f0185daf173f18158290643df94f5968e157c9c15)**  
+*Yahoo · 3h前*  
+Broadcom is set to report earnings on Dec. 9, after news about OpenAI and Google pushed its shares down.
 
 ---
 
@@ -48,7 +48,7 @@ OpenAI has reportedly struggled to increase its revenue in part due to the lackl
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-04 | 監控 | $344.08 | — | 自動更新 |
+| 2026-12-07 | 監控 | $317.18 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ OpenAI has reportedly struggled to increase its revenue in part due to the lackl
 - [TradingView](https://www.tradingview.com/chart/?symbol=AVGO)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-04 21:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-07 09:04 HKT*
