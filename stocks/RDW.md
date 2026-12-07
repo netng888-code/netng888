@@ -1,6 +1,6 @@
 # RDW — Redwire
 
-> 最後更新：2026-12-07 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-07 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -31,7 +31,7 @@
 ## 📰 最新新聞
 
 - **[Redwire (RDW) Dropped, What Is Behind The Latest Attention?](https://finnhub.io/api/news?id=4124719f2d3f2de1c625b1ff6a4f298c29ad397eefafedd0114233c0670fd2bc)**  
-*Yahoo · 23h前*  
+*Yahoo · 1d前*  
 Redwire (RDW) just reported a narrower third quarter loss than expected, with 5.4% year over year revenue growth, improved gross margins, and a record contracte…
 
 - **[Redwire (RDW) Stock Looks Rich Based On Its Sales Valuation](https://finnhub.io/api/news?id=b831e5be7c1a7af710c3e0013398832e5ee38a2c0bedd8780b7d1d5a00cceee6)**  
@@ -59,4 +59,4 @@ Redwire reported that it secured a Supply Arrangement under the Government of Ca
 - [TradingView](https://www.tradingview.com/chart/?symbol=RDW)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-07 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-07 21:04 HKT*
