@@ -1,6 +1,6 @@
 # INTC — 英特爾 Intel
 
-> 最後更新：2026-12-04 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-07 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$63.06** |
-| 今日變動 | ▲ $2.56　(+4.23%) |
+| 現價 | **$58.51** |
+| 今日變動 | ▼ $4.55　(-7.22%) |
 | 持倉數量 | 10 股 |
 | 平均成本 | $107.000 |
-| 未實現盈虧 | ▼ $439　(▼41.1%) |
+| 未實現盈虧 | ▼ $485　(▼45.3%) |
 
 ---
 
@@ -20,27 +20,27 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $58.62 | — |
-| Put Wall（支撐） | $60.00 | -4.9% |
-| Call Wall（阻力） | $70.00 | +11.0% |
+| Gamma Flip | $59.81 | — |
+| Put Wall（支撐） | $55.00 | -6.0% |
+| Call Wall（阻力） | $70.00 | +19.6% |
 
-**狀態：✅ 正Gamma區 🔵 中間地帶**
+**狀態：⚠️ 負Gamma區 🔵 中間地帶**
 
 ---
 
 ## 📰 最新新聞
 
-- **[Does Intel's Server Boom Outweigh Its PC Slump?](https://finnhub.io/api/news?id=1eb33916f553d6362bb15636a9c25a1d713ef6d7a2518f5cae691230bf241604)**  
-*Yahoo · 1h前*  
-Intel stock is a hard call right now. Intel's server-chip sales are growing so fast that management says demand is running ahead of what it can make. Yet the st…
+- **[Intel Stock Faces Softer AI Demand Questions What's Changed](https://finnhub.io/api/news?id=14183e1f51acb3446db1f217c677acb80bbfe63f57eb5295e66f662228ef1e02)**  
+*Yahoo · 3h前*  
+Intel is being pulled into a broader reset on AI expectations as reports of OpenAI missing revenue targets and fresh export control worries pressure demand assu…
 
-- **[Intel CFO reveals a surprising development in its chipmaking business](https://finnhub.io/api/news?id=9e3e80265acc4fcc11d3e185f7a1c1e8d0410e6ad9e4ba3c748e19a3b36df570)**  
-*Yahoo · 1h前*  
-Potential customer investments could strengthen foundry partnerships.
+- **[Intel and Micron Stock Have Each Lost at Least 40% Since June. Only 1 Looks Better Set Up for 2027 to Me.](https://finnhub.io/api/news?id=636f69bc41db2f33959bb898f27067b9fecba3db7cc33fa588829f9f71768fa0)**  
+*Yahoo · 5h前*  
+A memory chip shortage is helping one of these companies while hitting the other.
 
-- **[Global AI chip stocks fall on report OpenAI revenue missed internal target](https://finnhub.io/api/news?id=9d8c47dac2103bc894b7c5f115a2f823315a857835278b11c273cc14b99ff4ea)**  
-*Yahoo · 2h前*  
-Investing.com -- Global AI chip stocks fell on Friday after the Wall Street Journal reported that OpenAI’s annualised revenue has stalled at about $50 billion, …
+- **[Intel vs. Nvidia: With the AI Trade Under Pressure, Which Stock Is the Better Buy for 2027?](https://finnhub.io/api/news?id=d8935e725f48c360ffa77545ea21340fb7de2833bc2c86371977be03929f2245)**  
+*Yahoo · 7h前*  
+Intel's turnaround faces off against Nvidia's AI dominance, but their contrasting financial performance and valuations could determine which stock offers more u…
 
 ---
 
@@ -48,7 +48,7 @@ Investing.com -- Global AI chip stocks fell on Friday after the Wall Street Jour
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-04 | 監控 | $63.06 | — | 自動更新 |
+| 2026-12-07 | 監控 | $58.51 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ Investing.com -- Global AI chip stocks fell on Friday after the Wall Street Jour
 - [TradingView](https://www.tradingview.com/chart/?symbol=INTC)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-04 21:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-07 09:04 HKT*
