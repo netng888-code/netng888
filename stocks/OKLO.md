@@ -1,6 +1,6 @@
 # OKLO — Oklo Inc
 
-> 最後更新：2026-12-04 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-07 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$22.72** |
-| 今日變動 | ▲ $0.04　(+0.18%) |
+| 現價 | **$19.76** |
+| 今日變動 | ▼ $2.96　(-13.03%) |
 | 持倉數量 | 40 股 |
 | 平均成本 | $30.059 |
-| 未實現盈虧 | ▼ $294　(▼24.4%) |
+| 未實現盈虧 | ▼ $412　(▼34.3%) |
 
 ---
 
@@ -20,27 +20,27 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $21.36 | — |
-| Put Wall（支撐） | $20.00 | -12.0% |
-| Call Wall（阻力） | $25.00 | +10.0% |
+| Gamma Flip | $21.53 | — |
+| Put Wall（支撐） | $17.50 | -11.4% |
+| Call Wall（阻力） | $25.00 | +26.5% |
 
-**狀態：✅ 正Gamma區 🔵 中間地帶**
+**狀態：⚠️ 負Gamma區 🔵 中間地帶**
 
 ---
 
 ## 📰 最新新聞
 
-- **[Ranking 3 Nuclear Stocks By How Soon They Make Money: Oklo, X-Energy, and BWX Technologies](https://finnhub.io/api/news?id=3fce56729d3f071cfd2da333fa858bcb3678238fc05893f8adb76668b9bf7f41)**  
-*Yahoo · 1d前*  
-BWX is already profitable, while X-energy and Oklo are still on their way. See how each one's timeline, valuation, and risk compare.
+- **[Nuclear Stocks Are Rallying Again. If I Could Own Only 1 Through 2030, This Would Be It.](https://finnhub.io/api/news?id=1300fe6107b55ddb99d21e72d1f09b662970ae900cb3d1d151a1cfdfb46b78fa)**  
+*Yahoo · 20h前*  
+Too many investors are looking right past the great nuclear name that’s hiding in plain sight.
 
-- **[Oklo Soars 19% in a Week, NuScale Up 9%, as Nuclear Stocks Shrug Off BofA’s Target Cuts. Time to Buy?](https://finnhub.io/api/news?id=ba2f0393fb6e0e45b62df91e399d678323e2e02de8413426a5bdcc54dcf41c58)**  
+- **[Oklo vs. Constellation: Build New Reactors or Own Existing Ones? Which Nuclear Bet Is Safer?](https://finnhub.io/api/news?id=6f915cf91805ce3e0369b1d125b7025cc5014786d2b18af35f7bbaefc916567f)**  
 *Yahoo · 1d前*  
-Key TakeawaysOklo rose 19% in the past week as nuclear stocks, NuScale Power among them, bounced back from a selloff. BofA halved its Oklo price target to $40 f…
+Investors looking to get in on a new technology may prefer Oklo, but it faces material risks that could make Constellation a better choice.
 
-- **[OKLO, SMR Stocks Slump Overnight After Analyst Slashes Price Targets On The Nuclear Companies](https://finnhub.io/api/news?id=a30016cc59256db490fc24d0aee5a50f54f80819f783f194b5b87aedde3dc9a1)**  
-*Yahoo · 2d前*  
-Bank of America slashed the price target on Oklo to $40 and lowered NuScale Power’s target to $4.
+- **[UBS Just Cut Its Oklo Target From $41 to $26](https://finnhub.io/api/news?id=500935512eeaa434269aee1c7d848beeb4604c13cbf954ee025a9828d5bc36eb)**  
+*Yahoo · 1d前*  
+Key TakeawaysUBS cut its Oklo price target to $26 from $41 on Dec. 4 and kept its Neutral rating, and Oklo closed down 13% that day.
 
 ---
 
@@ -48,7 +48,7 @@ Bank of America slashed the price target on Oklo to $40 and lowered NuScale Powe
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-04 | 監控 | $22.72 | — | 自動更新 |
+| 2026-12-07 | 監控 | $19.76 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ Bank of America slashed the price target on Oklo to $40 and lowered NuScale Powe
 - [TradingView](https://www.tradingview.com/chart/?symbol=OKLO)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-04 21:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-07 09:04 HKT*
