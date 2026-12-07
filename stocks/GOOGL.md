@@ -1,6 +1,6 @@
 # GOOGL — 谷歌-A
 
-> 最後更新：2026-12-04 21:03 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-07 09:03 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$291.71** |
-| 今日變動 | ▲ $0.08　(+0.03%) |
+| 現價 | **$285.39** |
+| 今日變動 | ▼ $6.32　(-2.17%) |
 | 持倉數量 | 20 股 |
 | 平均成本 | $245.040 |
-| 未實現盈虧 | ▲ $933　(▲19.0%) |
+| 未實現盈虧 | ▲ $807　(▲16.5%) |
 
 ---
 
@@ -20,27 +20,27 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $282.55 | — |
-| Put Wall（支撐） | $290.00 | -0.6% |
-| Call Wall（阻力） | $300.00 | +2.8% |
+| Gamma Flip | $283.37 | — |
+| Put Wall（支撐） | $280.00 | -1.9% |
+| Call Wall（阻力） | $300.00 | +5.1% |
 
-**狀態：✅ 正Gamma區 🟡 接近Call牆**
+**狀態：✅ 正Gamma區 🔵 中間地帶**
 
 ---
 
 ## 📰 最新新聞
 
-- **[Palo Alto Up 31% In 6 Days. Too Late?](https://finnhub.io/api/news?id=9c2607d2a42646f05945256e780d35ee3cc2d9e1b04a85e65bc367fa9046a235)**  
-*Yahoo · 1h前*  
-Today's big story: What's Next With Nvidia Stock.
+- **[1 Reason Alphabet Could Be the Best Quantum Computing Stock to Buy Before 2027](https://finnhub.io/api/news?id=6fdd04c68755e1842b20be0925b4daf0c9a7b15314435254d9f234caebf29681)**  
+*Yahoo · 3h前*  
+Google's quantum team keeps producing some of the field's biggest results, and the rest of Alphabet foots the bill.
 
-- **[3 Canadian AI Stocks To Own In December 2026](https://finnhub.io/api/news?id=29152627dffa79c4c6e90b23d1afe2c52b5a90cebbd450ac2a1fd70d2c2c96e9)**  
-*Yahoo · 2h前*  
-AI adoption is moving fast and policy makers are trying to catch up. The Trump AI task force has pushed major tech groups like Alphabet, Microsoft and Nvidia to…
+- **[Broadcom's $115B AI promise faces its biggest test yet](https://finnhub.io/api/news?id=fb33ba743658e65e8c2cfb6f0185daf173f18158290643df94f5968e157c9c15)**  
+*Yahoo · 3h前*  
+Broadcom is set to report earnings on Dec. 9, after news about OpenAI and Google pushed its shares down.
 
-- **['Code red': Coinbase CEO sounds the alarm as bitcoin's collapse deepens](https://finnhub.io/api/news?id=13fa37112f7bdc2129b1aee50c18433e8a6c544c5ab09e3e2b618f1369e56397)**  
-*Yahoo · 2h前*  
-The panic in bitcoin continues.
+- **[What Is Alphabet (GOOGL) Turning Google Search Into By 2027?](https://finnhub.io/api/news?id=ab1fb05b85b56296e2e60838572d52f00552bf8205508ba1f9796c40894f9022)**  
+*Yahoo · 3h前*  
+Alphabet (NasdaqGS:GOOGL) is preparing to turn Google Search into a personal AI agent from 2027, moving beyond basic query responses. Management plans for the a…
 
 ---
 
@@ -48,7 +48,7 @@ The panic in bitcoin continues.
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-04 | 監控 | $291.71 | — | 自動更新 |
+| 2026-12-07 | 監控 | $285.39 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ The panic in bitcoin continues.
 - [TradingView](https://www.tradingview.com/chart/?symbol=GOOGL)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-04 21:03 HKT*
+*由 morning_monitor.py 自動生成　2026-12-07 09:03 HKT*
