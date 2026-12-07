@@ -1,6 +1,6 @@
 # LEU — Centrus Energy
 
-> 最後更新：2026-12-07 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-07 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -31,11 +31,11 @@
 ## 📰 最新新聞
 
 - **[MarketBeat Week In Review - Nov. 30 - Dec. 4](https://finnhub.io/api/news?id=cd47f79fbf9eb39eb185d994882e0e863f1a70615386b5077c0a179b4014b1d9)**  
-*Yahoo · 1d前*  
+*Yahoo · 2d前*  
 Warren Buffett's death, NVIDIA's congressional testimony, a weak jobs report ahead of the Fed meeting, and MarketBeat analysts' latest coverage of stocks like S…
 
 - **[UBS Just Cut Its Oklo Target From $41 to $26](https://finnhub.io/api/news?id=500935512eeaa434269aee1c7d848beeb4604c13cbf954ee025a9828d5bc36eb)**  
-*Yahoo · 1d前*  
+*Yahoo · 2d前*  
 Key TakeawaysUBS cut its Oklo price target to $26 from $41 on Dec. 4 and kept its Neutral rating, and Oklo closed down 13% that day.
 
 - **[Oklo (OKLO) Has $3.13 Billion in Cash and Securities. Its CEO Sees a “Massive Shortage.” Is It a Buy?](https://finnhub.io/api/news?id=53771a86288349ec724fde130a9508ca7ed28deb652bc942e73c79ac26460253)**  
@@ -59,4 +59,4 @@ Key TakeawaysOklo (OKLO) closed at $22. 72 on December 3 as investors weighed gr
 - [TradingView](https://www.tradingview.com/chart/?symbol=LEU)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-07 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-07 21:04 HKT*
