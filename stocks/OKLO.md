@@ -1,6 +1,6 @@
 # OKLO — Oklo Inc
 
-> 最後更新：2026-12-07 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-07 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
+- **[NUKZ: The Political Discount Is Overdone](https://finnhub.io/api/news?id=1286db38100fc5916f2e635fee8b5d4a2c1f87e4d6707dc7ea4c66fca9c088c0)**  
+*SeekingAlpha · 8h前*  
+The Range Nuclear Renaissance Index ETF remains a long-term bullish satellite holding, with renewed optimism that the nuclear selloff may have bottomed.
+
 - **[Nuclear Stocks Are Rallying Again. If I Could Own Only 1 Through 2030, This Would Be It.](https://finnhub.io/api/news?id=1300fe6107b55ddb99d21e72d1f09b662970ae900cb3d1d151a1cfdfb46b78fa)**  
-*Yahoo · 20h前*  
+*Yahoo · 1d前*  
 Too many investors are looking right past the great nuclear name that’s hiding in plain sight.
 
 - **[Oklo vs. Constellation: Build New Reactors or Own Existing Ones? Which Nuclear Bet Is Safer?](https://finnhub.io/api/news?id=6f915cf91805ce3e0369b1d125b7025cc5014786d2b18af35f7bbaefc916567f)**  
 *Yahoo · 1d前*  
 Investors looking to get in on a new technology may prefer Oklo, but it faces material risks that could make Constellation a better choice.
-
-- **[UBS Just Cut Its Oklo Target From $41 to $26](https://finnhub.io/api/news?id=500935512eeaa434269aee1c7d848beeb4604c13cbf954ee025a9828d5bc36eb)**  
-*Yahoo · 1d前*  
-Key TakeawaysUBS cut its Oklo price target to $26 from $41 on Dec. 4 and kept its Neutral rating, and Oklo closed down 13% that day.
 
 ---
 
@@ -59,4 +59,4 @@ Key TakeawaysUBS cut its Oklo price target to $26 from $41 on Dec. 4 and kept it
 - [TradingView](https://www.tradingview.com/chart/?symbol=OKLO)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-07 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-07 21:04 HKT*
