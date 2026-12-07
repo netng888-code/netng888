@@ -1,6 +1,6 @@
 # GOOGL — 谷歌-A
 
-> 最後更新：2026-12-07 09:03 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-07 21:03 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[1 Reason Alphabet Could Be the Best Quantum Computing Stock to Buy Before 2027](https://finnhub.io/api/news?id=6fdd04c68755e1842b20be0925b4daf0c9a7b15314435254d9f234caebf29681)**  
-*Yahoo · 3h前*  
-Google's quantum team keeps producing some of the field's biggest results, and the rest of Alphabet foots the bill.
+- **[Is CEG Stock's Drop A Chance To Buy?](https://finnhub.io/api/news?id=8252299e0828a19962cccf376fb8188b53eb588870b32c8fd9eb4675e762c9b4)**  
+*Yahoo · 1h前*  
+Constellation Energy has sold a large share of its nuclear power to customers such as Alphabet's Google and Amazon under contracts that run into the 2040s. On i…
 
-- **[Broadcom's $115B AI promise faces its biggest test yet](https://finnhub.io/api/news?id=fb33ba743658e65e8c2cfb6f0185daf173f18158290643df94f5968e157c9c15)**  
-*Yahoo · 3h前*  
-Broadcom is set to report earnings on Dec. 9, after news about OpenAI and Google pushed its shares down.
+- **[Why John Morgan spends $700M a year on advertising his law firm](https://finnhub.io/api/news?id=e1eb82e8b5aaa07ac80f102542b141925eeb6f290da4ac4b3107743dbea2d33c)**  
+*Yahoo · 2h前*  
+He's the face on every billboard, and now he spends more than $700 million a year on ads, second only to Apple in billboard buys. Morgan & Morgan founder John M…
 
-- **[What Is Alphabet (GOOGL) Turning Google Search Into By 2027?](https://finnhub.io/api/news?id=ab1fb05b85b56296e2e60838572d52f00552bf8205508ba1f9796c40894f9022)**  
-*Yahoo · 3h前*  
-Alphabet (NasdaqGS:GOOGL) is preparing to turn Google Search into a personal AI agent from 2027, moving beyond basic query responses. Management plans for the a…
+- **[Google Cut Gemini Neon’s Cost to $445 From $1,129 per Billion Input Tokens, SemiAnalysis Says. Good News for Alphabet’s Margins](https://finnhub.io/api/news?id=375711faf000700ccde49a4fe91c2d21ab5d0b562fe0977f3a64fe9dc920f53f)**  
+*Yahoo · 2h前*  
+Key TakeawaysSemiAnalysis estimates a caching fix cut Gemini 4 Neon’s cost in Google’s Antigravity coding agent to $445 per billion input tokens, from $1,129. T…
 
 ---
 
@@ -59,4 +59,4 @@ Alphabet (NasdaqGS:GOOGL) is preparing to turn Google Search into a personal AI 
 - [TradingView](https://www.tradingview.com/chart/?symbol=GOOGL)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-07 09:03 HKT*
+*由 morning_monitor.py 自動生成　2026-12-07 21:03 HKT*
