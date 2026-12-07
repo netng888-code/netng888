@@ -1,6 +1,6 @@
 # NOK — 諾基亞
 
-> 最後更新：2026-12-07 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-07 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
+- **[Intel Is the Real Loser if Huang Goes: Nvidia Still Holds 161.1 Million Intel Shares](https://finnhub.io/api/news?id=38c4c336f370327efbbdddb357950d046ec1a2b39fa535fe56152aaebaa22b1a)**  
+*Yahoo · 7h前*  
+Key TakeawaysNvidia held 161. 1 million Intel shares on Sept.
+
 - **[5 Jim Cramer Stock Picks With the Most Upside Heading Into 2027](https://finnhub.io/api/news?id=f580ee46a4ac3359ff8aeae51d03be3df1c5e9f762cf17ff9e5d641c95d28ce7)**  
-*Yahoo · 9h前*  
+*Yahoo · 21h前*  
 The S&P 500 closed November at 7,344.73, up 7.3% for 2026 even after losing 3.1% during the month. The sell-off hit technology stocks as investors weighed how m…
 
 - **[Consumer Tech (Nov 30-Dec 4): Nvidia CEO Admits Affair, Trump Wants AI Data Centers & Bitcoin To Pay More For Electricity & More](https://finnhub.io/api/news?id=cf8a54c60778d74d17be762c6dc0cef627f6d5d3a672170b8802c4119402a72e)**  
-*Benzinga · 1d前*  
+*Benzinga · 2d前*  
 Trump introduces new electricity cost requirements for AI data centers and Bitcoin miners, while his AI task force sets safety and compliance deadlines for Big …
-
-- **[European Equities Traded in the US as American Depositary Receipts Edge Higher in Friday Trading](https://finnhub.io/api/news?id=de77d218eda886facf2059dc22acbc792cb1ed0dabe01254cd93cb837cb38990)**  
-*Yahoo · 2d前*  
-European equities traded in the US as American depositary receipts were tracking higher late Friday
 
 ---
 
@@ -59,4 +59,4 @@ European equities traded in the US as American depositary receipts were tracking
 - [TradingView](https://www.tradingview.com/chart/?symbol=NOK)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-07 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-07 21:04 HKT*
