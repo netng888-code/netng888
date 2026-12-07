@@ -1,6 +1,6 @@
 # NVDA — 英偉達
 
-> 最後更新：2026-12-07 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-07 21:03 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Dow Jones Futures Rise With Nvidia In Focus. 23-Hour Trading Begins Tonight.](https://finnhub.io/api/news?id=2a75c5b6d81041e2020d9ec82a516b8bd63f42e1e162fed9c37ccadb4f448deb)**  
+- **[YieldMax® ETFs Announces Distributions on MSST, NVIT, and TEST](https://finnhub.io/api/news?id=a92fd85ed5ae1dbb5a0998fc0e49fe74be2d74d3933627a76cd9ee06f95e5f68)**  
 *Yahoo · 1h前*  
-Futures opened with Nvidia accounting adding to stock market concerns. 23-hour trading starting Sunday night.
+CHICAGO and MILWAUKEE and NEW YORK, Dec. 07, 2026 (GLOBE NEWSWIRE) -- YieldMax® today announced distributions for the YieldMax® Performance & Distribution Targe…
 
-- **[Stock Futures Edge Higher Ahead of Historic 23-Hour Trading Launch and Fed Week](https://finnhub.io/api/news?id=ec221a4a52e2fe3d9ba8ffd12ad31144f64134d63249ef71a7ad6df09d0e8921)**  
+- **[Central Bank, AI Outlooks Cap European Bourses Midday](https://finnhub.io/api/news?id=bf09d8c9b97b8ebd4adc214bfda21d4274d36c391716695f5d8d2eefacd2f05c)**  
 *Yahoo · 1h前*  
-Futures are staying, 23-hour trading starts for five exchanges, the Fed meets, and Nvidia’s CEO Jensen Huang heads back to Capitol Hill.
+European bourses tracked evenly midday Monday as traders monitored media reports around Nvidia (NVDA
 
-- **[Why Are Broadcom (AVGO) Shares Falling On AI Demand And Regulatory Worries?](https://finnhub.io/api/news?id=541982b6dd6f8674190832c2ee452b07a4cba229ae115ce1b1bd9a0458e29f22)**  
+- **[AI Chips Today - AMD Faces Legal Scrutiny Amid Alleged Misconduct and Market Decline](https://finnhub.io/api/news?id=0d4da7c74bba70d433aff216d88770dc40fa95413c2448e9e1bb2da75e205943)**  
 *Yahoo · 1h前*  
-Broadcom (NasdaqGS: AVGO) dropped sharply after news that OpenAI missed internal revenue targets, triggering a sector-wide semiconductor sell-off. The sell-off …
+Recent developments in the AI chip sector highlight potential legal challenges for Advanced Micro Devices, Inc. (AMD) following allegations of materially mislea…
 
 ---
 
@@ -59,4 +59,4 @@ Broadcom (NasdaqGS: AVGO) dropped sharply after news that OpenAI missed internal
 - [TradingView](https://www.tradingview.com/chart/?symbol=NVDA)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-07 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-07 21:03 HKT*
