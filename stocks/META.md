@@ -1,6 +1,6 @@
 # META — Meta Platforms
 
-> 最後更新：2026-12-07 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-07 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,16 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Meta (META) Charged By EU Over Digital Services Act Scam Ads](https://finnhub.io/api/news?id=e8a2177ab84cf1540e86e0e89de95c00af41bb6187c7285d30cbb04c9c846319)**  
-*Yahoo · 4h前*  
-Meta Platforms (NasdaqGS:META) has been charged by the European Commission with breaching the Digital Services Act over scam ads. Regulators allege Facebook and…
+- **[SMART GLASSES AND SPATIAL AI TAKE OVER BRUSSELS AS UNITEDXR EUROPE OPENS](https://finnhub.io/api/news?id=61fec718a68b555345bf22747d2e499a2f8ff43c5dbe01fed0986e869287839b)**  
+*Yahoo · 2h前*  
+UnitedXR Europe opens today at Tour & Taxis with 210 exhibitors and attendees from 61 countries. The exhibition opens at noon in Shed 1, where visitors can try …
 
-- **[Tracking Chase Coleman's Tiger Global Portfolio - Q3 2026 Update](https://finnhub.io/api/news?id=f5d13a5f5e9467ff07359fffe6652485997925d5c4fc552b4fc5ea5890327340)**  
-*SeekingAlpha · 6h前*
+- **[Amazon vs. Meta: Who Wins the Fight Over AI Shopping Agents?](https://finnhub.io/api/news?id=96cc5108eb113fd68829e1f510249a0105bf864b26c56541bf2068d8cbf18fce)**  
+*Yahoo · 2h前*  
+AI spending makes the headlines, but a quieter fight over who controls online shopping could matter more.
 
-- **[Billionaire Louis Bacon’s Moore Capital Opened a $206 Million Meta Stake and Raised Its Microsoft Shares 710.9%](https://finnhub.io/api/news?id=32fc236654bbd696906a928695ebff7869154360ecb378df830f7595d9e07b96)**  
-*Yahoo · 7h前*  
-A macro hedge fund just piled into two tech giants that are both burning through cash on AI. Before copying the move, retirement investors should ask what a qua…
+- **[The Undervalued Side Of AI Is Being Missed](https://finnhub.io/api/news?id=65c4b5adaf4a080d7a9ef10b851665d9daa8840bcf42c96bb8154fb376ce5730)**  
+*SeekingAlpha · 7h前*  
+The bull case for XLC's AI exposure: holdings are expected to grow EPS 12.9% and revenue 10.6% next year, while XLC trades at 14x forward earnings.
 
 ---
 
@@ -58,4 +59,4 @@ A macro hedge fund just piled into two tech giants that are both burning through
 - [TradingView](https://www.tradingview.com/chart/?symbol=META)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-07 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-07 21:04 HKT*
