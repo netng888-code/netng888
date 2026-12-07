@@ -1,6 +1,6 @@
 # META — Meta Platforms
 
-> 最後更新：2026-12-04 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-07 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$627.51** |
-| 今日變動 | ▼ $18.79　(-2.91%) |
+| 現價 | **$625.70** |
+| 今日變動 | ▼ $1.81　(-0.29%) |
 | 持倉數量 | 3 股 |
 | 平均成本 | $606.333 |
-| 未實現盈虧 | ▲ $64　(▲3.5%) |
+| 未實現盈虧 | ▲ $58　(▲3.2%) |
 
 ---
 
@@ -20,9 +20,9 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $613.18 | — |
-| Put Wall（支撐） | $600.00 | -4.4% |
-| Call Wall（阻力） | $700.00 | +11.6% |
+| Gamma Flip | $618.21 | — |
+| Put Wall（支撐） | $600.00 | -4.1% |
+| Call Wall（阻力） | $700.00 | +11.9% |
 
 **狀態：✅ 正Gamma區 🔵 中間地帶**
 
@@ -30,17 +30,16 @@
 
 ## 📰 最新新聞
 
-- **[Stock Market Today: Quantum Fears Lift Cybersecurity and Sink Bitcoin as Huang Faces the Senate](https://finnhub.io/api/news?id=046cdb0bc414109592604f56f41b6bd1b70a10e751c5263b5e38a5ce33fce00c)**  
-*ChartMill · 1h前*  
-A call from the NSA to speed up the move to post-quantum cryptography sent cybersecurity stocks soaring and pushed bitcoin to a two-year low. Nvidia slipped aft…
-
-- **[Wall Street Wrap: Goldman, Scotiabank See Bargains In MU And META Stocks While TMUS Faces A Starlink Reckoning](https://finnhub.io/api/news?id=49b7828114fecace4b9984c39f7c10eeb84eb70da938a7ce66e13a797585cd19)**  
-*Yahoo · 2h前*  
-Analysts upgraded Micron, Meta and Nio on valuation, growth and risk-reward.
-
-- **[Zelestra secures $754m financing for three Texas solar projects](https://finnhub.io/api/news?id=6b8de454bcc4e88a7ec202032a7a903eda64ae9e1ed4c7658848e6a65c9c8c71)**  
+- **[Meta (META) Charged By EU Over Digital Services Act Scam Ads](https://finnhub.io/api/news?id=e8a2177ab84cf1540e86e0e89de95c00af41bb6187c7285d30cbb04c9c846319)**  
 *Yahoo · 4h前*  
-The financing covers the Solex Ridge (126MW), Skull Creek (176MW), and Hancock Springs (187MW) sites.
+Meta Platforms (NasdaqGS:META) has been charged by the European Commission with breaching the Digital Services Act over scam ads. Regulators allege Facebook and…
+
+- **[Tracking Chase Coleman's Tiger Global Portfolio - Q3 2026 Update](https://finnhub.io/api/news?id=f5d13a5f5e9467ff07359fffe6652485997925d5c4fc552b4fc5ea5890327340)**  
+*SeekingAlpha · 6h前*
+
+- **[Billionaire Louis Bacon’s Moore Capital Opened a $206 Million Meta Stake and Raised Its Microsoft Shares 710.9%](https://finnhub.io/api/news?id=32fc236654bbd696906a928695ebff7869154360ecb378df830f7595d9e07b96)**  
+*Yahoo · 7h前*  
+A macro hedge fund just piled into two tech giants that are both burning through cash on AI. Before copying the move, retirement investors should ask what a qua…
 
 ---
 
@@ -48,7 +47,7 @@ The financing covers the Solex Ridge (126MW), Skull Creek (176MW), and Hancock S
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-04 | 監控 | $627.51 | — | 自動更新 |
+| 2026-12-07 | 監控 | $625.70 | — | 自動更新 |
 
 ---
 
@@ -59,4 +58,4 @@ The financing covers the Solex Ridge (126MW), Skull Creek (176MW), and Hancock S
 - [TradingView](https://www.tradingview.com/chart/?symbol=META)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-04 21:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-07 09:04 HKT*
