@@ -1,6 +1,6 @@
 # AVGO — 博通
 
-> 最後更新：2026-12-07 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-07 21:03 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Why Are Broadcom (AVGO) Shares Falling On AI Demand And Regulatory Worries?](https://finnhub.io/api/news?id=541982b6dd6f8674190832c2ee452b07a4cba229ae115ce1b1bd9a0458e29f22)**  
+- **[AI Chips Today - AMD Faces Legal Scrutiny Amid Alleged Misconduct and Market Decline](https://finnhub.io/api/news?id=0d4da7c74bba70d433aff216d88770dc40fa95413c2448e9e1bb2da75e205943)**  
 *Yahoo · 1h前*  
-Broadcom (NasdaqGS: AVGO) dropped sharply after news that OpenAI missed internal revenue targets, triggering a sector-wide semiconductor sell-off. The sell-off …
+Recent developments in the AI chip sector highlight potential legal challenges for Advanced Micro Devices, Inc. (AMD) following allegations of materially mislea…
 
-- **[Nvidia Turned $1,000 Into $62,810 in 10 Years, Even After Falling 42% Since October](https://finnhub.io/api/news?id=121dcbdbb21d347fc4e47d0882e418cba4fb02605e4f9e1b18427b9fa93f366f)**  
+- **[Google Cut Gemini Neon’s Cost to $445 From $1,129 per Billion Input Tokens, SemiAnalysis Says. Good News for Alphabet’s Margins](https://finnhub.io/api/news?id=375711faf000700ccde49a4fe91c2d21ab5d0b562fe0977f3a64fe9dc920f53f)**  
 *Yahoo · 2h前*  
-Key Takeaways$1,000 put into Nvidia 10 years ago is now worth $62,810, against $3,329 in the S&P 500 index, even after a 42% fall since October. AI data centers…
+Key TakeawaysSemiAnalysis estimates a caching fix cut Gemini 4 Neon’s cost in Google’s Antigravity coding agent to $445 per billion input tokens, from $1,129. T…
 
-- **[Broadcom's $115B AI promise faces its biggest test yet](https://finnhub.io/api/news?id=fb33ba743658e65e8c2cfb6f0185daf173f18158290643df94f5968e157c9c15)**  
+- **[Stock market today: Dow, S&P 500, Nasdaq futures dip ahead of busy week, bitcoin stabilizes](https://finnhub.io/api/news?id=47c72b64a6b3e5a14fffd1c99ca91e138050819b6b6014357d9ef3ed63661d6d)**  
 *Yahoo · 3h前*  
-Broadcom is set to report earnings on Dec. 9, after news about OpenAI and Google pushed its shares down.
+Stock futures slipped as  the major stock exchanges moved to 23-hour stock trading and investors geared up for a busy week, featuring chip earnings, a Fed decis…
 
 ---
 
@@ -59,4 +59,4 @@ Broadcom is set to report earnings on Dec. 9, after news about OpenAI and Google
 - [TradingView](https://www.tradingview.com/chart/?symbol=AVGO)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-07 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-07 21:03 HKT*
