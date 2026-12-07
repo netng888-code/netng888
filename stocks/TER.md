@@ -1,6 +1,6 @@
 # TER — 泰瑞達
 
-> 最後更新：2026-12-07 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-07 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -58,4 +58,4 @@ S&P 500 premarket movers included gainers CPRT, ULTA, CME and MKC, while VEEV, C
 - [TradingView](https://www.tradingview.com/chart/?symbol=TER)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-07 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-07 21:04 HKT*
