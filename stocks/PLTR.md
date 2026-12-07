@@ -1,6 +1,6 @@
 # PLTR — Palantir
 
-> 最後更新：2026-12-07 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-07 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[AEVEX Heads These 3 Top Growth Stocks To Watch](https://finnhub.io/api/news?id=277418279ea1c5ddd9f95197ba1521cc47f7a554fad230ec21fda0ab1d615a55)**  
-*Yahoo · 14h前*  
-Interest rates are expected to climb again as the US Federal Reserve tries to tame stubborn inflation, which keeps pressure on weaker balance sheets and heavily…
+- **[Global arms industry revenues reach record high, with military AI companies growing fastest](https://finnhub.io/api/news?id=1fbd71f8c05978848de75e64217806c351cf160a8a9fbecbae2c360bad37fbfb)**  
+*Yahoo · 0h前*  
+STOCKHOLM, Sweden (AP) — The world’s biggest weapons-producing companies saw a 7.7% increase in revenue from sales of arms and military services last year, refl…
 
-- **[Here's What Would Get Me off the Sidelines on Palantir Stock](https://finnhub.io/api/news?id=daf66394aa861d4c2f8d9d1cc0d4b15fe66d9866a223c0db0448ab034613f373)**  
-*Yahoo · 1d前*  
-Anthropic's IPO filing lays out a pitch that sounds a lot like the AI software specialist's.
+- **[Palantir vs. IBM: Here's the AI Software Stock I Think Is Better Set Up for 2027](https://finnhub.io/api/news?id=551ec1b321f7639ee01fa62ced80caf3d04d6a16f5a398b6d118b26487066205)**  
+*Yahoo · 4h前*  
+The faster-growing business costs over three times as much relative to its expected 2027 earnings.
 
-- **[China Fires Weapon From Orbital Satellite In First Known Test, US Admiral Sounds Alarm: Report](https://finnhub.io/api/news?id=c214e94a538b7a723b5dae1e0f154d73d2c2a2680297c59a5aba66a09b4b0cb9)**  
-*Benzinga · 1d前*  
-China reportedly tested an orbital anti-satellite weapon, alarming U.S. officials and intensifying concerns over space warfare.
+- **[British rival to Palantir backed by Schroders in $30m funding deal](https://finnhub.io/api/news?id=b295e4b1ca6f925f7bfec305cb06913ddb34998c9c1b89ce00ccd57880bb0c28)**  
+*Yahoo · 4h前*  
+A British start-up building a battlefield-tech platform for the military has secured $30m (£23m) in funding from investment giant Schroders.
 
 ---
 
@@ -59,4 +59,4 @@ China reportedly tested an orbital anti-satellite weapon, alarming U.S. official
 - [TradingView](https://www.tradingview.com/chart/?symbol=PLTR)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-07 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-07 21:04 HKT*
