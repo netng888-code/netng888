@@ -1,6 +1,6 @@
 # RKLB — Rocket Lab
 
-> 最後更新：2026-12-04 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-07 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$60.13** |
-| 今日變動 | ▲ $1.57　(+2.68%) |
+| 現價 | **$55.93** |
+| 今日變動 | ▼ $4.20　(-6.98%) |
 | 持倉數量 | 10 股 |
 | 平均成本 | $76.000 |
-| 未實現盈虧 | ▼ $159　(▼20.9%) |
+| 未實現盈虧 | ▼ $201　(▼26.4%) |
 
 ---
 
@@ -20,27 +20,27 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $54.94 | — |
-| Put Wall（支撐） | $60.00 | -0.2% |
-| Call Wall（阻力） | $65.00 | +8.1% |
+| Gamma Flip | $55.62 | — |
+| Put Wall（支撐） | $50.00 | -10.6% |
+| Call Wall（阻力） | $65.00 | +16.2% |
 
-**狀態：✅ 正Gamma區 🟢 逼近Put牆支撐**
+**狀態：✅ 正Gamma區 🔵 中間地帶**
 
 ---
 
 ## 📰 最新新聞
 
-- **[SpaceX’s Week Brings An Nvidia Orbital Computer And Tesla Merger Talks — But RKLB, FLY And ASTS Leave It In The Dust](https://finnhub.io/api/news?id=102ccb8df7f1eb6346159ab59ea4a5db0aebe1f3cb3b45981728b28225279910)**  
-*Yahoo · 7h前*  
-Rocket Lab has 16 Neutron flights booked before its debut. Deutsche Bank sees a launch opportunity for RKLB and FLY as SpaceX shifts to Starship.
+- **[Rocket Lab’s Neutron Delay Puts Jim Cramer’s Speculative Pick to the Test](https://finnhub.io/api/news?id=22603f7f34d28c31bc4d8fe94d391259717fdb989fd63f9e87c1248fe9236651)**  
+*Yahoo · 9h前*  
+We just published the list of 10 Jim Cramer Stock Picks With the Most Upside Heading Into 2027, and Rocket Lab Corporation (NASDAQ:RKLB) ranked 7th on this list…
 
-- **[Rocket Lab Stock Is Down Over 60% From Its Peak, but Customers Are Paying More to Wait in Line](https://finnhub.io/api/news?id=3277df431b6f00e9ccd5823c4997681990a86dfbf6f0ff1acd3867ef0358f68e)**  
-*Yahoo · 16h前*  
-Record sales and sold-out rocket launches have not stopped the stock sell-off. Rising prices and a pending satellite deal may show why investors are right to be…
+- **[Musk Calls SpaceX’s Lead in Mass to Orbit “an SI Curve.” Rocket Lab Is Chasing It](https://finnhub.io/api/news?id=ff22c301807c86e50f537abda6734d1a735bee61b9b62e309fb67ff1c632cad7)**  
+*Yahoo · 20h前*  
+Key TakeawaysElon Musk said a chart claiming SpaceX has put more payload mass in orbit in 20 years than the rest of the US since 1957 “looks like an SI curve. ”…
 
-- **[Rocket Lab Rises 5%, AST SpaceMobile Advances 4% as Space Stocks Extend a Weeklong Rally; SpaceX Dips](https://finnhub.io/api/news?id=273a57c9e152bd2bbb59dd3b0cbf5c6c9db1a75f90acf84344c868a9dd99622d)**  
-*Yahoo · 19h前*  
-Space stocks are adding to a strong week, and the smaller names are doing most of the lifting. Rocket Lab (NASDAQ:RKLB) stock is at $61.37, up 5% in afternoon t…
+- **[A New 2X Space ETF Just Launched With Only 3 Stocks. Here's the 1 I'd Own Outright.](https://finnhub.io/api/news?id=9d70ba0637aad25ecd5ee5987948bae86c3063589d9c146b98b347882960a5d6)**  
+*Yahoo · 1d前*  
+Now you can own three space momentum stocks at once, and double their performance! (But should you?)
 
 ---
 
@@ -48,7 +48,7 @@ Space stocks are adding to a strong week, and the smaller names are doing most o
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-04 | 監控 | $60.13 | — | 自動更新 |
+| 2026-12-07 | 監控 | $55.93 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ Space stocks are adding to a strong week, and the smaller names are doing most o
 - [TradingView](https://www.tradingview.com/chart/?symbol=RKLB)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-04 21:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-07 09:04 HKT*
