@@ -1,6 +1,6 @@
 # MRVL — 邁威爾科技
 
-> 最後更新：2026-12-07 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-07 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[5 Jim Cramer Stock Picks With the Most Upside Heading Into 2027](https://finnhub.io/api/news?id=f580ee46a4ac3359ff8aeae51d03be3df1c5e9f762cf17ff9e5d641c95d28ce7)**  
+- **[Nvidia, Sandisk, Palo Alto, Modexus, and More Stocks That Explain Today’s Market](https://finnhub.io/api/news?id=ba54111564a8c5d3de6c7ffe877aeb4ca5e9dd36d78b13521d9abbd7d106f0a5)**  
+*Yahoo · 1h前*  
+Nvidia, Coherent, Marvell, and Sandisk slide as investors continue to fret about the AI slowdown in the run-up to the Fed decision on interest rates.
+
+- **[Why Did Marvell Stock Fall On Friday?](https://finnhub.io/api/news?id=283eee294a26bb3565035d5b02dda2768311b99fd198baef708ab57381ccbf67)**  
+*Yahoo · 1h前*  
+Marvell Technology stock fell 5.9% on Friday, December 4, a session in which the S&P 500 lost 1.5%. Marvell itself put out no new results or forecast that day. …
+
+- **[Chamath Says Nvidia’s “King of the Kings” Era Won’t Come Back. That’s Good News for AMD](https://finnhub.io/api/news?id=7846d4b7697a6518fc36388d0ec8c39134717eadf37fe9d4909209d2badcb3c2)**  
 *Yahoo · 9h前*  
-The S&P 500 closed November at 7,344.73, up 7.3% for 2026 even after losing 3.1% during the month. The sell-off hit technology stocks as investors weighed how m…
-
-- **[Prediction: This Will Be Marvell's Stock Price by the End of 2027](https://finnhub.io/api/news?id=ffb6586b2283b84a02e5e345b55b1ae6b7cc6a0a6d56b93fb134c822d07a4893)**  
-*Yahoo · 10h前*  
-Marvell Technology is poised to deliver terrific gains over the coming year.
-
-- **[Not Good: TSMC’s C.C. Wei Told Broadcom’s Hock Tan He Has “Other Good Friends.” Broadcom Needs More Wafers](https://finnhub.io/api/news?id=642b003ede8c11b7989ff8bba947dac9da6c8566c96fd8f5ee44a9f03d9acf0c)**  
-*Yahoo · 10h前*  
-Key TakeawaysAt TSMC’s Arizona groundbreaking, CEO C. C.
+Key TakeawaysChamath Palihapitiya says Nvidia’s “king of the kings” era won’t come back because the market won’t reward relying on one chip supplier. Nvidia tra…
 
 ---
 
@@ -59,4 +59,4 @@ Key TakeawaysAt TSMC’s Arizona groundbreaking, CEO C. C.
 - [TradingView](https://www.tradingview.com/chart/?symbol=MRVL)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-07 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-07 21:04 HKT*
