@@ -1,6 +1,6 @@
 # MRVL — 邁威爾科技
 
-> 最後更新：2026-12-08 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-08 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Lumentum (LITE) Reports Rapid Sales Growth as Marvell Agrees to Buy It](https://finnhub.io/api/news?id=dcf73a08112eb38860eca2f2bdc2893811e8d2ea8a96d0fc42227f07b48a4bcf)**  
-*Yahoo · 4h前*  
-Lumentum Holdings Inc. (NASDAQ:LITE) holds sixth place in our list of 10 Most Popular Undervalued Stocks Among Hedge Funds. November’s sharp market swings have …
+- **[Stock Market Today: Nvidia's (NVDA) Slide Deepens and Tesla (TSLA) Loses Its SpaceX (SPCX) Lifeline as Chips Drag the Nasdaq Lower](https://finnhub.io/api/news?id=d1892178b68cb5400bc0674bf874bb39e700c78c47067507543b5c355334bc51)**  
+*ChartMill · 2h前*  
+A fresh wave of chip selling pushed the Nasdaq down 1.5% as Nvidia's governance troubles deepened. Tesla tumbled after merger talks with SpaceX collapsed, Meta …
 
-- **[Can Marvell (MRVL) Turn Custom AI Demand Into Sustained Growth?](https://finnhub.io/api/news?id=023f36afd59977054cbd5b56dfb161591e6f622bb04a692cca0679f1c0b78ad3)**  
-*Yahoo · 4h前*  
-Marvell Technology, Inc. (NASDAQ:MRVL) is eighth on our list of 10 Most Popular Semiconductor Stocks Among Hedge Funds Heading Into 2027. A strong industry fore…
+- **[Marvell: The Premium Is Gone (Rating Upgrade)](https://finnhub.io/api/news?id=7853286c477179cea66154e6ea414f841db74a57512b35fac1cc8b982a61dd73)**  
+*SeekingAlpha · 5h前*  
+Marvell Technology has seen its premium valuation compared to Broadcom fall, which now offers a good entry point.
 
-- **[Lumentum Holdings (LITE) Dropped, So What Is Driving Attention Now?](https://finnhub.io/api/news?id=20e195048b86e28b15c13feb77177ba919c4b6cde1be261fc65f45f2b2064e42)**  
-*Yahoo · 4h前*  
-Lumentum Holdings (LITE) is back in focus after Marvell Technology disclosed that Lumentum’s S-4 management plan points to calendar 2027 revenue above US$10.5b,…
+- **[2 AI Stocks to Buy After Earnings: MRVL, NTAP](https://finnhub.io/api/news?id=b05d66ee250600ceb9b8e9f4c8b6defb020591c5cc6cee5df8b410da3f92ca5e)**  
+*Yahoo · 14h前*  
+With the Nasdaq down nearly 4% in two sessions, Marvell (MRVL) and NetApp (NTAP) stand out as buy-the-dip candidates after beating earnings expectations and iss…
 
 ---
 
@@ -59,4 +59,4 @@ Lumentum Holdings (LITE) is back in focus after Marvell Technology disclosed tha
 - [TradingView](https://www.tradingview.com/chart/?symbol=MRVL)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-08 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-08 21:04 HKT*
