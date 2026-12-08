@@ -1,6 +1,6 @@
 # OKLO — Oklo Inc
 
-> 最後更新：2026-12-08 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-08 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
+- **[Oklo Signs Multi-Year Americium-241 Supply Agreements With Zeno Power for Lunar Applications](https://finnhub.io/api/news?id=021e3140ac7d2d1536c9ac479ce8c4c5ac632b09c05fe79d7a09b60b39751f7c)**  
+*Yahoo · 22h前*  
+Oklo Inc. (NYSE:OKLO) has signed multi-year, multi-million-dollar agreements with Zeno Power to supply americium-241 (Am-241), a radioisotope used to fuel space…
+
+- **[Oklo Signs Multi-Million-Dollar Deals With Zeno Power – A Look At The Key Highlights](https://finnhub.io/api/news?id=863fd39810b65327a882c06af209d239f1dbdc3903372ea16c09aef189d29d3c)**  
+*Yahoo · 23h前*  
+Zeno Power CEO Tyler Bernstein said the company expects to begin lunar deliveries in 2028 and scale supply to support demand across dozens of missions in the ye…
+
 - **[Oklo Signs First Major Isotope Supply Contracts with Zeno Power to Fuel Space Nuclear Batteries](https://finnhub.io/api/news?id=14f37bc2a369c6c481741a6aa3c2ae09c4ffb18ef5e895b21bd1f95e158daf75)**  
-*Yahoo · 12h前*  
+*Yahoo · 1d前*  
 IDAHO FALLS, Idaho, December 07, 2026--Oklo Inc. (NYSE: OKLO) ("Oklo"), an advanced nuclear technology company, announced today that it has signed agreements to…
-
-- **[Oklo (OKLO) Dropped, So What Is Driving Attention Now?](https://finnhub.io/api/news?id=a23d68a29ea7c0de08b2fa25455394560e76bfb59464ab3e6dc3349f1e7e3694)**  
-*Yahoo · 12h前*  
-Oklo (OKLO) is back in focus after it reported a joint engineering trial in Oklahoma, where partners used standard oilfield equipment to test deep borehole nucl…
-
-- **[What's Going On With Oklo Stock Monday?](https://finnhub.io/api/news?id=b885004b55cbae5f4f563cc75b822eaf7d72f9fab7417f2f2bb005203d817310)**  
-*Benzinga · 14h前*  
-Oklo stock nears its 52-week low of $17.28 as AI spending concerns hit nuclear plays. Read more about OKLO&#39;s slide.
 
 ---
 
@@ -59,4 +59,4 @@ Oklo stock nears its 52-week low of $17.28 as AI spending concerns hit nuclear p
 - [TradingView](https://www.tradingview.com/chart/?symbol=OKLO)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-08 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-08 21:04 HKT*
