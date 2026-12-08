@@ -1,6 +1,6 @@
 # PLTR — Palantir
 
-> 最後更新：2026-12-08 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-08 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
+- **[Palantir Technologies (PLTR) Eyes $1 Billion Ukraine Defense Funding Lead Role](https://finnhub.io/api/news?id=b54c306f235bf4c43c3c8bc3c86857a80742489f3992e02c6d168e1df3ba72c6)**  
+*Yahoo · 6h前*  
+Palantir Technologies (NasdaqGS:PLTR) is in talks to lead a planned US$1b funding round for Ukrainian defence startup Mission Defense Partners. The potential ro…
+
 - **[Ukraine’s MDP seeks $1bn funding round with Palantir as potential lead investor](https://finnhub.io/api/news?id=bb69360848daa23a865529481d17a992617432db31bb49f6fb5a8afcb94a6ad5)**  
-*Yahoo · 2h前*  
+*Yahoo · 14h前*  
 Ukrainian defence technology startup Mission Defense Partners (MDP) is negotiating a $1bn funding round that could value the company at more than $5bn, with US …
 
 - **[CrowdStrike vs. Palantir: Which Stock Is the Better Buy for 2027?](https://finnhub.io/api/news?id=2b56fedf906cb49b267a50483ca6cf5cd7c5ffbf45458d9d0410f4e88bd7a23a)**  
-*Yahoo · 3h前*  
+*Yahoo · 15h前*  
 CrowdStrike has surged, and Palantir has stalled, but valuation points to a different winner for 2027.
-
-- **[Cybersecurity vs quantum computing: which sector offers better value](https://finnhub.io/api/news?id=f9429991a8df8cae23e00046162ad4f16c46700d8c940139340ab2b0e2821fd5)**  
-*Yahoo · 3h前*  
-Investing.com -- Cybersecurity offers better value. Neither sector is cheap, though. Cyber has real earnings and cash flow behind its multiples. Quantum is pric…
 
 ---
 
@@ -59,4 +59,4 @@ Investing.com -- Cybersecurity offers better value. Neither sector is cheap, tho
 - [TradingView](https://www.tradingview.com/chart/?symbol=PLTR)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-08 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-08 21:04 HKT*
