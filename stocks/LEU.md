@@ -1,6 +1,6 @@
 # LEU — Centrus Energy
 
-> 最後更新：2026-12-07 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-08 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$83.50** |
-| 今日變動 | ▼ $7.46　(-8.20%) |
+| 現價 | **$74.59** |
+| 今日變動 | ▼ $8.91　(-10.67%) |
 | 持倉數量 | 8 股 |
 | 平均成本 | $197.500 |
-| 未實現盈虧 | ▼ $912　(▼57.7%) |
+| 未實現盈虧 | ▼ $983　(▼62.2%) |
 
 ---
 
@@ -20,9 +20,9 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $106.26 | — |
-| Put Wall（支撐） | $75.00 | -10.2% |
-| Call Wall（阻力） | $100.00 | +19.8% |
+| Gamma Flip | $103.78 | — |
+| Put Wall（支撐） | $70.00 | -6.2% |
+| Call Wall（阻力） | $90.00 | +20.7% |
 
 **狀態：⚠️ 負Gamma區 🔵 中間地帶**
 
@@ -30,17 +30,16 @@
 
 ## 📰 最新新聞
 
-- **[MarketBeat Week In Review - Nov. 30 - Dec. 4](https://finnhub.io/api/news?id=cd47f79fbf9eb39eb185d994882e0e863f1a70615386b5077c0a179b4014b1d9)**  
-*Yahoo · 2d前*  
-Warren Buffett's death, NVIDIA's congressional testimony, a weak jobs report ahead of the Fed meeting, and MarketBeat analysts' latest coverage of stocks like S…
+- **[Centrus Energy (LEU) Could Be 61% Undervalued As 2026 Guidance Moves Higher](https://finnhub.io/api/news?id=10137b2f00188527ac4e5e3a58965a1fc26245cba1d9a9f9c756ecfc7d9e8f7e)**  
+*Yahoo · 1h前*  
+Centrus Energy (LEU) lifted its full year 2026 earnings outlook, guiding for revenue of US$500 million to US$550 million, up from a prior range of US$450 millio…
 
-- **[UBS Just Cut Its Oklo Target From $41 to $26](https://finnhub.io/api/news?id=500935512eeaa434269aee1c7d848beeb4604c13cbf954ee025a9828d5bc36eb)**  
-*Yahoo · 2d前*  
-Key TakeawaysUBS cut its Oklo price target to $26 from $41 on Dec. 4 and kept its Neutral rating, and Oklo closed down 13% that day.
+- **[LEU Stock On Track For Worst Day In Six Months As Faster Uranium Enrichment Buildout Raises Costs](https://finnhub.io/api/news?id=9f151c4ee6fb4d1890d2f36a7130cd07c0b0bcbf88145826ba22e6723fc2397e)**  
+*Yahoo · 4h前*  
+The company’s total capital deployment guidance for 2026 was increased to $500 million–$650 million from $350 million–$500 million.
 
-- **[Oklo (OKLO) Has $3.13 Billion in Cash and Securities. Its CEO Sees a “Massive Shortage.” Is It a Buy?](https://finnhub.io/api/news?id=53771a86288349ec724fde130a9508ca7ed28deb652bc942e73c79ac26460253)**  
-*Yahoo · 2d前*  
-Key TakeawaysOklo (OKLO) closed at $22. 72 on December 3 as investors weighed growing nuclear power demand against construction costs and project delays.
+- **[Centrus Energy Corp. Announces Accelerated Uranium Enrichment Buildout Timeline and Raised 2026 Guidance](https://finnhub.io/api/news?id=3c0395e50db3cea097046d4eeca89d781ebdc7a9200d824def6944f9bf2e64b2)**  
+*Fintel · 10h前*
 
 ---
 
@@ -48,7 +47,7 @@ Key TakeawaysOklo (OKLO) closed at $22. 72 on December 3 as investors weighed gr
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-07 | 監控 | $83.50 | — | 自動更新 |
+| 2026-12-08 | 監控 | $74.59 | — | 自動更新 |
 
 ---
 
@@ -59,4 +58,4 @@ Key TakeawaysOklo (OKLO) closed at $22. 72 on December 3 as investors weighed gr
 - [TradingView](https://www.tradingview.com/chart/?symbol=LEU)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-07 21:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-08 09:04 HKT*
