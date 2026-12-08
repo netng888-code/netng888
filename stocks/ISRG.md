@@ -1,6 +1,6 @@
 # ISRG — 直覺外科公司
 
-> 最後更新：2026-12-08 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-08 21:05 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -31,11 +31,11 @@
 ## 📰 最新新聞
 
 - **[LivaNova Advances Neuromodulation With Two FDA PMA Submissions](https://finnhub.io/api/news?id=1b81c60b72fb64f8093ad2a0c594ea2bb45422eac9bc8ed1d1dd6aa08b288f07)**  
-*Yahoo · 8h前*  
+*Yahoo · 20h前*  
 LIVN advances its neuromodulation portfolio with two FDA submissions targeting sleep apnea and epilepsy, unlocking potential avenues for future growth.
 
 - **[Beta Bionics Wins FDA Clearance for Next-Generation Insulin Algorithm](https://finnhub.io/api/news?id=f32ec47c4026b2bad7c9baf6582bdaaed9369591e70bc252d340737f8e41ee1a)**  
-*Yahoo · 8h前*  
+*Yahoo · 20h前*  
 BBNX secures FDA clearance for its next-generation insulin dosing algorithm, paving the way for upcoming product launches and personalized diabetes care.
 
 - **[The Best 3 Healthcare Stocks to Buy for 2027](https://finnhub.io/api/news?id=e98fe1ed56fd0bc0ff7fecb7ef2b9af109bd0be0005e3f896c789dadcbd4d913)**  
@@ -59,4 +59,4 @@ Together, they offer excellent growth potential, stability, and income.
 - [TradingView](https://www.tradingview.com/chart/?symbol=ISRG)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-08 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-08 21:05 HKT*
