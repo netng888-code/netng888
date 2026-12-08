@@ -1,6 +1,6 @@
 # GOOGL — 谷歌-A
 
-> 最後更新：2026-12-07 21:03 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-08 09:03 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$285.39** |
-| 今日變動 | ▼ $6.32　(-2.17%) |
+| 現價 | **$287.75** |
+| 今日變動 | ▲ $2.36　(+0.83%) |
 | 持倉數量 | 20 股 |
 | 平均成本 | $245.040 |
-| 未實現盈虧 | ▲ $807　(▲16.5%) |
+| 未實現盈虧 | ▲ $854　(▲17.4%) |
 
 ---
 
@@ -20,9 +20,9 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $283.37 | — |
-| Put Wall（支撐） | $280.00 | -1.9% |
-| Call Wall（阻力） | $300.00 | +5.1% |
+| Gamma Flip | $284.22 | — |
+| Put Wall（支撐） | $280.00 | -2.7% |
+| Call Wall（阻力） | $300.00 | +4.3% |
 
 **狀態：✅ 正Gamma區 🔵 中間地帶**
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Is CEG Stock's Drop A Chance To Buy?](https://finnhub.io/api/news?id=8252299e0828a19962cccf376fb8188b53eb588870b32c8fd9eb4675e762c9b4)**  
+- **[Amazon favored to build UK’s biggest data center in Teesside- ITV](https://finnhub.io/api/news?id=dfeed7dbd411d69ea0807dd9823e88c90c6f164118e3cc043140b34e660ac951)**  
 *Yahoo · 1h前*  
-Constellation Energy has sold a large share of its nuclear power to customers such as Alphabet's Google and Amazon under contracts that run into the 2040s. On i…
+Investing.com-- Amazon is the favorite to build the UK’s biggest data center on the former Redcar Steelworks site in Teesside, North East England, ITV News repo…
 
-- **[Why John Morgan spends $700M a year on advertising his law firm](https://finnhub.io/api/news?id=e1eb82e8b5aaa07ac80f102542b141925eeb6f290da4ac4b3107743dbea2d33c)**  
-*Yahoo · 2h前*  
-He's the face on every billboard, and now he spends more than $700 million a year on ads, second only to Apple in billboard buys. Morgan & Morgan founder John M…
+- **[Tesla’s $29,990 Cybercab “Only Moves With a $299-a-Month Subscription,” per Electrek. Problem for Consumers, Recurring Revenue for Tesla](https://finnhub.io/api/news?id=b4cadb3c3b3836f762348af08d784c7af13441c88f2ac800d9774db31ed1e3d4)**  
+*Yahoo · 1h前*  
+Key TakeawaysTesla is selling its first Cybercabs to invited buyers at $29,990, and every one needs a $299-a-month autonomy subscription to move. For buyers, th…
 
-- **[Google Cut Gemini Neon’s Cost to $445 From $1,129 per Billion Input Tokens, SemiAnalysis Says. Good News for Alphabet’s Margins](https://finnhub.io/api/news?id=375711faf000700ccde49a4fe91c2d21ab5d0b562fe0977f3a64fe9dc920f53f)**  
+- **[Waymo’s Sensor Stack Is “an Albatross,” Says Top VC Steve Jurvetson. That’s a Warning for Alphabet](https://finnhub.io/api/news?id=803a279f48b8e012b75d6f59bdf523de9a68e05cd85ae099866303e8fb4285a8)**  
 *Yahoo · 2h前*  
-Key TakeawaysSemiAnalysis estimates a caching fix cut Gemini 4 Neon’s cost in Google’s Antigravity coding agent to $445 per billion input tokens, from $1,129. T…
+Key TakeawaysFuture Ventures co-founder Steve Jurvetson said on 20VC that Waymo’s sensor stack is “an albatross,” as Waymo reportedly weighs a share sale at abo…
 
 ---
 
@@ -48,7 +48,7 @@ Key TakeawaysSemiAnalysis estimates a caching fix cut Gemini 4 Neon’s cost in 
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-07 | 監控 | $285.39 | — | 自動更新 |
+| 2026-12-08 | 監控 | $287.75 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ Key TakeawaysSemiAnalysis estimates a caching fix cut Gemini 4 Neon’s cost in 
 - [TradingView](https://www.tradingview.com/chart/?symbol=GOOGL)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-07 21:03 HKT*
+*由 morning_monitor.py 自動生成　2026-12-08 09:03 HKT*
