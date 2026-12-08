@@ -1,6 +1,6 @@
 # META — Meta Platforms
 
-> 最後更新：2026-12-07 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-08 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$625.70** |
-| 今日變動 | ▼ $1.81　(-0.29%) |
+| 現價 | **$650.60** |
+| 今日變動 | ▲ $24.90　(+3.98%) |
 | 持倉數量 | 3 股 |
 | 平均成本 | $606.333 |
-| 未實現盈虧 | ▲ $58　(▲3.2%) |
+| 未實現盈虧 | ▲ $133　(▲7.3%) |
 
 ---
 
@@ -20,9 +20,9 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $618.21 | — |
-| Put Wall（支撐） | $600.00 | -4.1% |
-| Call Wall（阻力） | $700.00 | +11.9% |
+| Gamma Flip | $608.63 | — |
+| Put Wall（支撐） | $600.00 | -7.8% |
+| Call Wall（阻力） | $700.00 | +7.6% |
 
 **狀態：✅ 正Gamma區 🔵 中間地帶**
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[SMART GLASSES AND SPATIAL AI TAKE OVER BRUSSELS AS UNITEDXR EUROPE OPENS](https://finnhub.io/api/news?id=61fec718a68b555345bf22747d2e499a2f8ff43c5dbe01fed0986e869287839b)**  
+- **[Stock Market Today, Dec. 7: Nasdaq Tumbles as Nvidia's CEO Controversy and Anthropic's AI Slowdown Warning Rattle Wall Street](https://finnhub.io/api/news?id=1c26e39574312a6a6652dae794942cc689155a242733dfe18e0e865b4247c095)**  
 *Yahoo · 2h前*  
-UnitedXR Europe opens today at Tour & Taxis with 210 exhibitors and attendees from 61 countries. The exhibition opens at noon in Shed 1, where visitors can try …
+The Nasdaq fell nearly 1.5% as Nvidia's mounting governance controversy and Anthropic's AI slowdown warnings intensified pressure on technology stocks.
 
-- **[Amazon vs. Meta: Who Wins the Fight Over AI Shopping Agents?](https://finnhub.io/api/news?id=96cc5108eb113fd68829e1f510249a0105bf864b26c56541bf2068d8cbf18fce)**  
+- **[Wall Street is sorting the AI trade by who can pay for it](https://finnhub.io/api/news?id=dc972c25a0afcb8b2b022e73f5f9838a37dca66eb2214c8ec9e37aadcc68c022)**  
 *Yahoo · 2h前*  
-AI spending makes the headlines, but a quieter fight over who controls online shopping could matter more.
+Microsoft, Amazon, Google and Meta held up today while CoreWeave, Oracle, Nebius and IREN sold off. Deirdre Bosa explains why that split is about to get wider. …
 
-- **[The Undervalued Side Of AI Is Being Missed](https://finnhub.io/api/news?id=65c4b5adaf4a080d7a9ef10b851665d9daa8840bcf42c96bb8154fb376ce5730)**  
-*SeekingAlpha · 7h前*  
-The bull case for XLC's AI exposure: holdings are expected to grow EPS 12.9% and revenue 10.6% next year, while XLC trades at 14x forward earnings.
+- **[Meta Fights Bid To Revive Suit Over Ads For Pump-And-Dump Scams](https://finnhub.io/api/news?id=4d9ae119957103f3c812202dbb66baaa536aa10cf896fc6f61a0bf213c9d840a)**  
+*Yahoo · 2h前*  
+"Under Section 230, Meta is not responsible for the fraudulent statements of others," Meta argues in papers filed late last week with the Ninth Circuit Court of…
 
 ---
 
@@ -48,7 +48,7 @@ The bull case for XLC's AI exposure: holdings are expected to grow EPS 12.9% and
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-07 | 監控 | $625.70 | — | 自動更新 |
+| 2026-12-08 | 監控 | $650.60 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ The bull case for XLC's AI exposure: holdings are expected to grow EPS 12.9% and
 - [TradingView](https://www.tradingview.com/chart/?symbol=META)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-07 21:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-08 09:04 HKT*
