@@ -1,6 +1,6 @@
 # AVGO — 博通
 
-> 最後更新：2026-12-08 09:03 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-08 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Stock Market Today, Dec. 7: Nvidia Falls After Delayed 10-Q Filing Discloses Material Internal-Control Weaknesses](https://finnhub.io/api/news?id=1a92951964e34c42fc8d2aa660a27042ed6b899eec18e82fe6bde5e7e62d78a6)**  
-*Yahoo · 2h前*  
-Today, Dec. 7, 2026, Nvidia shares slid as investors weighed the filing delay and the regulatory scrutiny ahead.
+- **[Stock Futures Rebound As Investors Eye Fed Meeting — NVDA, AVGO, MU, TSLA In Focus](https://finnhub.io/api/news?id=2a85096f10708f8321332fd098fc06f1ace0ca235cb708d95a38ee1940289d22)**  
+*Yahoo · 1h前*  
+Oil prices reversed earlier losses as concerns over potential shipping disruptions in the Strait of Hormuz supported crude prices.
 
-- **[Not Nvidia. Not Broadcom. This Is the Artificial Intelligence (AI) Chip Stock Wall Street Is Underestimating for 2027.](https://finnhub.io/api/news?id=ecd7c5fb8b4ae0218041cd0c0f64ccf6e9eed991df82f83cf1653d8fbd671fa8)**  
-*Yahoo · 2h前*  
-Taiwan Semiconductor's manufacturing capabilities and bargain valuation could make it one of the biggest AI chip stock winners heading into 2027.
+- **[Morgan Stanley Sees a Buying Opportunity Ahead of Fed Decision](https://finnhub.io/api/news?id=69ab0faa9745b65fd8d2fa4dc8a20643ab888cbba7daf5e5e3f31d438050eb5b)**  
+*Yahoo · 1h前*  
+The Stock Market's Worst Fears May Be Overdone. Morgan Stanley Sees 14% Earnings Growth Ahead
 
-- **[Claude Stock Portfolio: Top 5 Stock Picks and Performance Six Months Later](https://finnhub.io/api/news?id=0c5e7e57296bcd2e306cfd1f486b9564e901dac2f313e121b5c05b14434a2ca6)**  
-*Yahoo · 2h前*  
-Asking a chatbot what to buy has stopped being a novelty. In a survey of United States retail investors published this year by Investing.com, 62% said they alre…
+- **[HSBC Sees Year-End Stock Market Rally After Nvidia, Broadcom and Micron Sell-Off](https://finnhub.io/api/news?id=b72e1d049e99004d7d3520a61b25902a26433835705d0a17a7654486590aa224)**  
+*Yahoo · 1h前*  
+A Trio of Chip Stocks Drove Most of the Market Slide and HSBC Sees a Rebound Ahead
 
 ---
 
@@ -59,4 +59,4 @@ Asking a chatbot what to buy has stopped being a novelty. In a survey of United 
 - [TradingView](https://www.tradingview.com/chart/?symbol=AVGO)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-08 09:03 HKT*
+*由 morning_monitor.py 自動生成　2026-12-08 21:04 HKT*
