@@ -1,6 +1,6 @@
 # RKLB — Rocket Lab
 
-> 最後更新：2026-12-08 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-08 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
+- **[Will Neutron Launch Delay Change Rocket Lab (RKLB) Narrative](https://finnhub.io/api/news?id=792394f0fa557e36042ebd1261ee6c93b6c11b3de0b944533f7c29d8e46c66b0)**  
+*Yahoo · 9h前*  
+Rocket Lab completed its 101st mission with the Night Owls Never Sleep Electron launch in September 2026, and confirmed that Neutron's first flight is now pushe…
+
 - **[Musk Says Starship Stacking Will Be “Fully Automated” and Cut to Under 5 Minutes](https://finnhub.io/api/news?id=5978fa7648dd89b36a3110452e8e02852c519cc77de455349fe534bfe715e19e)**  
-*Yahoo · 2h前*  
+*Yahoo · 14h前*  
 Key TakeawaysElon Musk says Starship stacking will be fully automated and cut to under 5 minutes, from about 30 minutes for the main lift today. A faster stack …
 
 - **[Scott Galloway Wants SpaceX Nationalized: Musk Controls “Two-Thirds of the Active Satellites”](https://finnhub.io/api/news?id=2c0fb18785a10e64f834636cbc542a55a1868b36dfa4394798207c70e041f33a)**  
-*Yahoo · 6h前*  
+*Yahoo · 18h前*  
 Key TakeawaysScott Galloway wants Washington to control SpaceX’s national security decisions, since Elon Musk controls two-thirds of the active satellites in or…
-
-- **[‘A Little Bit Late and It [Be] Reliable’: Rocket Lab’s CEO Refused to Rush Neutron, and It Just Cleared a Key Test](https://finnhub.io/api/news?id=00874c5dab95c749a17a09822f0f0655285db36d715313ba8617e0170ca8886b)**  
-*Yahoo · 8h前*  
-Rocket Lab's rebuilt Neutron dome just passed a key inspection, and Peter Beck's refusal to rush the rocket could finally work for the company.
 
 ---
 
@@ -59,4 +59,4 @@ Rocket Lab's rebuilt Neutron dome just passed a key inspection, and Peter Beck's
 - [TradingView](https://www.tradingview.com/chart/?symbol=RKLB)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-08 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-08 21:04 HKT*
