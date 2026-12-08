@@ -1,6 +1,6 @@
 # NVDA — 英偉達
 
-> 最後更新：2026-12-08 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-08 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Warning for Nvidia: “If We Believe” A800 Is a National Security Risk, So Are Its RTX 5090 Gaming Cards](https://finnhub.io/api/news?id=ed4679292d5925c108d72ce26fed63ce0cc72c1055c472a7ebf2ab14a573be4f)**  
+- **[Dow Jones Futures Rise After Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers](https://finnhub.io/api/news?id=a08f0cd91d945f55c8a2a2034b75fe800e68479be0f9982c3d84a9f13b4302ba)**  
 *Yahoo · 1h前*  
-Key TakeawaysAt a Senate hearing on Dec. 3, a senator read CEO Jensen Huang a CNBC report that 16 NVIDIA A800 chips trained the AI on a Chinese satellite that I…
+The Nasdaq nearly triggered a highly bearish market signal Monday as Tesla, Nvidia, Anthropic and CrowdStrike led big losers.
 
-- **[Why GE Vernova Stock Got Mashed on Monday](https://finnhub.io/api/news?id=73e825ad6a61550b93239db17fe48c4cea896f8b56602cda96eb6c00df3c95ff)**  
+- **[Stock Futures Rebound As Investors Eye Fed Meeting — NVDA, AVGO, MU, TSLA In Focus](https://finnhub.io/api/news?id=2a85096f10708f8321332fd098fc06f1ace0ca235cb708d95a38ee1940289d22)**  
 *Yahoo · 1h前*  
-Investors don't like it when their stock is downgraded, and they sure didn't appreciate this chop.
+Oil prices reversed earlier losses as concerns over potential shipping disruptions in the Strait of Hormuz supported crude prices.
 
-- **[Bloomberg Intelligence Cut Its Neocloud Forecast 40%. Applied Digital Has $11 Billion Riding on CoreWeave](https://finnhub.io/api/news?id=bc59e39c45b4cd4a6c571cf3782732688a668e7cea11554cb120a31b17eca031)**  
+- **[Nvidia, Microsoft, OpenAI and Notion form AI agent data-sharing group](https://finnhub.io/api/news?id=7b6d31d4eebbe73b8ab93bb95af84f1c8ece594231dc68c6d72624f68834fcf4)**  
 *Yahoo · 1h前*  
-Key TakeawaysBloomberg Intelligence cut its 2027-2030 forecast for neocloud spending about 40%, to $754. 8 billion.
+The group will develop and promote shared formats and protocols for interoperable context.
 
 ---
 
@@ -59,4 +59,4 @@ Key TakeawaysBloomberg Intelligence cut its 2027-2030 forecast for neocloud spen
 - [TradingView](https://www.tradingview.com/chart/?symbol=NVDA)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-08 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-08 21:04 HKT*
