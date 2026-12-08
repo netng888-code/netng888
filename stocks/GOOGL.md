@@ -1,6 +1,6 @@
 # GOOGL — 谷歌-A
 
-> 最後更新：2026-12-08 09:03 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-08 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Amazon favored to build UK’s biggest data center in Teesside- ITV](https://finnhub.io/api/news?id=dfeed7dbd411d69ea0807dd9823e88c90c6f164118e3cc043140b34e660ac951)**  
+- **[General-Purpose AI Makes Gains in Skin Analysis, but Specialized AI Retains Its Lead, SkinBench Finds](https://finnhub.io/api/news?id=967db5749141d0c3c67e6baa6358713d62d381a7a863464ab20bd662e900b30f)**  
 *Yahoo · 1h前*  
-Investing.com-- Amazon is the favorite to build the UK’s biggest data center on the former Redcar Steelworks site in Teesside, North East England, ITV News repo…
+Haut.AI, a technology company specializing in AI-powered skin intelligence and personalized skincare, today released findings from the November 2026 edition of …
 
-- **[Tesla’s $29,990 Cybercab “Only Moves With a $299-a-Month Subscription,” per Electrek. Problem for Consumers, Recurring Revenue for Tesla](https://finnhub.io/api/news?id=b4cadb3c3b3836f762348af08d784c7af13441c88f2ac800d9774db31ed1e3d4)**  
-*Yahoo · 1h前*  
-Key TakeawaysTesla is selling its first Cybercabs to invited buyers at $29,990, and every one needs a $299-a-month autonomy subscription to move. For buyers, th…
-
-- **[Waymo’s Sensor Stack Is “an Albatross,” Says Top VC Steve Jurvetson. That’s a Warning for Alphabet](https://finnhub.io/api/news?id=803a279f48b8e012b75d6f59bdf523de9a68e05cd85ae099866303e8fb4285a8)**  
+- **[Anthropic Will Pay SpaceX “as Much as $3.1 Billion a Month.” That Makes It SpaceX’s Biggest AI Risk](https://finnhub.io/api/news?id=988167cb62254123a7fad6a526df60ac90d97d85c28365ae6783a4bd0308b868)**  
 *Yahoo · 2h前*  
-Key TakeawaysFuture Ventures co-founder Steve Jurvetson said on 20VC that Waymo’s sensor stack is “an albatross,” as Waymo reportedly weighs a share sale at abo…
+Key TakeawaysAnthropic expects to pay SpaceX about $3. 1 billion a month for compute from December, according to its S-1.
+
+- **[UiPath brings agentic AI to private enterprise deployments](https://finnhub.io/api/news?id=a2131458c61a9deb74e191a1548aa85f4aab6787eab97ec0052dc5e0548e738f)**  
+*Yahoo · 2h前*  
+UiPath expands agentic AI across self-hosted environments, targeting regulated enterprises that require control over data, models, and governance.
 
 ---
 
@@ -59,4 +59,4 @@ Key TakeawaysFuture Ventures co-founder Steve Jurvetson said on 20VC that Waymo�
 - [TradingView](https://www.tradingview.com/chart/?symbol=GOOGL)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-08 09:03 HKT*
+*由 morning_monitor.py 自動生成　2026-12-08 21:04 HKT*
