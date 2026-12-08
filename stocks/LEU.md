@@ -1,6 +1,6 @@
 # LEU — Centrus Energy
 
-> 最後更新：2026-12-08 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-08 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -31,15 +31,15 @@
 ## 📰 最新新聞
 
 - **[Centrus Energy (LEU) Could Be 61% Undervalued As 2026 Guidance Moves Higher](https://finnhub.io/api/news?id=10137b2f00188527ac4e5e3a58965a1fc26245cba1d9a9f9c756ecfc7d9e8f7e)**  
-*Yahoo · 1h前*  
+*Yahoo · 13h前*  
 Centrus Energy (LEU) lifted its full year 2026 earnings outlook, guiding for revenue of US$500 million to US$550 million, up from a prior range of US$450 millio…
 
 - **[LEU Stock On Track For Worst Day In Six Months As Faster Uranium Enrichment Buildout Raises Costs](https://finnhub.io/api/news?id=9f151c4ee6fb4d1890d2f36a7130cd07c0b0bcbf88145826ba22e6723fc2397e)**  
-*Yahoo · 4h前*  
+*Yahoo · 16h前*  
 The company’s total capital deployment guidance for 2026 was increased to $500 million–$650 million from $350 million–$500 million.
 
 - **[Centrus Energy Corp. Announces Accelerated Uranium Enrichment Buildout Timeline and Raised 2026 Guidance](https://finnhub.io/api/news?id=3c0395e50db3cea097046d4eeca89d781ebdc7a9200d824def6944f9bf2e64b2)**  
-*Fintel · 10h前*
+*Fintel · 22h前*
 
 ---
 
@@ -58,4 +58,4 @@ The company’s total capital deployment guidance for 2026 was increased to $500
 - [TradingView](https://www.tradingview.com/chart/?symbol=LEU)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-08 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-08 21:04 HKT*
