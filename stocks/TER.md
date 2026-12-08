@@ -1,6 +1,6 @@
 # TER — 泰瑞達
 
-> 最後更新：2026-12-08 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-08 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -31,7 +31,7 @@
 ## 📰 最新新聞
 
 - **[3 Reasons Why Growth Investors Shouldn't Overlook Teradyne (TER)](https://finnhub.io/api/news?id=d8388e6f04f77d5100da029f4fcae67b6800586f5f08d5b8f7f4a7f4c6563fa6)**  
-*Yahoo · 8h前*  
+*Yahoo · 20h前*  
 Teradyne (TER) possesses solid growth attributes, which could help it handily outperform the market.
 
 ---
@@ -51,4 +51,4 @@ Teradyne (TER) possesses solid growth attributes, which could help it handily ou
 - [TradingView](https://www.tradingview.com/chart/?symbol=TER)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-08 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-08 21:04 HKT*
