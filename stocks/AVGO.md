@@ -1,6 +1,6 @@
 # AVGO — 博通
 
-> 最後更新：2026-12-07 21:03 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-08 09:03 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$317.18** |
-| 今日變動 | ▼ $26.90　(-7.82%) |
+| 現價 | **$310.22** |
+| 今日變動 | ▼ $6.96　(-2.19%) |
 | 持倉數量 | 10 股 |
 | 平均成本 | $378.602 |
-| 未實現盈虧 | ▼ $614　(▼16.2%) |
+| 未實現盈虧 | ▼ $684　(▼18.1%) |
 
 ---
 
@@ -20,9 +20,9 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $331.60 | — |
-| Put Wall（支撐） | $300.00 | -5.4% |
-| Call Wall（阻力） | $350.00 | +10.3% |
+| Gamma Flip | $339.01 | — |
+| Put Wall（支撐） | $300.00 | -3.3% |
+| Call Wall（阻力） | $350.00 | +12.8% |
 
 **狀態：⚠️ 負Gamma區 🔵 中間地帶**
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[AI Chips Today - AMD Faces Legal Scrutiny Amid Alleged Misconduct and Market Decline](https://finnhub.io/api/news?id=0d4da7c74bba70d433aff216d88770dc40fa95413c2448e9e1bb2da75e205943)**  
-*Yahoo · 1h前*  
-Recent developments in the AI chip sector highlight potential legal challenges for Advanced Micro Devices, Inc. (AMD) following allegations of materially mislea…
-
-- **[Google Cut Gemini Neon’s Cost to $445 From $1,129 per Billion Input Tokens, SemiAnalysis Says. Good News for Alphabet’s Margins](https://finnhub.io/api/news?id=375711faf000700ccde49a4fe91c2d21ab5d0b562fe0977f3a64fe9dc920f53f)**  
+- **[Stock Market Today, Dec. 7: Nvidia Falls After Delayed 10-Q Filing Discloses Material Internal-Control Weaknesses](https://finnhub.io/api/news?id=1a92951964e34c42fc8d2aa660a27042ed6b899eec18e82fe6bde5e7e62d78a6)**  
 *Yahoo · 2h前*  
-Key TakeawaysSemiAnalysis estimates a caching fix cut Gemini 4 Neon’s cost in Google’s Antigravity coding agent to $445 per billion input tokens, from $1,129. T…
+Today, Dec. 7, 2026, Nvidia shares slid as investors weighed the filing delay and the regulatory scrutiny ahead.
 
-- **[Stock market today: Dow, S&P 500, Nasdaq futures dip ahead of busy week, bitcoin stabilizes](https://finnhub.io/api/news?id=47c72b64a6b3e5a14fffd1c99ca91e138050819b6b6014357d9ef3ed63661d6d)**  
-*Yahoo · 3h前*  
-Stock futures slipped as  the major stock exchanges moved to 23-hour stock trading and investors geared up for a busy week, featuring chip earnings, a Fed decis…
+- **[Not Nvidia. Not Broadcom. This Is the Artificial Intelligence (AI) Chip Stock Wall Street Is Underestimating for 2027.](https://finnhub.io/api/news?id=ecd7c5fb8b4ae0218041cd0c0f64ccf6e9eed991df82f83cf1653d8fbd671fa8)**  
+*Yahoo · 2h前*  
+Taiwan Semiconductor's manufacturing capabilities and bargain valuation could make it one of the biggest AI chip stock winners heading into 2027.
+
+- **[Claude Stock Portfolio: Top 5 Stock Picks and Performance Six Months Later](https://finnhub.io/api/news?id=0c5e7e57296bcd2e306cfd1f486b9564e901dac2f313e121b5c05b14434a2ca6)**  
+*Yahoo · 2h前*  
+Asking a chatbot what to buy has stopped being a novelty. In a survey of United States retail investors published this year by Investing.com, 62% said they alre…
 
 ---
 
@@ -48,7 +48,7 @@ Stock futures slipped as  the major stock exchanges moved to 23-hour stock tradi
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-07 | 監控 | $317.18 | — | 自動更新 |
+| 2026-12-08 | 監控 | $310.22 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ Stock futures slipped as  the major stock exchanges moved to 23-hour stock tradi
 - [TradingView](https://www.tradingview.com/chart/?symbol=AVGO)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-07 21:03 HKT*
+*由 morning_monitor.py 自動生成　2026-12-08 09:03 HKT*
