@@ -1,6 +1,6 @@
 # PLTR — Palantir
 
-> 最後更新：2026-12-07 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-08 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$177.92** |
-| 今日變動 | ▼ $3.85　(-2.12%) |
+| 現價 | **$177.56** |
+| 今日變動 | ▼ $0.36　(-0.20%) |
 | 持倉數量 | 6 股 |
 | 平均成本 | $127.304 |
-| 未實現盈虧 | ▲ $304　(▲39.8%) |
+| 未實現盈虧 | ▲ $302　(▲39.5%) |
 
 ---
 
@@ -20,9 +20,9 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $166.01 | — |
-| Put Wall（支撐） | $160.00 | -10.1% |
-| Call Wall（阻力） | $190.00 | +6.8% |
+| Gamma Flip | $163.62 | — |
+| Put Wall（支撐） | $160.00 | -9.9% |
+| Call Wall（阻力） | $190.00 | +7.0% |
 
 **狀態：✅ 正Gamma區 🔵 中間地帶**
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Global arms industry revenues reach record high, with military AI companies growing fastest](https://finnhub.io/api/news?id=1fbd71f8c05978848de75e64217806c351cf160a8a9fbecbae2c360bad37fbfb)**  
-*Yahoo · 0h前*  
-STOCKHOLM, Sweden (AP) — The world’s biggest weapons-producing companies saw a 7.7% increase in revenue from sales of arms and military services last year, refl…
+- **[Ukraine’s MDP seeks $1bn funding round with Palantir as potential lead investor](https://finnhub.io/api/news?id=bb69360848daa23a865529481d17a992617432db31bb49f6fb5a8afcb94a6ad5)**  
+*Yahoo · 2h前*  
+Ukrainian defence technology startup Mission Defense Partners (MDP) is negotiating a $1bn funding round that could value the company at more than $5bn, with US …
 
-- **[Palantir vs. IBM: Here's the AI Software Stock I Think Is Better Set Up for 2027](https://finnhub.io/api/news?id=551ec1b321f7639ee01fa62ced80caf3d04d6a16f5a398b6d118b26487066205)**  
-*Yahoo · 4h前*  
-The faster-growing business costs over three times as much relative to its expected 2027 earnings.
+- **[CrowdStrike vs. Palantir: Which Stock Is the Better Buy for 2027?](https://finnhub.io/api/news?id=2b56fedf906cb49b267a50483ca6cf5cd7c5ffbf45458d9d0410f4e88bd7a23a)**  
+*Yahoo · 3h前*  
+CrowdStrike has surged, and Palantir has stalled, but valuation points to a different winner for 2027.
 
-- **[British rival to Palantir backed by Schroders in $30m funding deal](https://finnhub.io/api/news?id=b295e4b1ca6f925f7bfec305cb06913ddb34998c9c1b89ce00ccd57880bb0c28)**  
-*Yahoo · 4h前*  
-A British start-up building a battlefield-tech platform for the military has secured $30m (£23m) in funding from investment giant Schroders.
+- **[Cybersecurity vs quantum computing: which sector offers better value](https://finnhub.io/api/news?id=f9429991a8df8cae23e00046162ad4f16c46700d8c940139340ab2b0e2821fd5)**  
+*Yahoo · 3h前*  
+Investing.com -- Cybersecurity offers better value. Neither sector is cheap, though. Cyber has real earnings and cash flow behind its multiples. Quantum is pric…
 
 ---
 
@@ -48,7 +48,7 @@ A British start-up building a battlefield-tech platform for the military has sec
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-07 | 監控 | $177.92 | — | 自動更新 |
+| 2026-12-08 | 監控 | $177.56 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ A British start-up building a battlefield-tech platform for the military has sec
 - [TradingView](https://www.tradingview.com/chart/?symbol=PLTR)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-07 21:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-08 09:04 HKT*
