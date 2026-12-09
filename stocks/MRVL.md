@@ -1,6 +1,6 @@
 # MRVL — 邁威爾科技
 
-> 最後更新：2026-12-09 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-09 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Broadcom vs. Marvell Technology: Which Stock Is a Better Buy for 2027?](https://finnhub.io/api/news?id=9e014514b7afe2f229d3c47844d41547d998359f70907d449845ac2aeb1f9b5a)**  
+- **[Josh Brown: “We’ve Probably Seen the Best of Times Already” for the AI Build-Out. Bad News for Nvidia](https://finnhub.io/api/news?id=ff6efb183a1bf39a8dbf3a5cb557c4049a2d0c890679def2650b214a74f03ed9)**  
+*Yahoo · 2h前*  
+Key TakeawaysJosh Brown said on CNBC’s Halftime Report that the AI build-out’s best days are probably behind it, and that investors won’t pay 20x to 30x 2027 ea…
+
+- **[It's Time To Turn Bullish On Marvell (Rating Upgrade)](https://finnhub.io/api/news?id=6b431d6bcca3e19737b0400c14cd8e6c52eec45db3a89b419fb7751a908d8a0b)**  
+*SeekingAlpha · 5h前*  
+Buy Marvell Technology (MRVL): AI spending fears look overblown, and geopolitical imperatives support sustained investment.
+
+- **[Marvell CEO Matt Murphy Makes The Case For Lumentum Deal: Sees Over $5 In Earnings Per Share From The Combined Business](https://finnhub.io/api/news?id=1f0eb1fb3a67427bd362ca17e8603363de0bebb3d53664eb2e42e58ad52904ad)**  
 *Yahoo · 5h前*  
-Broadcom's 48.7% revenue growth and $38.3 billion in GAAP net income set a high bar, but Marvell's lower leverage tells a different story.
-
-- **[Marvell Takes Aim at Credo's Cable Business](https://finnhub.io/api/news?id=37d7d09d0142e7d7d423c5670f3f1fa914719d88021f75e03fc3d500ebde5a89)**  
-*Yahoo · 7h前*  
-Marvell's new copper cables reach up to 12 meters at 800G
-
-- **[Marvell (MRVL) Stock Looks Pricey Following Its Ethernet AI Network Pivot](https://finnhub.io/api/news?id=b56c2fe185db0afee9fd5cd9b97ac387a168b5ca976804fb8f8b1c370fc43544)**  
-*Yahoo · 7h前*  
-Marvell Technology has ridden a powerful AI and data center narrative, and with the share price up strongly over recent years, the immediate question for anyone…
+Marvell CEO said Lumentum acquisition could boost earnings through higher revenue and cost savings by 2030.
 
 ---
 
@@ -59,4 +59,4 @@ Marvell Technology has ridden a powerful AI and data center narrative, and with 
 - [TradingView](https://www.tradingview.com/chart/?symbol=MRVL)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-09 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-09 21:04 HKT*
