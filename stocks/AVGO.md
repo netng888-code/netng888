@@ -1,6 +1,6 @@
 # AVGO — 博通
 
-> 最後更新：2026-12-08 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-09 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$310.22** |
-| 今日變動 | ▼ $6.96　(-2.19%) |
+| 現價 | **$312.04** |
+| 今日變動 | ▲ $1.82　(+0.59%) |
 | 持倉數量 | 10 股 |
 | 平均成本 | $378.602 |
-| 未實現盈虧 | ▼ $684　(▼18.1%) |
+| 未實現盈虧 | ▼ $666　(▼17.6%) |
 
 ---
 
@@ -20,9 +20,9 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $339.01 | — |
-| Put Wall（支撐） | $300.00 | -3.3% |
-| Call Wall（阻力） | $350.00 | +12.8% |
+| Gamma Flip | $335.46 | — |
+| Put Wall（支撐） | $300.00 | -3.9% |
+| Call Wall（阻力） | $350.00 | +12.2% |
 
 **狀態：⚠️ 負Gamma區 🔵 中間地帶**
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Stock Futures Rebound As Investors Eye Fed Meeting — NVDA, AVGO, MU, TSLA In Focus](https://finnhub.io/api/news?id=2a85096f10708f8321332fd098fc06f1ace0ca235cb708d95a38ee1940289d22)**  
-*Yahoo · 1h前*  
-Oil prices reversed earlier losses as concerns over potential shipping disruptions in the Strait of Hormuz supported crude prices.
+- **[Can Adobe or Broadcom Stock Rebound as Q4 Earnings Approach?](https://finnhub.io/api/news?id=92f94f21b5dde68a200db4ad2906ea12a014757954afb1ae1a2fcf5d3ee37ebc)**  
+*Yahoo · 3h前*  
+With Adobe and Broadcom stock trading more than 35% below their 52-week highs, which tech giant offers more upside ahead of their Q4 results on Wednesday, Dec. …
 
-- **[Morgan Stanley Sees a Buying Opportunity Ahead of Fed Decision](https://finnhub.io/api/news?id=69ab0faa9745b65fd8d2fa4dc8a20643ab888cbba7daf5e5e3f31d438050eb5b)**  
-*Yahoo · 1h前*  
-The Stock Market's Worst Fears May Be Overdone. Morgan Stanley Sees 14% Earnings Growth Ahead
+- **[Industrial Power over Ethernet Market Forecast to Grow from $4.1 Billion (2025) to $8.2 Billion by 2032, Profiling Cisco, Broadcom, Microchip, Texas Instruments & Other Key Players](https://finnhub.io/api/news?id=ef09cd7ce4c196d3312aaf39763cbecf8e3ac7fd0f3cbb285d422e4d11c0f5ab)**  
+*Yahoo · 4h前*  
+Industrial automation, Industry 4.0, edge computing and higher-power IEEE 802.3bt standards are driving adoption, with power sourcing equipment reaching $5.8 bi…
 
-- **[HSBC Sees Year-End Stock Market Rally After Nvidia, Broadcom and Micron Sell-Off](https://finnhub.io/api/news?id=b72e1d049e99004d7d3520a61b25902a26433835705d0a17a7654486590aa224)**  
-*Yahoo · 1h前*  
-A Trio of Chip Stocks Drove Most of the Market Slide and HSBC Sees a Rebound Ahead
+- **[President Trump's stocks are up in 2026, but crypto and Truth Social cost him $3 billion](https://finnhub.io/api/news?id=3f842e09c235a5b884bd295bcc9f5b0abfee114b6a6f875886cb8c3adc8d21c9)**  
+*Yahoo · 5h前*  
+Apple lifted Trump's index-like stock portfolio in 2026, but his crypto and Truth Social bets sank.
 
 ---
 
@@ -48,7 +48,7 @@ A Trio of Chip Stocks Drove Most of the Market Slide and HSBC Sees a Rebound Ahe
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-08 | 監控 | $310.22 | — | 自動更新 |
+| 2026-12-09 | 監控 | $312.04 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ A Trio of Chip Stocks Drove Most of the Market Slide and HSBC Sees a Rebound Ahe
 - [TradingView](https://www.tradingview.com/chart/?symbol=AVGO)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-08 21:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-09 09:04 HKT*
