@@ -1,6 +1,6 @@
 # RKLB — Rocket Lab
 
-> 最後更新：2026-12-09 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-09 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
+- **[RKLB Stock Slips Overnight Despite NASA Contract Win — Retail Bulls See More To The Deal Than Its $37M Price Tag](https://finnhub.io/api/news?id=60c894cac05a53db8c56e8099b0d4bdd0baf50a0071cc9e9b093e33be80570b9)**  
+*Yahoo · 9h前*  
+Rocket Lab will build its first all-electric Photon spacecraft, launch it on its Electron rocket and operate it in orbit.
+
 - **[NASA Selects Rocket Lab to Build, Launch and Operate GDC Spacecraft, First Step Toward Pioneering Heliophysics Constellation](https://finnhub.io/api/news?id=39f70bd5f68784cadd2ee5296189efab71328e7ac07c0efd374d4b5cfa03f1ec)**  
-*Yahoo · 2h前*  
+*Yahoo · 14h前*  
 Mission will fly the first all-electric Photon spacecraft, propelled by Gauss thruster NASA Selects Rocket Lab to Build, Launch and Operate GDC Spacecraft, Firs…
 
 - **[Rocket Lab Will Use “50% of Neutron’s Capacity” for Its Own Satellites: Straight Out of the SpaceX Playbook](https://finnhub.io/api/news?id=d5b6a76d0d4ebdab732d13f79c28c60dfbcce38407d83eb311ce1eebedf05de3)**  
-*Yahoo · 4h前*  
+*Yahoo · 16h前*  
 Key TakeawaysRocket Lab CEO Peter Beck says 50% of Neutron’s capacity will go to launching the company’s own spacecraft. SpaceX runs the same model, and it’s th…
-
-- **[Scott Galloway Says Investors Paid “80 Times Revenue” for SpaceX. Gary Black Calls It Cheaper Than Tesla. Who’s Right?](https://finnhub.io/api/news?id=0bd41ee9edf16719b4e96c3a616688ffb6d7928992a0367004c438dcd7709207)**  
-*Yahoo · 4h前*  
-Key TakeawaysTesla and SpaceX called off merger talks on Dec. 7, so SpaceX now trades on its own valuation.
 
 ---
 
@@ -59,4 +59,4 @@ Key TakeawaysTesla and SpaceX called off merger talks on Dec. 7, so SpaceX now t
 - [TradingView](https://www.tradingview.com/chart/?symbol=RKLB)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-09 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-09 21:04 HKT*
