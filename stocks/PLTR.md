@@ -1,6 +1,6 @@
 # PLTR — Palantir
 
-> 最後更新：2026-12-08 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-09 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$177.56** |
-| 今日變動 | ▼ $0.36　(-0.20%) |
+| 現價 | **$184.42** |
+| 今日變動 | ▲ $6.86　(+3.86%) |
 | 持倉數量 | 6 股 |
 | 平均成本 | $127.304 |
-| 未實現盈虧 | ▲ $302　(▲39.5%) |
+| 未實現盈虧 | ▲ $343　(▲44.9%) |
 
 ---
 
@@ -20,27 +20,27 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $163.62 | — |
-| Put Wall（支撐） | $160.00 | -9.9% |
-| Call Wall（阻力） | $190.00 | +7.0% |
+| Gamma Flip | $165.64 | — |
+| Put Wall（支撐） | $170.00 | -7.8% |
+| Call Wall（阻力） | $185.00 | +0.3% |
 
-**狀態：✅ 正Gamma區 🔵 中間地帶**
+**狀態：✅ 正Gamma區 🔴 逼近Call牆**
 
 ---
 
 ## 📰 最新新聞
 
-- **[Palantir Technologies (PLTR) Eyes $1 Billion Ukraine Defense Funding Lead Role](https://finnhub.io/api/news?id=b54c306f235bf4c43c3c8bc3c86857a80742489f3992e02c6d168e1df3ba72c6)**  
-*Yahoo · 6h前*  
-Palantir Technologies (NasdaqGS:PLTR) is in talks to lead a planned US$1b funding round for Ukrainian defence startup Mission Defense Partners. The potential ro…
+- **[Update: US Equity Indexes Rise as Tech Shares Jump Ahead of Nvidia's Quarterly Filing Deadline](https://finnhub.io/api/news?id=cf24d0b0ddb7426e9325c21f62fd9dcf9e8c0710f66bbd365b662acaa344684d)**  
+*Yahoo · 2h前*  
+(Updates with index/price moves, macroeconomic data, and company news from the first paragraph.)
 
-- **[Ukraine’s MDP seeks $1bn funding round with Palantir as potential lead investor](https://finnhub.io/api/news?id=bb69360848daa23a865529481d17a992617432db31bb49f6fb5a8afcb94a6ad5)**  
-*Yahoo · 14h前*  
-Ukrainian defence technology startup Mission Defense Partners (MDP) is negotiating a $1bn funding round that could value the company at more than $5bn, with US …
+- **[Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead](https://finnhub.io/api/news?id=3971b1bd2642c992c71974839d830a15655d41f97ab687b21cff71bd8e64f35a)**  
+*Yahoo · 3h前*  
+The major indexes face key support and resistance. A Fed rate hike and, probably, Nvidia's 10-Q filing are on tap.
 
-- **[CrowdStrike vs. Palantir: Which Stock Is the Better Buy for 2027?](https://finnhub.io/api/news?id=2b56fedf906cb49b267a50483ca6cf5cd7c5ffbf45458d9d0410f4e88bd7a23a)**  
-*Yahoo · 15h前*  
-CrowdStrike has surged, and Palantir has stalled, but valuation points to a different winner for 2027.
+- **[Billionaires Are Quietly Buying These 10 AI Stocks With a Little-Known Options Trick](https://finnhub.io/api/news?id=70687b139f861e976079f1b0184bb86c36563ec9b1f8b2458bd1d38864929f5e)**  
+*Yahoo · 4h前*  
+A Bloomberg report published on December 6, 2026 said that stock market volatility has eased since the November selloff, yet some investors are preparing for a …
 
 ---
 
@@ -48,7 +48,7 @@ CrowdStrike has surged, and Palantir has stalled, but valuation points to a diff
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-08 | 監控 | $177.56 | — | 自動更新 |
+| 2026-12-09 | 監控 | $184.42 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ CrowdStrike has surged, and Palantir has stalled, but valuation points to a diff
 - [TradingView](https://www.tradingview.com/chart/?symbol=PLTR)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-08 21:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-09 09:04 HKT*
