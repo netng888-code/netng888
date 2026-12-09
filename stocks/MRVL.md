@@ -1,6 +1,6 @@
 # MRVL — 邁威爾科技
 
-> 最後更新：2026-12-08 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-09 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$146.71** |
-| 今日變動 | ▼ $5.20　(-3.42%) |
+| 現價 | **$146.79** |
+| 今日變動 | ▲ $0.08　(+0.05%) |
 | 持倉數量 | 10 股 |
 | 平均成本 | $223.912 |
-| 未實現盈虧 | ▼ $772　(▼34.5%) |
+| 未實現盈虧 | ▼ $771　(▼34.4%) |
 
 ---
 
@@ -20,8 +20,8 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $182.78 | — |
-| Put Wall（支撐） | $140.00 | -4.6% |
+| Gamma Flip | $175.04 | — |
+| Put Wall（支撐） | $145.00 | -1.2% |
 | Call Wall（阻力） | $150.00 | +2.2% |
 
 **狀態：⚠️ 負Gamma區 🟡 接近Call牆**
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Stock Market Today: Nvidia's (NVDA) Slide Deepens and Tesla (TSLA) Loses Its SpaceX (SPCX) Lifeline as Chips Drag the Nasdaq Lower](https://finnhub.io/api/news?id=d1892178b68cb5400bc0674bf874bb39e700c78c47067507543b5c355334bc51)**  
-*ChartMill · 2h前*  
-A fresh wave of chip selling pushed the Nasdaq down 1.5% as Nvidia's governance troubles deepened. Tesla tumbled after merger talks with SpaceX collapsed, Meta …
+- **[Broadcom vs. Marvell Technology: Which Stock Is a Better Buy for 2027?](https://finnhub.io/api/news?id=9e014514b7afe2f229d3c47844d41547d998359f70907d449845ac2aeb1f9b5a)**  
+*Yahoo · 5h前*  
+Broadcom's 48.7% revenue growth and $38.3 billion in GAAP net income set a high bar, but Marvell's lower leverage tells a different story.
 
-- **[Marvell: The Premium Is Gone (Rating Upgrade)](https://finnhub.io/api/news?id=7853286c477179cea66154e6ea414f841db74a57512b35fac1cc8b982a61dd73)**  
-*SeekingAlpha · 5h前*  
-Marvell Technology has seen its premium valuation compared to Broadcom fall, which now offers a good entry point.
+- **[Marvell Takes Aim at Credo's Cable Business](https://finnhub.io/api/news?id=37d7d09d0142e7d7d423c5670f3f1fa914719d88021f75e03fc3d500ebde5a89)**  
+*Yahoo · 7h前*  
+Marvell's new copper cables reach up to 12 meters at 800G
 
-- **[2 AI Stocks to Buy After Earnings: MRVL, NTAP](https://finnhub.io/api/news?id=b05d66ee250600ceb9b8e9f4c8b6defb020591c5cc6cee5df8b410da3f92ca5e)**  
-*Yahoo · 14h前*  
-With the Nasdaq down nearly 4% in two sessions, Marvell (MRVL) and NetApp (NTAP) stand out as buy-the-dip candidates after beating earnings expectations and iss…
+- **[Marvell (MRVL) Stock Looks Pricey Following Its Ethernet AI Network Pivot](https://finnhub.io/api/news?id=b56c2fe185db0afee9fd5cd9b97ac387a168b5ca976804fb8f8b1c370fc43544)**  
+*Yahoo · 7h前*  
+Marvell Technology has ridden a powerful AI and data center narrative, and with the share price up strongly over recent years, the immediate question for anyone…
 
 ---
 
@@ -48,7 +48,7 @@ With the Nasdaq down nearly 4% in two sessions, Marvell (MRVL) and NetApp (NTAP)
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-08 | 監控 | $146.71 | — | 自動更新 |
+| 2026-12-09 | 監控 | $146.79 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ With the Nasdaq down nearly 4% in two sessions, Marvell (MRVL) and NetApp (NTAP)
 - [TradingView](https://www.tradingview.com/chart/?symbol=MRVL)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-08 21:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-09 09:04 HKT*
