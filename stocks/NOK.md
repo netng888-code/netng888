@@ -1,6 +1,6 @@
 # NOK — 諾基亞
 
-> 最後更新：2026-12-09 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-09 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,16 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Nokia Corporation reports changes in its own shares on 8 December 2026](https://finnhub.io/api/news?id=6c9e178a1fd5e97d9ff8f776e411f3652d363469ef540a03301f6dd24d92259b)**  
-*Fintel · 6h前*
+- **[NOK Stock Eyes Third Straight Annual Gain: Nokia Connects The Dots On AI-Native Networks With Nvidia, SK Telecom](https://finnhub.io/api/news?id=3f1b9dc1c6bf2b379ffd23e19888bc85d8c217595ee3c3353ac8b53d7baa2090)**  
+*Yahoo · 3h前*  
+Nokia is teaming up with SK Telecom and Nvidia to test AI-RAN capabilities.
 
-- **[Nokia: Crashing Below The Buy Zone](https://finnhub.io/api/news?id=ae8e980c3bc5f13af78302f10d76fe4c2bbae330b29afdc4e964d16418980502)**  
-*SeekingAlpha · 18h前*  
-The bull case for Nokia (NOK) stock: AI and cloud sales grew 123% year over year, with â¬1.5 billion in orders, while shares trade at 16x forward EPS.
+- **[Nokia and SK Telecom collaborate on RAN Digital Twin using NVIDIA technology to advance AI-native networks](https://finnhub.io/api/news?id=a343f8b649b6c67a49b3e29cb9c4c1e94528ea7aedac52646c77c265958fa04a)**  
+*Yahoo · 5h前*  
+Nokia and SK Telecom collaborate on RAN Digital Twin using NVIDIA technology to advance AI-native networks Live demonstration recreates part of SK Telecom’s 5G …
 
-- **[Condoleezza Rice’s Warning to CEOs on Chinese AI](https://finnhub.io/api/news?id=75ad2504311c02377547a89ec9c7f39ab144215fa1f43bd0ff8fd7b7bc247da0)**  
-*Yahoo · 1d前*  
-The former secretary of state said the potential savings of adopting Chinese open-source AI models come with national security risks that CEOs need to weigh.
+- **[Nokia: AI Growth Is Accelerating, But Much Of The Upside Is Already Priced In](https://finnhub.io/api/news?id=b800273fc28b919dcffd9729a113206737182e96c5a0c2fcf06a07b924646fc6)**  
+*SeekingAlpha · 8h前*  
+Nokia expects IP and Optical Networks growth of 25%-30% in 2027, but weaker telecom sales and competition may restrain gains.
 
 ---
 
@@ -58,4 +59,4 @@ The former secretary of state said the potential savings of adopting Chinese ope
 - [TradingView](https://www.tradingview.com/chart/?symbol=NOK)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-09 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-09 21:04 HKT*
