@@ -1,6 +1,6 @@
 # META — Meta Platforms
 
-> 最後更新：2026-12-09 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-09 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[How Meta's Muse Ember 1.1 compares to Anthropic's Haiku & OpenAI's GPT-6](https://finnhub.io/api/news?id=126a3e9c92d6960602567583a5204f84f4cd3c1b3a7d020a22854ec726f9c5de)**  
-*Yahoo · 3h前*  
-Meta (META) just released Muse Ember 1.1, a trimmed-down version of its AI agent Muse. Deirdre Bosa outlines the key details to know, highlighting how it measur…
+- **[Meta Up 6%, Chipmakers Down 4%. AI Spending Slowing?](https://finnhub.io/api/news?id=e6dd35dadd6a359dae961366a125595a84bf4054104320a9bb265c62cf65b3ca)**  
+*Yahoo · 1h前*  
+Today's big story: Fed Hike, Shutdown Risk: Last Time, Stocks Fell 8.
 
-- **[Nebius Eyes Q4 2027 Breakeven, Luxor Estimates 25% Haircut to BTC Hashrate, and ERCOT OKs Batch Zero’s First 5 GW](https://finnhub.io/api/news?id=3e1254a18bf0b60fb93d485ac4c449375dfa80196869a4bacbeb1ec793c91245)**  
-*Yahoo · 3h前*  
-Welcome back to The Blockspace Podcast! Today, we open with Nebius’ forecast to hit breakeven on its CAPEX and OPEX spending in Q4 of next year, including how i…
+- **[Axios Co-Founder: “97% of the Country Right Now Doesn’t Pay a Penny for AI.” That’s Microsoft’s Real Problem](https://finnhub.io/api/news?id=e15e04e31766cf08ec1c22d8a67247e68ae61545366b1cb2dd3e106b9d60fc22)**  
+*Yahoo · 1h前*  
+Key TakeawaysJim VandeHei says 97% of the country pays nothing for AI, while Microsoft, Alphabet and Meta spent about $277 billion on capex. Microsoft has the m…
 
-- **[Amdocs Limited Files Fiscal 2026 Annual Report](https://finnhub.io/api/news?id=a47b69a61736542ef7d66dd32d4277afcabeb401c1502db3088ceeed02bf7df9)**  
-*Yahoo · 3h前*  
-JERSEY CITY, NJ / ACCESS Newswire / December 8, 2026 / Amdocs (NASDAQ:DOX) has filed its Annual Report on Form 20-F for the fiscal year ended September 30, 2026…
+- **[Should AppLovin Stock's Jump Change Your View?](https://finnhub.io/api/news?id=9c4af759eba4c873f8bcf22738376e583f6158326d97d846d018818ee5434cf8)**  
+*Yahoo · 1h前*  
+If you own AppLovin stock, or nearly bought it, you've watched the shares climb about 42% from September 9 to December 8, while the S&P 500 slipped about 5%. In…
 
 ---
 
@@ -59,4 +59,4 @@ JERSEY CITY, NJ / ACCESS Newswire / December 8, 2026 / Amdocs (NASDAQ:DOX) has f
 - [TradingView](https://www.tradingview.com/chart/?symbol=META)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-09 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-09 21:04 HKT*
