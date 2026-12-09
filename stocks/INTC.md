@@ -1,6 +1,6 @@
 # INTC — 英特爾 Intel
 
-> 最後更新：2026-12-09 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-09 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Intel Sees PC Weakness Into 2027 as Server Demand Outruns Supply](https://finnhub.io/api/news?id=8219a12bec127beb1fd192621592495e07ed323411a3e335de2f1389c80a2f1d)**  
-*Yahoo · 3h前*  
-Intel (NASDAQ:INTC) expects its PC business to remain weak into 2027 while data center demand continues to outpace supply, an executive said during a discussion…
+- **[Big Tech AI spending on track to top $1 trillion, rivaling dot-com telecom boom: Chart of the Day](https://finnhub.io/api/news?id=7f8386d0db4016a2bc8ae57f6bc8e6b7ba39005bbfc52c4b1554551b02d82a1e)**  
+*Yahoo · 2h前*  
+Telecom stocks peaked more than a year before telecom spending did, a lesson for anyone holding Big Tech now.
 
-- **[What Is Intel (INTC) Bringing To Sovereign AI For Regulated Cloud Use?](https://finnhub.io/api/news?id=ad99e76ba51687bacbcaf8ee9977dba1f41ffc7e650ec6f28598ad243de4ae0d)**  
+- **[David Tepper and 108 Other Big Funds Piled Into Chip Stocks. SiTime Is 56% Below Its High. Time to Buy?](https://finnhub.io/api/news?id=b6324ab80f83f4f6c64a78962df6f2e9d9ae27618fe2185c6ceba6fb62f1a819)**  
 *Yahoo · 3h前*  
-Intel (NasdaqGS: INTC) announced a collaboration with Duality Technologies and Red Hat to support customer-controlled sovereign AI deployments. The partners are…
+Key TakeawaysSiTime (SITM) has fallen sharply from its 52-week high despite reporting 257% third-quarter revenue growth, helped by an acquisition. David Tepper’…
 
-- **[‘It’s like Tom Brady calling Raiders games’: The conflict in government stock ownership](https://finnhub.io/api/news?id=30f9ce14526e7302243f0d898f08fda8fa8b90467a688b677a712bcac4432bac)**  
-*Yahoo · 4h前*  
-When the government owns part of a company, can it still regulate it fairly? On the latest episode of “CNN Breaks It Down,” CNN Senior Reporter Matt Egan explai…
+- **[INTC Stock Slides Overnight: Intel Sees Nvidia Taking AI Server CPU Share — But Bets AI Agents Could Double Its Opportunity](https://finnhub.io/api/news?id=43de6704c5f5168dd53436c43f24e6549e88239836e4f88ed52559b5dc8941f1)**  
+*Yahoo · 8h前*  
+The firm sees AI agents eventually accounting for 50% of the server market, twice the 25% it expects for host chips.
 
 ---
 
@@ -59,4 +59,4 @@ When the government owns part of a company, can it still regulate it fairly? On 
 - [TradingView](https://www.tradingview.com/chart/?symbol=INTC)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-09 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-09 21:04 HKT*
