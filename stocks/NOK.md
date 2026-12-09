@@ -1,6 +1,6 @@
 # NOK — 諾基亞
 
-> 最後更新：2026-12-08 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-09 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$7.75** |
-| 今日變動 | ▼ $0.17　(-2.15%) |
+| 現價 | **$7.84** |
+| 今日變動 | ▲ $0.09　(+1.16%) |
 | 持倉數量 | 200 股 |
 | 平均成本 | $12.458 |
-| 未實現盈虧 | ▼ $942　(▼37.8%) |
+| 未實現盈虧 | ▼ $924　(▼37.1%) |
 
 ---
 
@@ -20,9 +20,9 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $8.43 | — |
-| Put Wall（支撐） | $7.00 | -9.7% |
-| Call Wall（阻力） | $10.00 | +29.0% |
+| Gamma Flip | $8.37 | — |
+| Put Wall（支撐） | $7.00 | -10.7% |
+| Call Wall（阻力） | $10.00 | +27.6% |
 
 **狀態：⚠️ 負Gamma區 🔵 中間地帶**
 
@@ -30,17 +30,16 @@
 
 ## 📰 最新新聞
 
+- **[Nokia Corporation reports changes in its own shares on 8 December 2026](https://finnhub.io/api/news?id=6c9e178a1fd5e97d9ff8f776e411f3652d363469ef540a03301f6dd24d92259b)**  
+*Fintel · 6h前*
+
 - **[Nokia: Crashing Below The Buy Zone](https://finnhub.io/api/news?id=ae8e980c3bc5f13af78302f10d76fe4c2bbae330b29afdc4e964d16418980502)**  
-*SeekingAlpha · 6h前*  
+*SeekingAlpha · 18h前*  
 The bull case for Nokia (NOK) stock: AI and cloud sales grew 123% year over year, with â¬1.5 billion in orders, while shares trade at 16x forward EPS.
 
-- **[Optical Communication and Networking Market Forecast to Grow from $26.3 Billion (2025) to $55.13 Billion by 2035, Profiling Huawei, Ciena, Nokia, Cisco & Other Key Players](https://finnhub.io/api/news?id=c2ad07db832c31b028ad7b42868b89babd988a933fe6a6c9da4e323c2f4524b6)**  
-*Yahoo · 22h前*  
-AI workloads, hyperscale data centers, 5G and passive optical network rollouts are driving demand, with optical fiber the fastest-growing component and Asia-Pac…
-
-- **[Ciena Stock Ahead of Q4 Earnings: Should You Buy, Hold or Sell?](https://finnhub.io/api/news?id=d29681417a038a5497f278748289c55a3dd696ab3168a127bdbf045fabaf3a6a)**  
+- **[Condoleezza Rice’s Warning to CEOs on Chinese AI](https://finnhub.io/api/news?id=75ad2504311c02377547a89ec9c7f39ab144215fa1f43bd0ff8fd7b7bc247da0)**  
 *Yahoo · 1d前*  
-CIEN heads into Q4 earnings with strong AI-driven optical demand and a growing backlog, but supply constraints and a premium valuation warrant caution.
+The former secretary of state said the potential savings of adopting Chinese open-source AI models come with national security risks that CEOs need to weigh.
 
 ---
 
@@ -48,7 +47,7 @@ CIEN heads into Q4 earnings with strong AI-driven optical demand and a growing b
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-08 | 監控 | $7.75 | — | 自動更新 |
+| 2026-12-09 | 監控 | $7.84 | — | 自動更新 |
 
 ---
 
@@ -59,4 +58,4 @@ CIEN heads into Q4 earnings with strong AI-driven optical demand and a growing b
 - [TradingView](https://www.tradingview.com/chart/?symbol=NOK)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-08 21:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-09 09:04 HKT*
