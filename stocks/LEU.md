@@ -1,6 +1,6 @@
 # LEU — Centrus Energy
 
-> 最後更新：2026-12-09 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-09 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -31,11 +31,11 @@
 ## 📰 最新新聞
 
 - **[Centrus Energy Corp. (LEU) Analyst/Investor Day Transcript](https://finnhub.io/api/news?id=f4a199610fb20f4643714064b98fc72bcc6aa5c6b087cbab77fe7ac430823820)**  
-*SeekingAlpha · 13h前*  
+*SeekingAlpha · 1d前*  
 Centrus Energy Corp. (LEU) Analyst/Investor Day December 7, 2026 9:00 AM ESTCompany ParticipantsNeal Nagarajan - Senior VP & Head of Investor...
 
 - **[Oklo Sinks 14% in a Week, NuScale Down 13%, as the AI Selloff Buries Oklo’s First Isotope Deal](https://finnhub.io/api/news?id=53b42c6591101b023dc0e4befa73e92a7d5f457e94259f4cbe9524f02f947992)**  
-*Yahoo · 14h前*  
+*Yahoo · 1d前*  
 Key TakeawaysOklo fell 14% in the past week, mostly on Dec. 4, when a report that OpenAI’s revenue had stalled hit AI-power stocks, including NuScale Power and …
 
 - **[Centrus Energy (LEU) Could Be 61% Undervalued As 2026 Guidance Moves Higher](https://finnhub.io/api/news?id=10137b2f00188527ac4e5e3a58965a1fc26245cba1d9a9f9c756ecfc7d9e8f7e)**  
@@ -59,4 +59,4 @@ Centrus Energy (LEU) lifted its full year 2026 earnings outlook, guiding for rev
 - [TradingView](https://www.tradingview.com/chart/?symbol=LEU)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-09 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-09 21:04 HKT*
