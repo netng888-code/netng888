@@ -1,6 +1,6 @@
 # AVGO — 博通
 
-> 最後更新：2026-12-09 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-09 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Can Adobe or Broadcom Stock Rebound as Q4 Earnings Approach?](https://finnhub.io/api/news?id=92f94f21b5dde68a200db4ad2906ea12a014757954afb1ae1a2fcf5d3ee37ebc)**  
-*Yahoo · 3h前*  
-With Adobe and Broadcom stock trading more than 35% below their 52-week highs, which tech giant offers more upside ahead of their Q4 results on Wednesday, Dec. …
+- **[AI Chips Today - Digital Realty Expands AI Infrastructure in Germany's Rhine-Ruhr Region](https://finnhub.io/api/news?id=2b8f8694f77ea31923495c19e923f4df089a69741a24766c11dad49ee29e7e43)**  
+*Yahoo · 1h前*  
+Digital Realty has announced a significant expansion in the Rhine-Ruhr region by acquiring a 65-acre parcel in Neuss, Germany, to develop a new data center camp…
 
-- **[Industrial Power over Ethernet Market Forecast to Grow from $4.1 Billion (2025) to $8.2 Billion by 2032, Profiling Cisco, Broadcom, Microchip, Texas Instruments & Other Key Players](https://finnhub.io/api/news?id=ef09cd7ce4c196d3312aaf39763cbecf8e3ac7fd0f3cbb285d422e4d11c0f5ab)**  
-*Yahoo · 4h前*  
-Industrial automation, Industry 4.0, edge computing and higher-power IEEE 802.3bt standards are driving adoption, with power sourcing equipment reaching $5.8 bi…
+- **[Where Does Your Gemini Question Go?](https://finnhub.io/api/news?id=ac147dfc189a0e567820f6d691c4225b1c6442d2d996d972d58c24fa95bfe78e)**  
+*Yahoo · 1h前*  
+Today's big story: Fed Hike, Shutdown Risk: Last Time, Stocks Fell 8.
 
-- **[President Trump's stocks are up in 2026, but crypto and Truth Social cost him $3 billion](https://finnhub.io/api/news?id=3f842e09c235a5b884bd295bcc9f5b0abfee114b6a6f875886cb8c3adc8d21c9)**  
-*Yahoo · 5h前*  
-Apple lifted Trump's index-like stock portfolio in 2026, but his crypto and Truth Social bets sank.
+- **[Josh Brown: “We’ve Probably Seen the Best of Times Already” for the AI Build-Out. Bad News for Nvidia](https://finnhub.io/api/news?id=ff6efb183a1bf39a8dbf3a5cb557c4049a2d0c890679def2650b214a74f03ed9)**  
+*Yahoo · 2h前*  
+Key TakeawaysJosh Brown said on CNBC’s Halftime Report that the AI build-out’s best days are probably behind it, and that investors won’t pay 20x to 30x 2027 ea…
 
 ---
 
@@ -59,4 +59,4 @@ Apple lifted Trump's index-like stock portfolio in 2026, but his crypto and Trut
 - [TradingView](https://www.tradingview.com/chart/?symbol=AVGO)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-09 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-09 21:04 HKT*
