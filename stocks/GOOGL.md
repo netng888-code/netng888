@@ -1,6 +1,6 @@
 # GOOGL — 谷歌-A
 
-> 最後更新：2026-12-09 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-09 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Satya Nadella Says “AI Safety Can’t Wait.” Microsoft Can Afford Rules That Slow OpenAI and Anthropic](https://finnhub.io/api/news?id=c4b800c6c734228ad77f09b8f4be253de6b87a8d13820895460ae8a36efdc64d)**  
-*Yahoo · 2h前*  
-Key TakeawaysOn Dec. 8, Microsoft called for AI safety rules, including government tests of frontier models and customer checks by cloud providers, and its stoc…
+- **[Where Does Your Gemini Question Go?](https://finnhub.io/api/news?id=ac147dfc189a0e567820f6d691c4225b1c6442d2d996d972d58c24fa95bfe78e)**  
+*Yahoo · 1h前*  
+Today's big story: Fed Hike, Shutdown Risk: Last Time, Stocks Fell 8.
 
-- **[Anthropic Limits Claude's Ability to Crack Cryptography](https://finnhub.io/api/news?id=2b64e22752c5451863f87c9fae45459e414c45f5c03f6c56e38f883fe4ec93d6)**  
-*Yahoo · 2h前*  
-Anthropic (NASDAQ: $ANT) has updated its usage policy to prohibit customers from using its Claude AI models to deve...
+- **[Meta Up 6%, Chipmakers Down 4%. AI Spending Slowing?](https://finnhub.io/api/news?id=e6dd35dadd6a359dae961366a125595a84bf4054104320a9bb265c62cf65b3ca)**  
+*Yahoo · 1h前*  
+Today's big story: Fed Hike, Shutdown Risk: Last Time, Stocks Fell 8.
 
-- **[“Do You Really Need an iPhone Anymore?” Asks M.G. Siegler. Apple Is Weighing an App Store for AI Agents](https://finnhub.io/api/news?id=f7d096809b49ce94152fca5cc55865199631e97734fd30ab99ab16e3880f63dd)**  
-*Yahoo · 3h前*  
-Key TakeawaysBloomberg’s Mark Gurman reported that Apple has discussed an app store for AI agents to protect an App Store business that brings in more than $20 …
+- **[Axios Co-Founder: “97% of the Country Right Now Doesn’t Pay a Penny for AI.” That’s Microsoft’s Real Problem](https://finnhub.io/api/news?id=e15e04e31766cf08ec1c22d8a67247e68ae61545366b1cb2dd3e106b9d60fc22)**  
+*Yahoo · 1h前*  
+Key TakeawaysJim VandeHei says 97% of the country pays nothing for AI, while Microsoft, Alphabet and Meta spent about $277 billion on capex. Microsoft has the m…
 
 ---
 
@@ -59,4 +59,4 @@ Key TakeawaysBloomberg’s Mark Gurman reported that Apple has discussed an app 
 - [TradingView](https://www.tradingview.com/chart/?symbol=GOOGL)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-09 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-09 21:04 HKT*
