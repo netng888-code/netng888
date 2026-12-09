@@ -1,6 +1,6 @@
 # PLTR — Palantir
 
-> 最後更新：2026-12-09 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-09 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Update: US Equity Indexes Rise as Tech Shares Jump Ahead of Nvidia's Quarterly Filing Deadline](https://finnhub.io/api/news?id=cf24d0b0ddb7426e9325c21f62fd9dcf9e8c0710f66bbd365b662acaa344684d)**  
-*Yahoo · 2h前*  
-(Updates with index/price moves, macroeconomic data, and company news from the first paragraph.)
+- **[Palantir (NASDAQ:PLTR): High-Growth Leadership and Strong Momentum Face a Cautious Market Backdrop](https://finnhub.io/api/news?id=0f8d34a64d175fc150a095cd06a7bba05835351a0c5bca30e32ebe1a3c8e0e20)**  
+*ChartMill · 2h前*  
+Palantir passes CAN SLIM growth and strength tests, but weak market trend and a volatile setup suggest waiting for a better entry.
 
-- **[Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead](https://finnhub.io/api/news?id=3971b1bd2642c992c71974839d830a15655d41f97ab687b21cff71bd8e64f35a)**  
+- **[The Inverse Cramer ETF Firm Just Filed a Fund That Rates CEOs’ Faces](https://finnhub.io/api/news?id=80c6ab3c325ae3b3519d66761d20245c772beec97544577c7520ec8b430f8327)**  
 *Yahoo · 3h前*  
-The major indexes face key support and resistance. A Fed rate hike and, probably, Nvidia's 10-Q filing are on tap.
+A Daily Show parody just became a real SEC filing, and the firm behind it has a track record of funds that fizzle. Tuttle's latest bet counts how often a CEO sa…
 
-- **[Billionaires Are Quietly Buying These 10 AI Stocks With a Little-Known Options Trick](https://finnhub.io/api/news?id=70687b139f861e976079f1b0184bb86c36563ec9b1f8b2458bd1d38864929f5e)**  
+- **[Palantir (PLTR) Stock Looks Expensive Even With Strong Cash Flow Hopes](https://finnhub.io/api/news?id=81d26d82401f0213d2a5665c946ba7df63e28c1c64f8d0b5273e2584f22646db)**  
 *Yahoo · 4h前*  
-A Bloomberg report published on December 6, 2026 said that stock market volatility has eased since the November selloff, yet some investors are preparing for a …
+Palantir Technologies has ridden a powerful artificial intelligence and defense software story, and with the stock now pricing in very large multi year gains, t…
 
 ---
 
@@ -59,4 +59,4 @@ A Bloomberg report published on December 6, 2026 said that stock market volatili
 - [TradingView](https://www.tradingview.com/chart/?symbol=PLTR)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-09 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-09 21:04 HKT*
