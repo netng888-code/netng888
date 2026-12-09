@@ -1,6 +1,6 @@
 # RKLB — Rocket Lab
 
-> 最後更新：2026-12-08 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-09 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$54.49** |
-| 今日變動 | ▼ $1.44　(-2.57%) |
+| 現價 | **$57.14** |
+| 今日變動 | ▲ $2.65　(+4.86%) |
 | 持倉數量 | 10 股 |
 | 平均成本 | $76.000 |
-| 未實現盈虧 | ▼ $215　(▼28.3%) |
+| 未實現盈虧 | ▼ $189　(▼24.8%) |
 
 ---
 
@@ -20,27 +20,27 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $57.91 | — |
-| Put Wall（支撐） | $50.00 | -8.2% |
-| Call Wall（阻力） | $65.00 | +19.3% |
+| Gamma Flip | $56.99 | — |
+| Put Wall（支撐） | $50.00 | -12.5% |
+| Call Wall（阻力） | $65.00 | +13.8% |
 
-**狀態：⚠️ 負Gamma區 🔵 中間地帶**
+**狀態：✅ 正Gamma區 🔵 中間地帶**
 
 ---
 
 ## 📰 最新新聞
 
-- **[Will Neutron Launch Delay Change Rocket Lab (RKLB) Narrative](https://finnhub.io/api/news?id=792394f0fa557e36042ebd1261ee6c93b6c11b3de0b944533f7c29d8e46c66b0)**  
-*Yahoo · 9h前*  
-Rocket Lab completed its 101st mission with the Night Owls Never Sleep Electron launch in September 2026, and confirmed that Neutron's first flight is now pushe…
+- **[NASA Selects Rocket Lab to Build, Launch and Operate GDC Spacecraft, First Step Toward Pioneering Heliophysics Constellation](https://finnhub.io/api/news?id=39f70bd5f68784cadd2ee5296189efab71328e7ac07c0efd374d4b5cfa03f1ec)**  
+*Yahoo · 2h前*  
+Mission will fly the first all-electric Photon spacecraft, propelled by Gauss thruster NASA Selects Rocket Lab to Build, Launch and Operate GDC Spacecraft, Firs…
 
-- **[Musk Says Starship Stacking Will Be “Fully Automated” and Cut to Under 5 Minutes](https://finnhub.io/api/news?id=5978fa7648dd89b36a3110452e8e02852c519cc77de455349fe534bfe715e19e)**  
-*Yahoo · 14h前*  
-Key TakeawaysElon Musk says Starship stacking will be fully automated and cut to under 5 minutes, from about 30 minutes for the main lift today. A faster stack …
+- **[Rocket Lab Will Use “50% of Neutron’s Capacity” for Its Own Satellites: Straight Out of the SpaceX Playbook](https://finnhub.io/api/news?id=d5b6a76d0d4ebdab732d13f79c28c60dfbcce38407d83eb311ce1eebedf05de3)**  
+*Yahoo · 4h前*  
+Key TakeawaysRocket Lab CEO Peter Beck says 50% of Neutron’s capacity will go to launching the company’s own spacecraft. SpaceX runs the same model, and it’s th…
 
-- **[Scott Galloway Wants SpaceX Nationalized: Musk Controls “Two-Thirds of the Active Satellites”](https://finnhub.io/api/news?id=2c0fb18785a10e64f834636cbc542a55a1868b36dfa4394798207c70e041f33a)**  
-*Yahoo · 18h前*  
-Key TakeawaysScott Galloway wants Washington to control SpaceX’s national security decisions, since Elon Musk controls two-thirds of the active satellites in or…
+- **[Scott Galloway Says Investors Paid “80 Times Revenue” for SpaceX. Gary Black Calls It Cheaper Than Tesla. Who’s Right?](https://finnhub.io/api/news?id=0bd41ee9edf16719b4e96c3a616688ffb6d7928992a0367004c438dcd7709207)**  
+*Yahoo · 4h前*  
+Key TakeawaysTesla and SpaceX called off merger talks on Dec. 7, so SpaceX now trades on its own valuation.
 
 ---
 
@@ -48,7 +48,7 @@ Key TakeawaysScott Galloway wants Washington to control SpaceX’s national secu
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-08 | 監控 | $54.49 | — | 自動更新 |
+| 2026-12-09 | 監控 | $57.14 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ Key TakeawaysScott Galloway wants Washington to control SpaceX’s national secu
 - [TradingView](https://www.tradingview.com/chart/?symbol=RKLB)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-08 21:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-09 09:04 HKT*
