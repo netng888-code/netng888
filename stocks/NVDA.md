@@ -1,6 +1,6 @@
 # NVDA — 英偉達
 
-> 最後更新：2026-12-09 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-09 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[1 Metric That Makes Nvidia a Screaming Buy for 2027](https://finnhub.io/api/news?id=9366ac041f7119811d7aa403161b2d82a686c2d8a28e3e86cf468930b21d9e9c)**  
+- **[Nvidia Has Given Up Nearly All of Its Gains Since Jensen Huang Came Back as CEO. Is This the Buying Opportunity of a Lifetime?](https://finnhub.io/api/news?id=80f6e216e8afc1d8c8e1fa64cad9b477116268443e123649e404bba62435daa7)**  
 *Yahoo · 1h前*  
-Nvidia trades at a dirt-cheap price tag.
+Nvidia’s sell-off is showing no signs of slowing down.
 
-- **[Why Super Micro Computer Stock Slumped Today](https://finnhub.io/api/news?id=c66239bb0bd1cfef308943f6facefbbc6ee06befa1c241b01b8b77aefc45cd4f)**  
-*Yahoo · 2h前*  
-Two former employees of the company were indicted by federal prosecutors.
+- **[AI Chips Today - Digital Realty Expands AI Infrastructure in Germany's Rhine-Ruhr Region](https://finnhub.io/api/news?id=2b8f8694f77ea31923495c19e923f4df089a69741a24766c11dad49ee29e7e43)**  
+*Yahoo · 1h前*  
+Digital Realty has announced a significant expansion in the Rhine-Ruhr region by acquiring a 65-acre parcel in Neuss, Germany, to develop a new data center camp…
 
-- **[Prediction: This Artificial Intelligence (AI) Memory Stock Will Go Parabolic After Dec. 17](https://finnhub.io/api/news?id=3befa6b4e670474c5f15da6658a8911610b3cc93a0c97d0becf9b5db025f29fd)**  
-*Yahoo · 2h前*  
-With shares nearly cut in half from their peak, Micron's upcoming earnings report could ignite an explosive rebound heading into 2027.
+- **[Where Does Your Gemini Question Go?](https://finnhub.io/api/news?id=ac147dfc189a0e567820f6d691c4225b1c6442d2d996d972d58c24fa95bfe78e)**  
+*Yahoo · 1h前*  
+Today's big story: Fed Hike, Shutdown Risk: Last Time, Stocks Fell 8.
 
 ---
 
@@ -59,4 +59,4 @@ With shares nearly cut in half from their peak, Micron's upcoming earnings repor
 - [TradingView](https://www.tradingview.com/chart/?symbol=NVDA)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-09 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-09 21:04 HKT*
