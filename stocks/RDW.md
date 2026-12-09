@@ -1,6 +1,6 @@
 # RDW — Redwire
 
-> 最後更新：2026-12-09 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-09 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -31,11 +31,11 @@
 ## 📰 最新新聞
 
 - **[HC Wainwright & Co. Assumes Redwire at Buy, Announces Price Target of $12](https://finnhub.io/api/news?id=038588d926d61ab9d21948078f97d90fea0ac0bff7da26dc6d360fb07a7e3ba1)**  
-*Benzinga · 1d前*  
+*Benzinga · 2d前*  
 HC Wainwright &amp; Co.  analyst Anand Balaji   assumes Redwire (NYSE:RDW) with a Buy rating and announces Price Target of $12.
 
 - **[Redwire (RDW) Dropped, What Is Behind The Latest Attention?](https://finnhub.io/api/news?id=4124719f2d3f2de1c625b1ff6a4f298c29ad397eefafedd0114233c0670fd2bc)**  
-*Yahoo · 2d前*  
+*Yahoo · 3d前*  
 Redwire (RDW) just reported a narrower third quarter loss than expected, with 5.4% year over year revenue growth, improved gross margins, and a record contracte…
 
 - **[Redwire (RDW) Stock Looks Rich Based On Its Sales Valuation](https://finnhub.io/api/news?id=b831e5be7c1a7af710c3e0013398832e5ee38a2c0bedd8780b7d1d5a00cceee6)**  
@@ -59,4 +59,4 @@ Redwire has seen its share price move around in recent years, which naturally ra
 - [TradingView](https://www.tradingview.com/chart/?symbol=RDW)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-09 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-09 21:04 HKT*
