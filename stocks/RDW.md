@@ -1,6 +1,6 @@
 # RDW — Redwire
 
-> 最後更新：2026-12-08 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-09 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$6.63** |
-| 今日變動 | ▼ $0.23　(-3.35%) |
+| 現價 | **$6.69** |
+| 今日變動 | ▲ $0.06　(+0.91%) |
 | 持倉數量 | 40 股 |
 | 平均成本 | $15.650 |
-| 未實現盈虧 | ▼ $361　(▼57.6%) |
+| 未實現盈虧 | ▼ $358　(▼57.3%) |
 
 ---
 
@@ -20,9 +20,9 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $7.38 | — |
-| Put Wall（支撐） | $6.50 | -2.0% |
-| Call Wall（阻力） | $8.00 | +20.7% |
+| Gamma Flip | $7.28 | — |
+| Put Wall（支撐） | $6.50 | -2.8% |
+| Call Wall（阻力） | $8.00 | +19.6% |
 
 **狀態：⚠️ 負Gamma區 🔵 中間地帶**
 
@@ -39,7 +39,7 @@ HC Wainwright &amp; Co.  analyst Anand Balaji   assumes Redwire (NYSE:RDW) with 
 Redwire (RDW) just reported a narrower third quarter loss than expected, with 5.4% year over year revenue growth, improved gross margins, and a record contracte…
 
 - **[Redwire (RDW) Stock Looks Rich Based On Its Sales Valuation](https://finnhub.io/api/news?id=b831e5be7c1a7af710c3e0013398832e5ee38a2c0bedd8780b7d1d5a00cceee6)**  
-*Yahoo · 2d前*  
+*Yahoo · 3d前*  
 Redwire has seen its share price move around in recent years, which naturally raises a question for anyone looking at the stock today. Is the current valuation …
 
 ---
@@ -48,7 +48,7 @@ Redwire has seen its share price move around in recent years, which naturally ra
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-08 | 監控 | $6.63 | — | 自動更新 |
+| 2026-12-09 | 監控 | $6.69 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ Redwire has seen its share price move around in recent years, which naturally ra
 - [TradingView](https://www.tradingview.com/chart/?symbol=RDW)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-08 21:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-09 09:04 HKT*
