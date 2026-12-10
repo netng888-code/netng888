@@ -1,6 +1,6 @@
 # INTC — 英特爾 Intel
 
-> 最後更新：2026-12-10 09:06 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-10 21:05 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,16 @@
 
 ## 📰 最新新聞
 
-- **[Intel Sees AI CPU Demand Surge, but Supply Constraints Threaten 2027 Growth](https://finnhub.io/api/news?id=eba15118ef1a9b7d7a04d95e77e06a09dd86d17318f48d6b2c1f9bcfd61fa729)**  
-*Yahoo · 2h前*  
-Intel (NASDAQ:INTC) continues to see strong demand for data center CPUs tied to artificial intelligence, but depleted inventories and production constraints wil…
+- **[Why Has Intel Stock Fallen So Far?](https://finnhub.io/api/news?id=9d391c48a95bd0eacaa280be0bc887431153f0e0ef121d1d47663d0a76e6d27e)**  
+*Yahoo · 1h前*  
+Intel stock has lost more than half its value since mid-June, while the S&P 500 slipped about 2% over the same months. The steepest single day was Friday, Octob…
 
-- **[The Fed's rate hike puts AI's debt-fueled boom under pressure](https://finnhub.io/api/news?id=10ca11dd2015dc0ad9e8c766e7c0989bfd7c888729891f619f3a98f8a6546acb)**  
-*Yahoo · 2h前*  
-The AI boom is getting more expensive. The Federal Reserve's latest quarter-point rate hike adds pressure to an industry increasingly reliant on borrowed money …
+- **[Intel's Correction Already Looks Attractive](https://finnhub.io/api/news?id=02f43fbe3f6584165a9376af868529db2c332f329b4a0a1904dbde4cc1ba98d8)**  
+*SeekingAlpha · 6h前*
 
-- **[How Nvidia's chips move across the world](https://finnhub.io/api/news?id=db3cd147abb928cb81259ed08c1fc8069ac80cf34da848a0c50f86f4490a1ee2)**  
-*Yahoo · 4h前*  
-Nvidia chips travel the world before they end up in data centers.
+- **[Intel Stock Has Been Cut in Half From a Record High for the 5th Time Since 1980. History Says How Long the Other 4 Comebacks Took.](https://finnhub.io/api/news?id=c533d9659e99fb0b0a8b6c168db36a8f7cf00cca5fc77fd0f7f553a5314c4acd)**  
+*Yahoo · 9h前*  
+The chipmaker made it back to a new high all four times, but one of those trips took almost 26 years.
 
 ---
 
@@ -59,4 +58,4 @@ Nvidia chips travel the world before they end up in data centers.
 - [TradingView](https://www.tradingview.com/chart/?symbol=INTC)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-10 09:06 HKT*
+*由 morning_monitor.py 自動生成　2026-12-10 21:05 HKT*
