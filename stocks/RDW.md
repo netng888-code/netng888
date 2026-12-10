@@ -1,6 +1,6 @@
 # RDW — Redwire
 
-> 最後更新：2026-12-10 09:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-10 21:05 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -31,11 +31,11 @@
 ## 📰 最新新聞
 
 - **[Can Redwire's Marine Corps Orders Strengthen Its Stalker UAS Business?](https://finnhub.io/api/news?id=f3339e707b3ca20262b91553e247fce8ec205e4389dff30c44d3b67f288743ee)**  
-*Yahoo · 13h前*  
+*Yahoo · 1d前*  
 RDW's Marine Corps orders support Stalker fleet upgrades and sustainment, reinforcing its defense relationship and opening opportunities for further business.
 
 - **[HC Wainwright & Co. Assumes Redwire at Buy, Announces Price Target of $12](https://finnhub.io/api/news?id=038588d926d61ab9d21948078f97d90fea0ac0bff7da26dc6d360fb07a7e3ba1)**  
-*Benzinga · 2d前*  
+*Benzinga · 3d前*  
 HC Wainwright &amp; Co.  analyst Anand Balaji   assumes Redwire (NYSE:RDW) with a Buy rating and announces Price Target of $12.
 
 ---
@@ -55,4 +55,4 @@ HC Wainwright &amp; Co.  analyst Anand Balaji   assumes Redwire (NYSE:RDW) with 
 - [TradingView](https://www.tradingview.com/chart/?symbol=RDW)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-10 09:05 HKT*
+*由 morning_monitor.py 自動生成　2026-12-10 21:05 HKT*
