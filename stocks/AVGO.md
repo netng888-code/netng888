@@ -1,6 +1,6 @@
 # AVGO — 博通
 
-> 最後更新：2026-12-10 09:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-10 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Broadcom Inc. Q4 2026 Earnings Call: Recap of $AVGO Earnings, Stock Forecast](https://finnhub.io/api/news?id=fd0a315563b9090eebe268460c1a81bc29de6123fbd3c122edb281a463220380)**  
+- **[Social Buzz: Wallstreetbets Stocks Mostly Lower Pre-Bell Thursday; Broadcom to Advance, Adobe to Decline](https://finnhub.io/api/news?id=ecd62ba519fc26f578efe1508369cad2752e9e4b5525b810750ee08dc1c205d5)**  
 *Yahoo · 1h前*  
-Broadcom’s XPU business is growing rapidly as investors diversify away from Nvidia, with high expectations for 2027 and 2028.
+The most-talked-about stocks in the Reddit subforum Wallstreetbets were mostly lower hours before Th
 
-- **[Meet My Top 5 AI Stocks for 2027](https://finnhub.io/api/news?id=ac84fb4e59a419236589d77afc73c36a750a11e33384d25f7f8768cc60bedcfe)**  
+- **[Broadcom Doubles Revenue and Expects to Do It Again](https://finnhub.io/api/news?id=5a59aeb1ac900783a815c46d6ca2f49d7eb8bcbcf9b3b0032695c4cf832416c8)**  
 *Yahoo · 1h前*  
-AI stocks sold off to end 2026; they could thrive next year.
+AI semiconductor revenue rose 245% to $22.3 billion, and Broadcom expects $26 billion this quarter
 
-- **[Broadcom (NASDAQ:AVGO) Rises After In-Line Q4, Solid Q1 Guidance, and $20B Buyback](https://finnhub.io/api/news?id=b319eacc8ce88678d47354731f9b18c80d3fdd8546a7993f7d3dff9808e1b979)**  
-*ChartMill · 2h前*  
-Broadcom's in-line Q4, upbeat Q1 guidance, 11% dividend hike and $20B buyback lifted shares after hours as AI chip revenue more than tripled.
+- **[Broadcom stock jumps as AI chip boom doubles sales and lifts guidance](https://finnhub.io/api/news?id=6ec8774da266676c9257c203aab20fbd65b6337a484212203ed7a3ecaad99a4f)**  
+*Yahoo · 1h前*  
+Broadcom soars on blowout quarter as AI semiconductor revenue surges
 
 ---
 
@@ -59,4 +59,4 @@ Broadcom's in-line Q4, upbeat Q1 guidance, 11% dividend hike and $20B buyback li
 - [TradingView](https://www.tradingview.com/chart/?symbol=AVGO)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-10 09:05 HKT*
+*由 morning_monitor.py 自動生成　2026-12-10 21:04 HKT*
