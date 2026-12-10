@@ -1,6 +1,6 @@
 # NVDA — 英偉達
 
-> 最後更新：2026-12-09 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-10 09:05 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$129.86** |
-| 今日變動 | ▼ $1.01　(-0.77%) |
+| 現價 | **$132.82** |
+| 今日變動 | ▲ $2.96　(+2.28%) |
 | 持倉數量 | 30 股 |
 | 平均成本 | $176.042 |
-| 未實現盈虧 | ▼ $1,385　(▼26.2%) |
+| 未實現盈虧 | ▼ $1,297　(▼24.6%) |
 
 ---
 
@@ -20,9 +20,9 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $144.20 | — |
-| Put Wall（支撐） | $120.00 | -7.6% |
-| Call Wall（阻力） | $170.00 | +30.9% |
+| Gamma Flip | $143.68 | — |
+| Put Wall（支撐） | $130.00 | -2.1% |
+| Call Wall（阻力） | $150.00 | +12.9% |
 
 **狀態：⚠️ 負Gamma區 🔵 中間地帶**
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Nvidia Has Given Up Nearly All of Its Gains Since Jensen Huang Came Back as CEO. Is This the Buying Opportunity of a Lifetime?](https://finnhub.io/api/news?id=80f6e216e8afc1d8c8e1fa64cad9b477116268443e123649e404bba62435daa7)**  
+- **[Jensen Huang to be paid $1 a year, Nvidia says in delayed filing](https://finnhub.io/api/news?id=34c291e7375098e143baeaf6bee44ba76b51319303ee02ec219f9f5f756eeec4)**  
 *Yahoo · 1h前*  
-Nvidia’s sell-off is showing no signs of slowing down.
+Quarterly report reveals new pay structure for CEO and retention bonuses for executives handling the scandal
 
-- **[AI Chips Today - Digital Realty Expands AI Infrastructure in Germany's Rhine-Ruhr Region](https://finnhub.io/api/news?id=2b8f8694f77ea31923495c19e923f4df089a69741a24766c11dad49ee29e7e43)**  
+- **[Nvidia cuts Jensen Huang’s pay to $1 in wake of ‘spy’ sex scandal](https://finnhub.io/api/news?id=8bb66f2952883e4373918338ae979f1d01d809e473e595edffa27bd629fb3a25)**  
 *Yahoo · 1h前*  
-Digital Realty has announced a significant expansion in the Rhine-Ruhr region by acquiring a 65-acre parcel in Neuss, Germany, to develop a new data center camp…
+Nvidia has cut Jensen Huang’s salary, the chief executive, to $1 in the wake of a crisis triggered by his relationship with an alleged Chinese spy.
 
-- **[Where Does Your Gemini Question Go?](https://finnhub.io/api/news?id=ac147dfc189a0e567820f6d691c4225b1c6442d2d996d972d58c24fa95bfe78e)**  
+- **[Broadcom Inc. Q4 2026 Earnings Call: Recap of $AVGO Earnings, Stock Forecast](https://finnhub.io/api/news?id=fd0a315563b9090eebe268460c1a81bc29de6123fbd3c122edb281a463220380)**  
 *Yahoo · 1h前*  
-Today's big story: Fed Hike, Shutdown Risk: Last Time, Stocks Fell 8.
+Broadcom’s XPU business is growing rapidly as investors diversify away from Nvidia, with high expectations for 2027 and 2028.
 
 ---
 
@@ -48,7 +48,7 @@ Today's big story: Fed Hike, Shutdown Risk: Last Time, Stocks Fell 8.
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-09 | 監控 | $129.86 | — | 自動更新 |
+| 2026-12-10 | 監控 | $132.82 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ Today's big story: Fed Hike, Shutdown Risk: Last Time, Stocks Fell 8.
 - [TradingView](https://www.tradingview.com/chart/?symbol=NVDA)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-09 21:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-10 09:05 HKT*
