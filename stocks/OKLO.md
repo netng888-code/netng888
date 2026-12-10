@@ -1,6 +1,6 @@
 # OKLO — Oklo Inc
 
-> 最後更新：2026-12-10 09:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-10 21:05 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
+- **[Romania’s Nuclearelectrica Just Dropped NuScale From Its Small Modular Reactor Project. The Stock Is Down 7%. Here’s What It Means for a 65-Year-Old With $100,000 in NuScale](https://finnhub.io/api/news?id=66014eb33c69bc67cf6efdbbec9fe35e9191b641b23b0d06766019d49e4b1f73)**  
+*Yahoo · 17h前*  
+Romania's state-owned nuclear producer just handed its small modular reactor project to a different American partner, and NuScale is taking the hit. NuScale Pow…
+
+- **[NNE Hits a 52-Week Low: Is Investor Patience Running Out?](https://finnhub.io/api/news?id=f9a72821f1e81e9365d2ec2df8678608673ef1146c83284b4e2522eaebe990af)**  
+*Yahoo · 19h前*  
+NANO Nuclear Energy's liquidity and KRONOS milestones offer support, but widening losses and a long commercialization timeline keep execution in focus.
+
 - **[Oklo's Zeno Power Deals Open New Growth Avenue in Space Energy](https://finnhub.io/api/news?id=1c1bdc5bb333943be1beba38b97aa3390b1be7ffb9775e5344acee7809ca4656)**  
 *Yahoo · 1d前*  
 OKLO's multimillion-dollar Zeno Power deals open a new growth avenue in lunar energy, expanding its commercial reach beyond terrestrial nuclear power.
-
-- **[Oklo Sinks 14% in a Week, NuScale Down 13%, as the AI Selloff Buries Oklo’s First Isotope Deal](https://finnhub.io/api/news?id=53b42c6591101b023dc0e4befa73e92a7d5f457e94259f4cbe9524f02f947992)**  
-*Yahoo · 1d前*  
-Key TakeawaysOklo fell 14% in the past week, mostly on Dec. 4, when a report that OpenAI’s revenue had stalled hit AI-power stocks, including NuScale Power and …
-
-- **[Nasdaq Futures Struggle To Rebound After Tech Rout On AI Jitters, Fed Rate Hike Concerns: TSLA, OKLO, COGT, SOXX In Focus](https://finnhub.io/api/news?id=8ce674db23f8435436c32a3e8b0d2d5e623ab7cb65b60f3334cc1fa90cd3c04b)**  
-*Yahoo · 1d前*  
-On Monday, the technology trade on Wall Street took a sharp hit amid the ongoing Nvidia scandal and the end of potential merger talks between Tesla and SpaceX.
 
 ---
 
@@ -59,4 +59,4 @@ On Monday, the technology trade on Wall Street took a sharp hit amid the ongoing
 - [TradingView](https://www.tradingview.com/chart/?symbol=OKLO)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-10 09:05 HKT*
+*由 morning_monitor.py 自動生成　2026-12-10 21:05 HKT*
