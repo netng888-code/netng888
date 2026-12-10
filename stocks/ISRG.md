@@ -1,6 +1,6 @@
 # ISRG — 直覺外科公司
 
-> 最後更新：2026-12-10 09:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-10 21:05 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
+- **[Intuitive Surgical (ISRG) Faces A Valuation Test After Instrument Price Cuts](https://finnhub.io/api/news?id=1690844b10ffb7ee629cea49801e502316665f46f7eccc62c03b285a32326083)**  
+*Yahoo · 8h前*  
+Intuitive Surgical (ISRG) recently told hospitals it will start lowering prices on select da Vinci instruments beginning in the first half of 2027. This shift p…
+
+- **[How Investors May Respond To Intuitive Surgical (ISRG) Instrument Price Cuts](https://finnhub.io/api/news?id=f82ea86f3bfe44cce5f1198b77256e791392ec1677ccfa387f401dccc23db3b6)**  
+*Yahoo · 10h前*  
+Intuitive Surgical plans to cut prices on selected da Vinci instruments for cost sensitive, high volume benign procedures. Management expects this to reduce rev…
+
 - **[Intuitive Surgical, Inc. (ISRG) Stock Sinks As Market Gains: What You Should Know](https://finnhub.io/api/news?id=b06e4cce7d2ae2da54f46d5c0437ada5f14df958441da1a101f8909c99fe58f8)**  
-*Yahoo · 3h前*  
+*Yahoo · 15h前*  
 In the most recent trading session, Intuitive Surgical, Inc. (ISRG) closed at $412.63, indicating a -2.49% shift from the previous trading day.
-
-- **[S&P 500 Top Movers: Synopsys and Micron Lead Dec. 9 Gains, Okta and Adobe Fall](https://finnhub.io/api/news?id=6d0c625b80e4e188b51e5da6a150b8cd31b5da194e0648e7431c0b78ca54cc47)**  
-*ChartMill · 4h前*  
-S&P 500 top movers for Dec. 9, 2026: Synopsys and Micron led gains up to 8.73%, while Okta and Adobe paced losses down to 5.95% in the US session.
-
-- **[AI in Operating Room Market Forecast to Grow from $1.9 Billion (2025) to $8.89 Billion by 2031, Profiling Intuitive Surgical, Medtronic, Stryker & 22 Other Key Players](https://finnhub.io/api/news?id=f8a081430561ee622cc38d2f4c3c61cff2938e26b79c92ef8d7c83cc32a26cdb)**  
-*Yahoo · 9h前*  
-Robotic-assisted surgery and real-time decision support drive demand, with hardware holding 45.25% of revenue in 2025 and Asia-Pacific set to grow fastest at a …
 
 ---
 
@@ -59,4 +59,4 @@ Robotic-assisted surgery and real-time decision support drive demand, with hardw
 - [TradingView](https://www.tradingview.com/chart/?symbol=ISRG)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-10 09:05 HKT*
+*由 morning_monitor.py 自動生成　2026-12-10 21:05 HKT*
