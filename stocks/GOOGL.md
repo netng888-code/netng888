@@ -1,6 +1,6 @@
 # GOOGL — 谷歌-A
 
-> 最後更新：2026-12-10 09:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-10 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Why Bitcoin Is Gaining Again](https://finnhub.io/api/news?id=d4c920e014f79229614ad263bb52c084e3a90afd931f2ed03de13fe09bbef598)**  
+- **[A non-biologist's AI found 235,000 new species of bacteria](https://finnhub.io/api/news?id=710a8d82488b23ba6a2e1c91ae3347b23e39566fe0276a3db50c16c0534335a9)**  
 *Yahoo · 1h前*  
-A new Google paper says future quantum computers could crack a bitcoin key in about 21 seconds. Bitcoin rallied anyway.
+Ryan Xu, a machine learning engineer who isn't a biologist, used AI agents and public DNA data to put forward more than 235,000 candidate new species of bacteri…
 
-- **[Why Broadcom's Record Quarter Leaves Its $115 Billion AI Target in Question](https://finnhub.io/api/news?id=bdf386c5b3da7e3f4100f9eefd0816a4ebbf89918bc9355f0fe5bde0b2a38fba)**  
-*Yahoo · 2h前*  
-Broadcom AI chip sales hit a record $22.3 billion, but its earnings release left the $115 billion 2027 target open.
+- **[Social Buzz: Wallstreetbets Stocks Mostly Lower Pre-Bell Thursday; Broadcom to Advance, Adobe to Decline](https://finnhub.io/api/news?id=ecd62ba519fc26f578efe1508369cad2752e9e4b5525b810750ee08dc1c205d5)**  
+*Yahoo · 1h前*  
+The most-talked-about stocks in the Reddit subforum Wallstreetbets were mostly lower hours before Th
 
-- **[Billionaire Seth Klarman Trusts This Stock: Should You Buy?](https://finnhub.io/api/news?id=949de98c41b156b9a81c5ecfe2588333fe542862fed59f8de439d12faec6752c)**  
-*Yahoo · 2h前*  
-We just published the list of the 77% Conviction: The 10 Stocks Billionaire Seth Klarman Trusts With Nearly His Entire 13F Portfolio and Alphabet Inc. (NASDAQ:G…
+- **[The Dip Is Here: 2 AI Power Stocks Down More Than 45% That I'd Buy Before 2027](https://finnhub.io/api/news?id=a9e48a2cc0376545c95ed27e7390e752e7d0d000b3c050d4c787d27bdff732c1)**  
+*Yahoo · 1h前*  
+The recent sell-off gives investors an opportunity to scoop up these two AI pick-and-shovel stocks.
 
 ---
 
@@ -59,4 +59,4 @@ We just published the list of the 77% Conviction: The 10 Stocks Billionaire Seth
 - [TradingView](https://www.tradingview.com/chart/?symbol=GOOGL)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-10 09:05 HKT*
+*由 morning_monitor.py 自動生成　2026-12-10 21:04 HKT*
