@@ -1,6 +1,6 @@
 # PLTR — Palantir
 
-> 最後更新：2026-12-09 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-10 09:05 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$184.42** |
-| 今日變動 | ▲ $6.86　(+3.86%) |
+| 現價 | **$188.41** |
+| 今日變動 | ▲ $3.99　(+2.16%) |
 | 持倉數量 | 6 股 |
 | 平均成本 | $127.304 |
-| 未實現盈虧 | ▲ $343　(▲44.9%) |
+| 未實現盈虧 | ▲ $367　(▲48.0%) |
 
 ---
 
@@ -20,9 +20,9 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $165.64 | — |
-| Put Wall（支撐） | $170.00 | -7.8% |
-| Call Wall（阻力） | $185.00 | +0.3% |
+| Gamma Flip | $167.50 | — |
+| Put Wall（支撐） | $180.00 | -4.5% |
+| Call Wall（阻力） | $190.00 | +0.8% |
 
 **狀態：✅ 正Gamma區 🔴 逼近Call牆**
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Palantir (NASDAQ:PLTR): High-Growth Leadership and Strong Momentum Face a Cautious Market Backdrop](https://finnhub.io/api/news?id=0f8d34a64d175fc150a095cd06a7bba05835351a0c5bca30e32ebe1a3c8e0e20)**  
-*ChartMill · 2h前*  
-Palantir passes CAN SLIM growth and strength tests, but weak market trend and a volatile setup suggest waiting for a better entry.
-
-- **[The Inverse Cramer ETF Firm Just Filed a Fund That Rates CEOs’ Faces](https://finnhub.io/api/news?id=80c6ab3c325ae3b3519d66761d20245c772beec97544577c7520ec8b430f8327)**  
+- **[Dow Jones Futures: Nvidia 10-Q Filing, Broadcom Earnings In Focus After Stocks Rally Off Fed Lows](https://finnhub.io/api/news?id=8ad6b98bb2a915aab964b2e14c60514d343992543b7ec71b4712ea1053892ddf)**  
 *Yahoo · 3h前*  
-A Daily Show parody just became a real SEC filing, and the firm behind it has a track record of funds that fizzle. Tuttle's latest bet counts how often a CEO sa…
+The Fed signaled more rate hikes but stocks erased solid intraday losses. The Nvidia 10-Q filing is key. Broadcom rose on earnings.
 
-- **[Palantir (PLTR) Stock Looks Expensive Even With Strong Cash Flow Hopes](https://finnhub.io/api/news?id=81d26d82401f0213d2a5665c946ba7df63e28c1c64f8d0b5273e2584f22646db)**  
+- **[Palantir Technologies Inc. (PLTR) Beats Stock Market Upswing: What Investors Need to Know](https://finnhub.io/api/news?id=317d6925d40e0aeb07e36098aa367944edc4905b0dcdb52e57888ffd8c5f1834)**  
+*Yahoo · 3h前*  
+In the latest trading session, Palantir Technologies Inc. (PLTR) closed at $188.41, marking a +2.16% move from the previous day.
+
+- **[10 Tech Stocks Insiders Are Selling Right Now](https://finnhub.io/api/news?id=cba80f9377a6221c9452b279d0aa68dffd9bb55a706d537ec8ae70a250946635)**  
 *Yahoo · 4h前*  
-Palantir Technologies has ridden a powerful artificial intelligence and defense software story, and with the stock now pricing in very large multi year gains, t…
+A cloud networking company’s chairperson and chief executive reported selling $327.68 million of her company’s stock between November 25 and December 3, 2026, a…
 
 ---
 
@@ -48,7 +48,7 @@ Palantir Technologies has ridden a powerful artificial intelligence and defense 
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-09 | 監控 | $184.42 | — | 自動更新 |
+| 2026-12-10 | 監控 | $188.41 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ Palantir Technologies has ridden a powerful artificial intelligence and defense 
 - [TradingView](https://www.tradingview.com/chart/?symbol=PLTR)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-09 21:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-10 09:05 HKT*
