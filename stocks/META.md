@@ -1,6 +1,6 @@
 # META — Meta Platforms
 
-> 最後更新：2026-12-09 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-10 09:05 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$660.62** |
-| 今日變動 | ▲ $10.02　(+1.54%) |
+| 現價 | **$651.17** |
+| 今日變動 | ▼ $9.45　(-1.43%) |
 | 持倉數量 | 3 股 |
 | 平均成本 | $606.333 |
-| 未實現盈虧 | ▲ $163　(▲9.0%) |
+| 未實現盈虧 | ▲ $135　(▲7.4%) |
 
 ---
 
@@ -20,9 +20,9 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $614.53 | — |
-| Put Wall（支撐） | $600.00 | -9.2% |
-| Call Wall（阻力） | $700.00 | +6.0% |
+| Gamma Flip | $613.46 | — |
+| Put Wall（支撐） | $600.00 | -7.9% |
+| Call Wall（阻力） | $700.00 | +7.5% |
 
 **狀態：✅ 正Gamma區 🔵 中間地帶**
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Meta Up 6%, Chipmakers Down 4%. AI Spending Slowing?](https://finnhub.io/api/news?id=e6dd35dadd6a359dae961366a125595a84bf4054104320a9bb265c62cf65b3ca)**  
-*Yahoo · 1h前*  
-Today's big story: Fed Hike, Shutdown Risk: Last Time, Stocks Fell 8.
+- **[Meta Platforms (META) Stock Sinks As Market Gains: Here's Why](https://finnhub.io/api/news?id=e34b1fb58725913e47b14d515bc9102b73313663241509c4ba63d26263602571)**  
+*Yahoo · 3h前*  
+Meta Platforms (META) concluded the recent trading session at $651.17, signifying a -1.43% move from its prior day's close.
 
-- **[Axios Co-Founder: “97% of the Country Right Now Doesn’t Pay a Penny for AI.” That’s Microsoft’s Real Problem](https://finnhub.io/api/news?id=e15e04e31766cf08ec1c22d8a67247e68ae61545366b1cb2dd3e106b9d60fc22)**  
-*Yahoo · 1h前*  
-Key TakeawaysJim VandeHei says 97% of the country pays nothing for AI, while Microsoft, Alphabet and Meta spent about $277 billion on capex. Microsoft has the m…
+- **[Deirdre Bosa on what the Fed's 25 bps hike means for AI stocks](https://finnhub.io/api/news?id=7498396c974d2046a8a1513ecc396f212ef0da5a0eaca463785b7ec6c20d5a14)**  
+*Yahoo · 3h前*  
+Deirdre Bosa opens her show, Deirdre Bosa Live, by breaking down what the Fed's 25 basis point rate hike means for the AI trade going forward, and whether the m…
 
-- **[Should AppLovin Stock's Jump Change Your View?](https://finnhub.io/api/news?id=9c4af759eba4c873f8bcf22738376e583f6158326d97d846d018818ee5434cf8)**  
-*Yahoo · 1h前*  
-If you own AppLovin stock, or nearly bought it, you've watched the shares climb about 42% from September 9 to December 8, while the S&P 500 slipped about 5%. In…
+- **[Meta Platforms (META) Moves Deeper Into AI Coding Tools](https://finnhub.io/api/news?id=a782f711d9e531876e79f007a2728ff160b5d42f143e362fb3bbfbcd7381049f)**  
+*Yahoo · 3h前*  
+Meta Platforms (NasdaqGS:META) agreed to acquire Conductor, a startup focused on coordinating multiple AI coding assistants for software engineers. Conductor's …
 
 ---
 
@@ -48,7 +48,7 @@ If you own AppLovin stock, or nearly bought it, you've watched the shares climb 
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-09 | 監控 | $660.62 | — | 自動更新 |
+| 2026-12-10 | 監控 | $651.17 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ If you own AppLovin stock, or nearly bought it, you've watched the shares climb 
 - [TradingView](https://www.tradingview.com/chart/?symbol=META)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-09 21:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-10 09:05 HKT*
