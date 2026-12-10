@@ -1,6 +1,6 @@
 # RKLB — Rocket Lab
 
-> 最後更新：2026-12-09 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-10 09:05 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$57.14** |
-| 今日變動 | ▲ $2.65　(+4.86%) |
+| 現價 | **$58.06** |
+| 今日變動 | ▲ $0.92　(+1.61%) |
 | 持倉數量 | 10 股 |
 | 平均成本 | $76.000 |
-| 未實現盈虧 | ▼ $189　(▼24.8%) |
+| 未實現盈虧 | ▼ $179　(▼23.6%) |
 
 ---
 
@@ -20,9 +20,9 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $56.99 | — |
-| Put Wall（支撐） | $50.00 | -12.5% |
-| Call Wall（阻力） | $65.00 | +13.8% |
+| Gamma Flip | $56.23 | — |
+| Put Wall（支撐） | $50.00 | -13.9% |
+| Call Wall（阻力） | $60.00 | +3.3% |
 
 **狀態：✅ 正Gamma區 🔵 中間地帶**
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[RKLB Stock Slips Overnight Despite NASA Contract Win — Retail Bulls See More To The Deal Than Its $37M Price Tag](https://finnhub.io/api/news?id=60c894cac05a53db8c56e8099b0d4bdd0baf50a0071cc9e9b093e33be80570b9)**  
-*Yahoo · 9h前*  
-Rocket Lab will build its first all-electric Photon spacecraft, launch it on its Electron rocket and operate it in orbit.
+- **[Cathie Wood makes a surprising shift from Nvidia to AMD](https://finnhub.io/api/news?id=f269139bfc852a3075cdce3f270932b6201a4dbf4553bb7f7f89fdf43889589a)**  
+*Yahoo · 4h前*  
+ARK Invest increases its exposure to AMD, Rocket Lab and Tesla while reducing holdings in Nvidia and other technology companies.
 
-- **[NASA Selects Rocket Lab to Build, Launch and Operate GDC Spacecraft, First Step Toward Pioneering Heliophysics Constellation](https://finnhub.io/api/news?id=39f70bd5f68784cadd2ee5296189efab71328e7ac07c0efd374d4b5cfa03f1ec)**  
-*Yahoo · 14h前*  
-Mission will fly the first all-electric Photon spacecraft, propelled by Gauss thruster NASA Selects Rocket Lab to Build, Launch and Operate GDC Spacecraft, Firs…
+- **[Cathie Wood’s ARK Invest Buys AMD, RKLB, and More; Offloads NVDA Shares](https://finnhub.io/api/news?id=008390fa9d4e3337f74a42a0df59188219848554754628eee97201ae38ebc4d6)**  
+*Yahoo · 4h前*  
+Cathie Wood’s ARK Invest bought shares of Advanced Micro Devices (AMD) and Rocket Lab (RKLB) on Tuesday, December 8. The investment firm also bought shares of T…
 
-- **[Rocket Lab Will Use “50% of Neutron’s Capacity” for Its Own Satellites: Straight Out of the SpaceX Playbook](https://finnhub.io/api/news?id=d5b6a76d0d4ebdab732d13f79c28c60dfbcce38407d83eb311ce1eebedf05de3)**  
-*Yahoo · 16h前*  
-Key TakeawaysRocket Lab CEO Peter Beck says 50% of Neutron’s capacity will go to launching the company’s own spacecraft. SpaceX runs the same model, and it’s th…
+- **[Rocket Lab Is Down More Than 60% and Still Isn't Cheap. Here's the Price Where the Math Starts to Work.](https://finnhub.io/api/news?id=ae82d8384bb926e33acb3da0af379e7d20b2816a079f2863b962950f394f6a19)**  
+*Yahoo · 5h前*  
+The space services company could struggle to justify its premium valuation.
 
 ---
 
@@ -48,7 +48,7 @@ Key TakeawaysRocket Lab CEO Peter Beck says 50% of Neutron’s capacity will go 
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-09 | 監控 | $57.14 | — | 自動更新 |
+| 2026-12-10 | 監控 | $58.06 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ Key TakeawaysRocket Lab CEO Peter Beck says 50% of Neutron’s capacity will go 
 - [TradingView](https://www.tradingview.com/chart/?symbol=RKLB)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-09 21:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-10 09:05 HKT*
