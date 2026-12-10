@@ -1,6 +1,6 @@
 # NVDA — 英偉達
 
-> 最後更新：2026-12-10 09:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-10 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Jensen Huang to be paid $1 a year, Nvidia says in delayed filing](https://finnhub.io/api/news?id=34c291e7375098e143baeaf6bee44ba76b51319303ee02ec219f9f5f756eeec4)**  
+- **[Social Buzz: Wallstreetbets Stocks Mostly Lower Pre-Bell Thursday; Broadcom to Advance, Adobe to Decline](https://finnhub.io/api/news?id=ecd62ba519fc26f578efe1508369cad2752e9e4b5525b810750ee08dc1c205d5)**  
 *Yahoo · 1h前*  
-Quarterly report reveals new pay structure for CEO and retention bonuses for executives handling the scandal
+The most-talked-about stocks in the Reddit subforum Wallstreetbets were mostly lower hours before Th
 
-- **[Nvidia cuts Jensen Huang’s pay to $1 in wake of ‘spy’ sex scandal](https://finnhub.io/api/news?id=8bb66f2952883e4373918338ae979f1d01d809e473e595edffa27bd629fb3a25)**  
+- **[Nvidia Shares in Spotlight as Jensen Huang Agrees to $1 Annual Salary](https://finnhub.io/api/news?id=199a465fedcea957218360ac9efc3badc42b6261a0db05fbd96c398bd59d7fd1)**  
 *Yahoo · 1h前*  
-Nvidia has cut Jensen Huang’s salary, the chief executive, to $1 in the wake of a crisis triggered by his relationship with an alleged Chinese spy.
+Nvidia CEO Jensen Huang Forfeits $189 Million in Stock Awards in Stunning Pay Move
 
-- **[Broadcom Inc. Q4 2026 Earnings Call: Recap of $AVGO Earnings, Stock Forecast](https://finnhub.io/api/news?id=fd0a315563b9090eebe268460c1a81bc29de6123fbd3c122edb281a463220380)**  
+- **[Nvidia chip prices surge in China black market amid U.S. export curbs - Bloomberg](https://finnhub.io/api/news?id=09529c128d91982a7828c766ed94da627c9569bcf83e54621bfdc17a7f6b2d00)**  
 *Yahoo · 1h前*  
-Broadcom’s XPU business is growing rapidly as investors diversify away from Nvidia, with high expectations for 2027 and 2028.
+Investing.com - A fresh drive by the Trump administration to crack down on China’s access to advanced artificial intelligence chips has sent black-market costs …
 
 ---
 
@@ -59,4 +59,4 @@ Broadcom’s XPU business is growing rapidly as investors diversify away from Nv
 - [TradingView](https://www.tradingview.com/chart/?symbol=NVDA)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-10 09:05 HKT*
+*由 morning_monitor.py 自動生成　2026-12-10 21:04 HKT*
