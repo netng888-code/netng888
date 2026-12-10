@@ -1,6 +1,6 @@
 # META — Meta Platforms
 
-> 最後更新：2026-12-10 09:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-10 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Meta Platforms (META) Stock Sinks As Market Gains: Here's Why](https://finnhub.io/api/news?id=e34b1fb58725913e47b14d515bc9102b73313663241509c4ba63d26263602571)**  
-*Yahoo · 3h前*  
-Meta Platforms (META) concluded the recent trading session at $651.17, signifying a -1.43% move from its prior day's close.
+- **[Oklo Stock Could Have a Major Catalyst That Investors Aren’t Fully Appreciating](https://finnhub.io/api/news?id=10f87a6ab322ea6c30491d05818251ba87d522c2bca2beebbf92ce1afa12f67b)**  
+*Yahoo · 0h前*  
+Oklo has lost about three quarters of its value this year, yet cash covers most of its market cap and a stack of 2027 milestones looms. Could a stock this beate…
 
-- **[Deirdre Bosa on what the Fed's 25 bps hike means for AI stocks](https://finnhub.io/api/news?id=7498396c974d2046a8a1513ecc396f212ef0da5a0eaca463785b7ec6c20d5a14)**  
-*Yahoo · 3h前*  
-Deirdre Bosa opens her show, Deirdre Bosa Live, by breaking down what the Fed's 25 basis point rate hike means for the AI trade going forward, and whether the m…
+- **[I Analyzed the Top Holdings for 16 of Wall Street's Savviest Billionaire Money Managers -- These 2 AI Stocks Appear Most Often](https://finnhub.io/api/news?id=fd69fa782f3fb068f9cffab72a6a07e5904348625d91fb8e9a4b27daaeda9aae)**  
+*Yahoo · 0h前*  
+Two companies with sustainable moats and clear artificial intelligence (AI) ambitions are commonly found in the portfolios of Wall Street’s leading asset manage…
 
-- **[Meta Platforms (META) Moves Deeper Into AI Coding Tools](https://finnhub.io/api/news?id=a782f711d9e531876e79f007a2728ff160b5d42f143e362fb3bbfbcd7381049f)**  
-*Yahoo · 3h前*  
-Meta Platforms (NasdaqGS:META) agreed to acquire Conductor, a startup focused on coordinating multiple AI coding assistants for software engineers. Conductor's …
+- **[Retail investors have a lot of AI exposure](https://finnhub.io/api/news?id=46bf80e9dfe90c57d91ff95179e367e97d08bee64d42e91e055d80501e927b37)**  
+*Yahoo · 0h前*  
+AI-related stocks accounted for about a third of the average individual investment portfolio in September, according to a study of nearly 450,000 retail account…
 
 ---
 
@@ -59,4 +59,4 @@ Meta Platforms (NasdaqGS:META) agreed to acquire Conductor, a startup focused on
 - [TradingView](https://www.tradingview.com/chart/?symbol=META)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-10 09:05 HKT*
+*由 morning_monitor.py 自動生成　2026-12-10 21:04 HKT*
