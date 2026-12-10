@@ -1,6 +1,6 @@
 # INTC — 英特爾 Intel
 
-> 最後更新：2026-12-09 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-10 09:06 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$55.35** |
-| 今日變動 | ▼ $0.29　(-0.52%) |
+| 現價 | **$57.55** |
+| 今日變動 | ▲ $2.20　(+3.97%) |
 | 持倉數量 | 10 股 |
 | 平均成本 | $107.000 |
-| 未實現盈虧 | ▼ $516　(▼48.3%) |
+| 未實現盈虧 | ▼ $494　(▼46.2%) |
 
 ---
 
@@ -20,27 +20,27 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $59.84 | — |
-| Put Wall（支撐） | $55.00 | -0.6% |
-| Call Wall（阻力） | $60.00 | +8.4% |
+| Gamma Flip | $59.19 | — |
+| Put Wall（支撐） | $55.00 | -4.4% |
+| Call Wall（阻力） | $60.00 | +4.3% |
 
-**狀態：⚠️ 負Gamma區 🟢 逼近Put牆支撐**
+**狀態：⚠️ 負Gamma區 🔵 中間地帶**
 
 ---
 
 ## 📰 最新新聞
 
-- **[Big Tech AI spending on track to top $1 trillion, rivaling dot-com telecom boom: Chart of the Day](https://finnhub.io/api/news?id=7f8386d0db4016a2bc8ae57f6bc8e6b7ba39005bbfc52c4b1554551b02d82a1e)**  
+- **[Intel Sees AI CPU Demand Surge, but Supply Constraints Threaten 2027 Growth](https://finnhub.io/api/news?id=eba15118ef1a9b7d7a04d95e77e06a09dd86d17318f48d6b2c1f9bcfd61fa729)**  
 *Yahoo · 2h前*  
-Telecom stocks peaked more than a year before telecom spending did, a lesson for anyone holding Big Tech now.
+Intel (NASDAQ:INTC) continues to see strong demand for data center CPUs tied to artificial intelligence, but depleted inventories and production constraints wil…
 
-- **[David Tepper and 108 Other Big Funds Piled Into Chip Stocks. SiTime Is 56% Below Its High. Time to Buy?](https://finnhub.io/api/news?id=b6324ab80f83f4f6c64a78962df6f2e9d9ae27618fe2185c6ceba6fb62f1a819)**  
-*Yahoo · 3h前*  
-Key TakeawaysSiTime (SITM) has fallen sharply from its 52-week high despite reporting 257% third-quarter revenue growth, helped by an acquisition. David Tepper’…
+- **[The Fed's rate hike puts AI's debt-fueled boom under pressure](https://finnhub.io/api/news?id=10ca11dd2015dc0ad9e8c766e7c0989bfd7c888729891f619f3a98f8a6546acb)**  
+*Yahoo · 2h前*  
+The AI boom is getting more expensive. The Federal Reserve's latest quarter-point rate hike adds pressure to an industry increasingly reliant on borrowed money …
 
-- **[INTC Stock Slides Overnight: Intel Sees Nvidia Taking AI Server CPU Share — But Bets AI Agents Could Double Its Opportunity](https://finnhub.io/api/news?id=43de6704c5f5168dd53436c43f24e6549e88239836e4f88ed52559b5dc8941f1)**  
-*Yahoo · 8h前*  
-The firm sees AI agents eventually accounting for 50% of the server market, twice the 25% it expects for host chips.
+- **[How Nvidia's chips move across the world](https://finnhub.io/api/news?id=db3cd147abb928cb81259ed08c1fc8069ac80cf34da848a0c50f86f4490a1ee2)**  
+*Yahoo · 4h前*  
+Nvidia chips travel the world before they end up in data centers.
 
 ---
 
@@ -48,7 +48,7 @@ The firm sees AI agents eventually accounting for 50% of the server market, twic
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-09 | 監控 | $55.35 | — | 自動更新 |
+| 2026-12-10 | 監控 | $57.55 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ The firm sees AI agents eventually accounting for 50% of the server market, twic
 - [TradingView](https://www.tradingview.com/chart/?symbol=INTC)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-09 21:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-10 09:06 HKT*
