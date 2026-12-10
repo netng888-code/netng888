@@ -1,6 +1,6 @@
 # PLTR — Palantir
 
-> 最後更新：2026-12-10 09:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-10 21:05 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Dow Jones Futures: Nvidia 10-Q Filing, Broadcom Earnings In Focus After Stocks Rally Off Fed Lows](https://finnhub.io/api/news?id=8ad6b98bb2a915aab964b2e14c60514d343992543b7ec71b4712ea1053892ddf)**  
-*Yahoo · 3h前*  
-The Fed signaled more rate hikes but stocks erased solid intraday losses. The Nvidia 10-Q filing is key. Broadcom rose on earnings.
+- **[Dow Jones Futures Fall After Nvidia 10-Q Filing, Strong Broadcom Earnings; CPI Inflation Due](https://finnhub.io/api/news?id=39dbd9bf6af12e00b31f28213a338120d637a03e9a9f1c315204e8e3e3abc11d)**  
+*Yahoo · 1h前*  
+Futures fell ahead of the CPI inflation report. Nvidia filed its 10-Q and Broadcom earnings beat.
 
-- **[Palantir Technologies Inc. (PLTR) Beats Stock Market Upswing: What Investors Need to Know](https://finnhub.io/api/news?id=317d6925d40e0aeb07e36098aa367944edc4905b0dcdb52e57888ffd8c5f1834)**  
-*Yahoo · 3h前*  
-In the latest trading session, Palantir Technologies Inc. (PLTR) closed at $188.41, marking a +2.16% move from the previous day.
+- **[A New Surge of Customers Deliver Sovereign AI at Palantir AIPCon 12](https://finnhub.io/api/news?id=52acf47e4ed1e787d0dce19f4e8a214a665d5eeaea52ed7c664caf2a0d78d730)**  
+*Yahoo · 1h前*  
+MIAMI, December 10, 2026--Palantir Technologies Inc. (NASDAQ: PLTR) will host AIPCon 12 on Thursday, December 10, 2026, featuring customers at the bleeding edge…
 
-- **[10 Tech Stocks Insiders Are Selling Right Now](https://finnhub.io/api/news?id=cba80f9377a6221c9452b279d0aa68dffd9bb55a706d537ec8ae70a250946635)**  
-*Yahoo · 4h前*  
-A cloud networking company’s chairperson and chief executive reported selling $327.68 million of her company’s stock between November 25 and December 3, 2026, a…
+- **[Palantir: Great Results, But Valuation Remains A Problem](https://finnhub.io/api/news?id=c3d5cbeb8759ba4aa7d476d262ad201dc0f399d21fadeb8698db03418373877d)**  
+*SeekingAlpha · 6h前*  
+The bear case on Palantir (PLTR) stock: Q3 revenue rose 95.9%, but 129x earnings and 117x free cash flow require 34% annual free cash flow growth for a decade.
 
 ---
 
@@ -59,4 +59,4 @@ A cloud networking company’s chairperson and chief executive reported selling 
 - [TradingView](https://www.tradingview.com/chart/?symbol=PLTR)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-10 09:05 HKT*
+*由 morning_monitor.py 自動生成　2026-12-10 21:05 HKT*
