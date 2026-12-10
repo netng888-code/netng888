@@ -1,6 +1,6 @@
 # MRVL — 邁威爾科技
 
-> 最後更新：2026-12-09 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-10 09:05 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$146.79** |
-| 今日變動 | ▲ $0.08　(+0.05%) |
+| 現價 | **$153.88** |
+| 今日變動 | ▲ $7.09　(+4.83%) |
 | 持倉數量 | 10 股 |
 | 平均成本 | $223.912 |
-| 未實現盈虧 | ▼ $771　(▼34.4%) |
+| 未實現盈虧 | ▼ $700　(▼31.3%) |
 
 ---
 
@@ -20,27 +20,27 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $175.04 | — |
-| Put Wall（支撐） | $145.00 | -1.2% |
-| Call Wall（阻力） | $150.00 | +2.2% |
+| Gamma Flip | $167.36 | — |
+| Put Wall（支撐） | $150.00 | -2.5% |
+| Call Wall（阻力） | $160.00 | +4.0% |
 
-**狀態：⚠️ 負Gamma區 🟡 接近Call牆**
+**狀態：⚠️ 負Gamma區 🔵 中間地帶**
 
 ---
 
 ## 📰 最新新聞
 
-- **[Josh Brown: “We’ve Probably Seen the Best of Times Already” for the AI Build-Out. Bad News for Nvidia](https://finnhub.io/api/news?id=ff6efb183a1bf39a8dbf3a5cb557c4049a2d0c890679def2650b214a74f03ed9)**  
-*Yahoo · 2h前*  
-Key TakeawaysJosh Brown said on CNBC’s Halftime Report that the AI build-out’s best days are probably behind it, and that investors won’t pay 20x to 30x 2027 ea…
+- **[Adobe stock sinks as 2027 revenue forecast disappoints](https://finnhub.io/api/news?id=0b4077862a545fba4e4ba3d7bd59d858f9c1c4de9802b10566fe8efc8756c81c)**  
+*Yahoo · 3h前*  
+Adobe stock sank on Wednesday in after-hours trading as the software maker's 2027 revenue forecast came in below Wall Street estimates.
 
-- **[It's Time To Turn Bullish On Marvell (Rating Upgrade)](https://finnhub.io/api/news?id=6b431d6bcca3e19737b0400c14cd8e6c52eec45db3a89b419fb7751a908d8a0b)**  
-*SeekingAlpha · 5h前*  
-Buy Marvell Technology (MRVL): AI spending fears look overblown, and geopolitical imperatives support sustained investment.
+- **[Marvell CEO Bets on $40 EPS Payday With $115 Billion Lumentum Mega Deal](https://finnhub.io/api/news?id=5a9fd0638173a719ce3c9114d131e1ff11cbd7eb8072b496af31887d5d1cdffb)**  
+*Yahoo · 4h前*  
+Marvell's Big Lumentum Gamble Could Push Earnings Above $35 by 2031
 
-- **[Marvell CEO Matt Murphy Makes The Case For Lumentum Deal: Sees Over $5 In Earnings Per Share From The Combined Business](https://finnhub.io/api/news?id=1f0eb1fb3a67427bd362ca17e8603363de0bebb3d53664eb2e42e58ad52904ad)**  
-*Yahoo · 5h前*  
-Marvell CEO said Lumentum acquisition could boost earnings through higher revenue and cost savings by 2030.
+- **[What Is Marvell Technology (MRVL) Betting On With Its New AI Cable Line?](https://finnhub.io/api/news?id=8f59d06217b632c9b9aa15d548a256777ca09818aa2c42909a49a8eeb3272562)**  
+*Yahoo · 4h前*  
+Marvell Technology (NasdaqGS:MRVL) introduced a new active electrical cable product line aimed at AI data centers, with general availability targeted for Q1 202…
 
 ---
 
@@ -48,7 +48,7 @@ Marvell CEO said Lumentum acquisition could boost earnings through higher revenu
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-09 | 監控 | $146.79 | — | 自動更新 |
+| 2026-12-10 | 監控 | $153.88 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ Marvell CEO said Lumentum acquisition could boost earnings through higher revenu
 - [TradingView](https://www.tradingview.com/chart/?symbol=MRVL)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-09 21:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-10 09:05 HKT*
