@@ -1,6 +1,6 @@
 # OKLO — Oklo Inc
 
-> 最後更新：2026-12-11 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-11 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Oklo Stock Could Have a Major Catalyst That Investors Aren’t Fully Appreciating](https://finnhub.io/api/news?id=10f87a6ab322ea6c30491d05818251ba87d522c2bca2beebbf92ce1afa12f67b)**  
-*Yahoo · 12h前*  
-Oklo has lost about three quarters of its value this year, yet cash covers most of its market cap and a stack of 2027 milestones looms. Could a stock this beate…
+- **[As Oklo Signs a New Nuclear Battery Power Deal, Here’s How You Should Play OKLO Stock](https://finnhub.io/api/news?id=1a6a0241af757160a857605679489c3d5deea6feddaeebb844a41fcdc1986efd)**  
+*Yahoo · 14h前*  
+Oklo’s latest nuclear battery deal offers a fresh growth catalyst, but is OKLO stock worth buying?
 
-- **[Is UBS Wrong to Keep Cutting Oklo? Wall Street Still Sees $55](https://finnhub.io/api/news?id=41fc74a6a9661a6aaa56f220fa2cad222d3a5ad5db0478027c3a59c157f306bf)**  
-*Yahoo · 1d前*  
-Key TakeawaysUBS cut its Oklo price target to $26 from $41 on Dec. 4 and kept its Neutral rating.
+- **[Oklo Sinks 7% as Hot Inflation and a Fed Hike Hit Rate-Sensitive Nuclear Stocks](https://finnhub.io/api/news?id=6ea1e10f787ee38ab6d18bc137fb354387fd4aa422435809fe97cb24169cc42e)**  
+*Yahoo · 15h前*  
+Key TakeawaysOklo fell 7% today, with NuScale Power and Fervo Energy, after November inflation came in at 3. 7%, a day after a Federal Reserve rate hike.
 
-- **[Romania’s Nuclearelectrica Just Dropped NuScale From Its Small Modular Reactor Project. The Stock Is Down 7%. Here’s What It Means for a 65-Year-Old With $100,000 in NuScale](https://finnhub.io/api/news?id=66014eb33c69bc67cf6efdbbec9fe35e9191b641b23b0d06766019d49e4b1f73)**  
-*Yahoo · 1d前*  
-Romania's state-owned nuclear producer just handed its small modular reactor project to a different American partner, and NuScale is taking the hit. NuScale Pow…
+- **[NuScale Sinks 8% on BofA Downgrade After Romania Loss: Northland Calls It “Disappointing, but Not Unexpected”](https://finnhub.io/api/news?id=911a81900ba03992fccf386419b8bdcd081409a2fdc5928c889def7f84a6c5b0)**  
+*Yahoo · 16h前*  
+Key TakeawaysNuScale fell 8% today on a Bank of America downgrade, a day after Romania dropped it from the Doicești reactor project. Northland, still at Outperf…
 
 ---
 
@@ -59,4 +59,4 @@ Romania's state-owned nuclear producer just handed its small modular reactor pro
 - [TradingView](https://www.tradingview.com/chart/?symbol=OKLO)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-11 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-11 21:04 HKT*
