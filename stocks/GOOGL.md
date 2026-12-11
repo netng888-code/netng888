@@ -1,6 +1,6 @@
 # GOOGL — 谷歌-A
 
-> 最後更新：2026-12-11 09:03 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-11 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Could Broadcom Actually Climb 114%? Or Is Baird Totally Wrong?](https://finnhub.io/api/news?id=902f3dba178cb0b69ade227cdc5cf5cb61023ef5fbf2d35834582c02d447be89)**  
-*Yahoo · 2h前*  
-Key TakeawaysBaird raised its Broadcom price target to $690 from $630 on Dec. 10.
+- **[Meta Is Closing WhatsApp to Outside AI Assistants. Who Loses and What Meta Gains.](https://finnhub.io/api/news?id=55aef239d2b4ce63a9f84b40d177a49ccace957e4753c9ff84e1e58d6b68f9a6)**  
+*Yahoo · 0h前*  
+Meta is shutting rival AI assistants out of WhatsApp, and one startup founder is already feeling the cutoff. But a British regulator is circling, and Meta's own…
 
-- **[Alphabet Inc. (GOOG) Dips More Than Broader Market: What You Should Know](https://finnhub.io/api/news?id=1b4d2deaa0b6063a095299aeb06e725545060e43753537a016f8e52cfb288e2e)**  
-*Yahoo · 3h前*  
-In the closing of the recent trading day, Alphabet Inc. (GOOG) stood at $268.46, denoting a -3.64% move from the preceding trading day.
+- **[Elon Musk raises red flag just hours after Apple, Google and Microsoft team up on joint statement: ‘No longer secure’](https://finnhub.io/api/news?id=28715d476c8089a92ed0ea1c36dda40d442d29bff7b95e2b6e52e42a9ca1f109)**  
+*Yahoo · 0h前*  
+AI may be raising the stakes.
 
-- **[Alphabet (GOOGL) Falls More Steeply Than Broader Market: What Investors Need to Know](https://finnhub.io/api/news?id=f2d227aad374236d6c2e791261879f94c1a4e0f32f08e3e646898211426995bd)**  
-*Yahoo · 3h前*  
-In the closing of the recent trading day, Alphabet (GOOGL) stood at $271.98, denoting a -3.74% move from the preceding trading day.
+- **[Social Buzz: Wallstreetbets Stocks Mixed Premarket Friday; Micron Technology to Advance, GameStop to Decline](https://finnhub.io/api/news?id=0099582de2a16f4ade767d0800f905c004500173a3e0b01b3252003ce7c53b7a)**  
+*Yahoo · 1h前*  
+The most-talked-about stocks in the Reddit subforum Wallstreetbets were mixed hours before Friday's
 
 ---
 
@@ -59,4 +59,4 @@ In the closing of the recent trading day, Alphabet (GOOGL) stood at $271.98, den
 - [TradingView](https://www.tradingview.com/chart/?symbol=GOOGL)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-11 09:03 HKT*
+*由 morning_monitor.py 自動生成　2026-12-11 21:04 HKT*
