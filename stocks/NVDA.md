@@ -1,6 +1,6 @@
 # NVDA — 英偉達
 
-> 最後更新：2026-12-11 09:03 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-11 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Dow Jones Futures: Market Dives In Ugly Day Two Fed Reaction; Nvidia Nears Lows As Recent Buys Buckle](https://finnhub.io/api/news?id=9ba4e11153d6c1d24e6caa721aca9f49820476974359580053a39c0618fdebb0)**  
+- **[Dow Jones Futures Rise, Oil Prices Dive After Market Sells Off, Nvidia Nears Lows](https://finnhub.io/api/news?id=a08dddf2990297f5bfa9b34cf6d62ea343c6c65df85860b0103f0a53fc08ee79)**  
 *Yahoo · 1h前*  
 The stock market dived, flashing bearish signals in a day two Fed reaction. Nvidia neared lows while recent buys faltered.
 
-- **[The Road Ahead for CEO Jensen Huang Will Likely Be a "Roller-Coaster Ride." Here's What a $7,000 Investment in Nvidia Stock Could Be Worth in 1 Year, According to Wall Street.](https://finnhub.io/api/news?id=5b64d7af70f88c8fa1f13554fba35420bb706440ed8c957813d1b51fc6b0e426)**  
+- **[This Week In AI Chips - Quantum Computing Boosted by AI Collaboration Advances](https://finnhub.io/api/news?id=8389356d3c45dea66d070af7c0d1e4427684e98bb67cff63b1331a50d1a109df)**  
 *Yahoo · 1h前*  
-CEO Jensen Huang recently participated in multiple Congressional hearings, one of which was public and one behind closed doors.
+Recent advancements in AI chips are showcasing significant progress in the field of quantum computing. memQ, an industry leader in quantum networking, has colla…
 
-- **[AMD Lost 17% in a Week on AI Spending Fears. Citi Still Sees $720](https://finnhub.io/api/news?id=0767bd6c83526cf030d55c8dbf579634ecac87a9c274501143396175f193a57f)**  
+- **[Social Buzz: Wallstreetbets Stocks Mixed Premarket Friday; Micron Technology to Advance, GameStop to Decline](https://finnhub.io/api/news?id=0099582de2a16f4ade767d0800f905c004500173a3e0b01b3252003ce7c53b7a)**  
 *Yahoo · 1h前*  
-Key TakeawaysAMD shares fell 17% in a week, along with Nvidia, after a report on OpenAI’s slowing revenue, Nvidia’s delayed filing and worries about how AI buil…
+The most-talked-about stocks in the Reddit subforum Wallstreetbets were mixed hours before Friday's
 
 ---
 
@@ -59,4 +59,4 @@ Key TakeawaysAMD shares fell 17% in a week, along with Nvidia, after a report on
 - [TradingView](https://www.tradingview.com/chart/?symbol=NVDA)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-11 09:03 HKT*
+*由 morning_monitor.py 自動生成　2026-12-11 21:04 HKT*
