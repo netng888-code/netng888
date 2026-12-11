@@ -1,6 +1,6 @@
 # TER — 泰瑞達
 
-> 最後更新：2026-12-11 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-11 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
+- **[Best Growth Stocks to Buy for December 11th](https://finnhub.io/api/news?id=6c97f15c3a3a45342a933ffe4d6be6dc71626a2d611016c67701e7eca2c0ef29)**  
+*Yahoo · 5h前*  
+OSCR, PBR and TER made it to the Zacks Rank #1 (Strong Buy) growth stocks list on December 11th, 2026.
+
+- **[Can Teradyne (TER) Justify Its Price With Future Cash Flow?](https://finnhub.io/api/news?id=ee161c06cf6ff12f4a965f247fbf4c8988dc342fc03c11f38792dcfefb3c9afb)**  
+*Yahoo · 6h前*  
+Teradyne has given long term holders a powerful ride, with the share price moving sharply over the past few years and more recently pulling back. That mix of a …
+
 - **[Teradyne (TER) Stock Slides as Market Rises: Facts to Know Before You Trade](https://finnhub.io/api/news?id=29bf0602ca3add73a1a9eeffb61e8b8afceb7f45a7f6a883aa1b1b7ebc9b1176)**  
 *Yahoo · 2d前*  
 In the most recent trading session, Teradyne (TER) closed at $221.44, indicating a -6.01% shift from the previous trading day.
-
-- **[Wall Street Highlights 3 Chip Stocks Despite AI Fears](https://finnhub.io/api/news?id=fa6fd3b85ecfc366549aa22b18a978f57c5b2899ba024193441b906bf6645b32)**  
-*Yahoo · 2d前*  
-The semiconductor boom could enter a considerably different phase.
-
-- **[3 Strong AI Stocks to Buy for 2027 as Investors Look Beyond NVIDIA](https://finnhub.io/api/news?id=b9d9a6e8981f3e0f3ee3a10df5395eac7a7897d78a70ca31f3abf8e7ca53e36d)**  
-*Yahoo · 2d前*  
-AI investment opportunities are expanding beyond chipmakers, with Flex, Teradyne and CrowdStrike positioned to benefit from rising infrastructure, testing and c…
 
 ---
 
@@ -59,4 +59,4 @@ AI investment opportunities are expanding beyond chipmakers, with Flex, Teradyne
 - [TradingView](https://www.tradingview.com/chart/?symbol=TER)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-11 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-11 21:04 HKT*
