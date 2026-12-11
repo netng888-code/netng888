@@ -1,6 +1,6 @@
 # ISRG — 直覺外科公司
 
-> 最後更新：2026-12-11 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-11 21:05 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
+- **[Is There A Risk Hiding In Intuitive Surgical Stock's Sales?](https://finnhub.io/api/news?id=eade8e9c426a1799f5880ec0212b95cde74bd7cc8a075e7b31b83f9b314ba87a)**  
+*Yahoo · 1h前*  
+Today's big story: Why Love The Yo-Yo Economy.
+
 - **[Ecolab Stock Gains 17.5% in 6 Months: What's Driving the Rally?](https://finnhub.io/api/news?id=9d8056bcf27e3aa2b0e0670e88a4b395b6dca0f742929a098ad2ff4fec631098)**  
-*Yahoo · 10h前*  
+*Yahoo · 22h前*  
 ECL rises 17.5% in six months on AI-driven cooling demand, Life Sciences expansion and improving core operations, but rising costs could limit further gains.
 
 - **[Waters Gains FDA Clearance for Pediatric Blood Culture Testing](https://finnhub.io/api/news?id=f2e4e053bf58499f692c5f233be230ca19a68dc0334d552b99e0e32f20426a4e)**  
-*Yahoo · 10h前*  
+*Yahoo · 22h前*  
 WAT gains FDA clearance for pediatric blood culture testing, expanding its diagnostic capabilities with automated blood-volume measurement and informatics.
-
-- **[Intuitive Surgical (ISRG) Faces A Valuation Test After Instrument Price Cuts](https://finnhub.io/api/news?id=1690844b10ffb7ee629cea49801e502316665f46f7eccc62c03b285a32326083)**  
-*Yahoo · 20h前*  
-Intuitive Surgical (ISRG) recently told hospitals it will start lowering prices on select da Vinci instruments beginning in the first half of 2027. This shift p…
 
 ---
 
@@ -59,4 +59,4 @@ Intuitive Surgical (ISRG) recently told hospitals it will start lowering prices 
 - [TradingView](https://www.tradingview.com/chart/?symbol=ISRG)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-11 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-11 21:05 HKT*
