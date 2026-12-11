@@ -1,6 +1,6 @@
 # LEU — Centrus Energy
 
-> 最後更新：2026-12-11 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-11 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -31,15 +31,15 @@
 ## 📰 最新新聞
 
 - **[Centrus Energy Corp. (LEU) Analyst/Investor Day - Slideshow](https://finnhub.io/api/news?id=f2d344e4fb974ed715d10e2cfaa853098184e7bd784228b983a288300709a0d1)**  
-*SeekingAlpha · 6h前*  
+*SeekingAlpha · 18h前*  
 2026-12-10. The following slide deck was published by Centrus Energy Corp.
 
 - **[CrowdStrike To Rally Around 14%? Here Are 10 Top Analyst Forecasts For Thursday](https://finnhub.io/api/news?id=a44e11ed042abaef42feb78624f71bd1defebb1aeddc96b2616fb8c631585179)**  
-*Benzinga · 15h前*  
+*Benzinga · 1d前*  
 Analysts adjusted price targets and ratings for Adobe, Duos, Broadridge, Centrus, Fortune Brands, UPS and Ardent Health.
 
 - **[HC Wainwright & Co. Maintains Buy on Centrus Energy, Lowers Price Target to $200](https://finnhub.io/api/news?id=b3b0f86508496976544a243a822a32f91cf49d4acb0055a71ef5e8b8a27d1267)**  
-*Benzinga · 17h前*  
+*Benzinga · 1d前*  
 HC Wainwright &amp; Co.  analyst Sameer Joshi   maintains Centrus Energy (NYSE:LEU) with a Buy and lowers the price target from $300 to $200.
 
 ---
@@ -59,4 +59,4 @@ HC Wainwright &amp; Co.  analyst Sameer Joshi   maintains Centrus Energy (NYSE:L
 - [TradingView](https://www.tradingview.com/chart/?symbol=LEU)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-11 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-11 21:04 HKT*
