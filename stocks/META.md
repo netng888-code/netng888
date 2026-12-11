@@ -1,6 +1,6 @@
 # META — Meta Platforms
 
-> 最後更新：2026-12-11 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-11 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Nvidia as a Board Issue: Vinson & Elkins Partner Zach Swartz, Live at Nasdaq](https://finnhub.io/api/news?id=7500cd208fc6852169fa5345805d572e1138a0dd714cb866aff43dd97d2452cd)**  
-*Yahoo · 3h前*  
-CorpGov hosted a fireside chat at Nasdaq MarketSite on Dec. 8 with Zach Swartz, Partner, Real Estate Capital Markets and Mergers & Acquisitions at Vinson & Elki…
+- **[Anthropic Raises New Concerns Over AI Safety](https://finnhub.io/api/news?id=004055d610a422d88e55c18f74f541f1126792f53c724bbb8f3a10dc5fda52ab)**  
+*Yahoo · 0h前*  
+The Claude developer revises its risk assessment as increasingly powerful models complicate safety evaluations.
 
-- **[Meta's 2-for-1 Stock Split Arrives in January. Is It a Buy Before 2026 Is Over?](https://finnhub.io/api/news?id=0e8be3673241bb145297afe3a396a8b83b9f80ab0d9569d6791aefd29b4dbee0)**  
-*Yahoo · 3h前*  
-Meta Platforms could beat the market in 2027.
+- **[Meta Is Closing WhatsApp to Outside AI Assistants. Who Loses and What Meta Gains.](https://finnhub.io/api/news?id=55aef239d2b4ce63a9f84b40d177a49ccace957e4753c9ff84e1e58d6b68f9a6)**  
+*Yahoo · 0h前*  
+Meta is shutting rival AI assistants out of WhatsApp, and one startup founder is already feeling the cutoff. But a British regulator is circling, and Meta's own…
 
-- **[Oklo Sinks 7% as Hot Inflation and a Fed Hike Hit Rate-Sensitive Nuclear Stocks](https://finnhub.io/api/news?id=6ea1e10f787ee38ab6d18bc137fb354387fd4aa422435809fe97cb24169cc42e)**  
-*Yahoo · 3h前*  
-Key TakeawaysOklo fell 7% today, with NuScale Power and Fervo Energy, after November inflation came in at 3. 7%, a day after a Federal Reserve rate hike.
+- **[Elon Musk raises red flag just hours after Apple, Google and Microsoft team up on joint statement: ‘No longer secure’](https://finnhub.io/api/news?id=28715d476c8089a92ed0ea1c36dda40d442d29bff7b95e2b6e52e42a9ca1f109)**  
+*Yahoo · 0h前*  
+AI may be raising the stakes.
 
 ---
 
@@ -59,4 +59,4 @@ Key TakeawaysOklo fell 7% today, with NuScale Power and Fervo Energy, after Nove
 - [TradingView](https://www.tradingview.com/chart/?symbol=META)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-11 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-11 21:04 HKT*
