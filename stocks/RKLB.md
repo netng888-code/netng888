@@ -1,6 +1,6 @@
 # RKLB — Rocket Lab
 
-> 最後更新：2026-12-11 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-11 21:05 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Musk: Starship Launches From Cape Canaveral “Next Month.” BNP Paribas Says Wall Street Is Too Optimistic. Who’s Right?](https://finnhub.io/api/news?id=75ea4a209de9a938f8f347e57c015b6771f12b1035059e1d3990ea253c4f228a)**  
-*Yahoo · 2h前*  
-Key TakeawaysElon Musk says Starship will launch from Cape Canaveral for the first time next month. BNP Paribas initiated coverage of SpaceX at Underperform wit…
+- **[Karman: The Missile Defense Boom Is Just Getting Started](https://finnhub.io/api/news?id=156448c735530352a5c664127f8a97ac0f81e045abc29eb9def391182ac54815)**  
+*SeekingAlpha · 5h前*  
+Karman Holdings' missile-defense bull case: Q3 organic growth was 25%, while adjusted EBITDA margin slipped to 30% amid ramp-up pressures.
 
-- **[Rocket Lab to Launch HASTE Mission for Lockheed Martin Demonstration](https://finnhub.io/api/news?id=3114f82d41d6cd649783430902cb0c1653704dc4ae9a678a2a1f3541f879f742)**  
-*Yahoo · 3h前*  
-The rapid-response suborbital launch on HASTE will provide Lockheed Martin with real flight conditions to demonstrate future integrated air and missile defense …
+- **[Rocket Lab: Why I Believe The Biggest Upside Remains](https://finnhub.io/api/news?id=26dbac7e4aee3b4af9e2a2156d89a964660f1da5fe02911385721da0fd7fe09c)**  
+*SeekingAlpha · 6h前*  
+The bull case for Rocket Lab: revenue grew 73%, and backlog hit $3.57 billion, while Neutron added eight launches worth $515 million despite delays.
 
-- **[Musk: Starship’s 100 Tons Will “Cost Less Than a Rocket” Built for Half a Ton. Rocket Lab Has a Problem](https://finnhub.io/api/news?id=9ee5a42a6017b48c813e1305044e94f5af6f84da8f986ea0fe5ef22771fa09a2)**  
-*Yahoo · 4h前*  
-Key TakeawaysSpaceX is moving Starship to Florida, and Elon Musk says Cape Canaveral launches start next month. Musk has said a fully reusable Starship will put…
+- **[SPCX Shakes Off Tesla Merger Fallout To Outrun RKLB This Week — VSAT And ASTS Slide As Earnings Take The Shine Off PL’s Rally](https://finnhub.io/api/news?id=57d6d76e22fe8ca4a73e9823527e5d7a91756aee2e3d915cbf066976f042d277)**  
+*Yahoo · 8h前*  
+SpaceX won a permit for a $50 billion AI campus, while Planet Labs announced its biggest contract yet and still gave back its lead after earnings.
 
 ---
 
@@ -59,4 +59,4 @@ Key TakeawaysSpaceX is moving Starship to Florida, and Elon Musk says Cape Canav
 - [TradingView](https://www.tradingview.com/chart/?symbol=RKLB)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-11 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-11 21:05 HKT*
