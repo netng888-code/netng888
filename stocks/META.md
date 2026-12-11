@@ -1,6 +1,6 @@
 # META — Meta Platforms
 
-> 最後更新：2026-12-10 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-11 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$651.17** |
-| 今日變動 | ▼ $9.45　(-1.43%) |
+| 現價 | **$649.34** |
+| 今日變動 | ▼ $1.83　(-0.28%) |
 | 持倉數量 | 3 股 |
 | 平均成本 | $606.333 |
-| 未實現盈虧 | ▲ $135　(▲7.4%) |
+| 未實現盈虧 | ▲ $129　(▲7.1%) |
 
 ---
 
@@ -20,9 +20,9 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $613.46 | — |
-| Put Wall（支撐） | $600.00 | -7.9% |
-| Call Wall（阻力） | $700.00 | +7.5% |
+| Gamma Flip | $617.59 | — |
+| Put Wall（支撐） | $600.00 | -7.6% |
+| Call Wall（阻力） | $700.00 | +7.8% |
 
 **狀態：✅ 正Gamma區 🔵 中間地帶**
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Oklo Stock Could Have a Major Catalyst That Investors Aren’t Fully Appreciating](https://finnhub.io/api/news?id=10f87a6ab322ea6c30491d05818251ba87d522c2bca2beebbf92ce1afa12f67b)**  
-*Yahoo · 0h前*  
-Oklo has lost about three quarters of its value this year, yet cash covers most of its market cap and a stack of 2027 milestones looms. Could a stock this beate…
+- **[Nvidia as a Board Issue: Vinson & Elkins Partner Zach Swartz, Live at Nasdaq](https://finnhub.io/api/news?id=7500cd208fc6852169fa5345805d572e1138a0dd714cb866aff43dd97d2452cd)**  
+*Yahoo · 3h前*  
+CorpGov hosted a fireside chat at Nasdaq MarketSite on Dec. 8 with Zach Swartz, Partner, Real Estate Capital Markets and Mergers & Acquisitions at Vinson & Elki…
 
-- **[I Analyzed the Top Holdings for 16 of Wall Street's Savviest Billionaire Money Managers -- These 2 AI Stocks Appear Most Often](https://finnhub.io/api/news?id=fd69fa782f3fb068f9cffab72a6a07e5904348625d91fb8e9a4b27daaeda9aae)**  
-*Yahoo · 0h前*  
-Two companies with sustainable moats and clear artificial intelligence (AI) ambitions are commonly found in the portfolios of Wall Street’s leading asset manage…
+- **[Meta's 2-for-1 Stock Split Arrives in January. Is It a Buy Before 2026 Is Over?](https://finnhub.io/api/news?id=0e8be3673241bb145297afe3a396a8b83b9f80ab0d9569d6791aefd29b4dbee0)**  
+*Yahoo · 3h前*  
+Meta Platforms could beat the market in 2027.
 
-- **[Retail investors have a lot of AI exposure](https://finnhub.io/api/news?id=46bf80e9dfe90c57d91ff95179e367e97d08bee64d42e91e055d80501e927b37)**  
-*Yahoo · 0h前*  
-AI-related stocks accounted for about a third of the average individual investment portfolio in September, according to a study of nearly 450,000 retail account…
+- **[Oklo Sinks 7% as Hot Inflation and a Fed Hike Hit Rate-Sensitive Nuclear Stocks](https://finnhub.io/api/news?id=6ea1e10f787ee38ab6d18bc137fb354387fd4aa422435809fe97cb24169cc42e)**  
+*Yahoo · 3h前*  
+Key TakeawaysOklo fell 7% today, with NuScale Power and Fervo Energy, after November inflation came in at 3. 7%, a day after a Federal Reserve rate hike.
 
 ---
 
@@ -48,7 +48,7 @@ AI-related stocks accounted for about a third of the average individual investme
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-10 | 監控 | $651.17 | — | 自動更新 |
+| 2026-12-11 | 監控 | $649.34 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ AI-related stocks accounted for about a third of the average individual investme
 - [TradingView](https://www.tradingview.com/chart/?symbol=META)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-10 21:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-11 09:04 HKT*
