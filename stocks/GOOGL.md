@@ -1,6 +1,6 @@
 # GOOGL — 谷歌-A
 
-> 最後更新：2026-12-10 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-11 09:03 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$282.54** |
-| 今日變動 | ▼ $2.01　(-0.71%) |
+| 現價 | **$271.98** |
+| 今日變動 | ▼ $10.56　(-3.74%) |
 | 持倉數量 | 20 股 |
 | 平均成本 | $245.040 |
-| 未實現盈虧 | ▲ $750　(▲15.3%) |
+| 未實現盈虧 | ▲ $539　(▲11.0%) |
 
 ---
 
@@ -20,9 +20,9 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $283.66 | — |
-| Put Wall（支撐） | $280.00 | -0.9% |
-| Call Wall（阻力） | $300.00 | +6.2% |
+| Gamma Flip | $283.33 | — |
+| Put Wall（支撐） | $270.00 | -0.7% |
+| Call Wall（阻力） | $300.00 | +10.3% |
 
 **狀態：⚠️ 負Gamma區 🟢 逼近Put牆支撐**
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[A non-biologist's AI found 235,000 new species of bacteria](https://finnhub.io/api/news?id=710a8d82488b23ba6a2e1c91ae3347b23e39566fe0276a3db50c16c0534335a9)**  
-*Yahoo · 1h前*  
-Ryan Xu, a machine learning engineer who isn't a biologist, used AI agents and public DNA data to put forward more than 235,000 candidate new species of bacteri…
+- **[Could Broadcom Actually Climb 114%? Or Is Baird Totally Wrong?](https://finnhub.io/api/news?id=902f3dba178cb0b69ade227cdc5cf5cb61023ef5fbf2d35834582c02d447be89)**  
+*Yahoo · 2h前*  
+Key TakeawaysBaird raised its Broadcom price target to $690 from $630 on Dec. 10.
 
-- **[Social Buzz: Wallstreetbets Stocks Mostly Lower Pre-Bell Thursday; Broadcom to Advance, Adobe to Decline](https://finnhub.io/api/news?id=ecd62ba519fc26f578efe1508369cad2752e9e4b5525b810750ee08dc1c205d5)**  
-*Yahoo · 1h前*  
-The most-talked-about stocks in the Reddit subforum Wallstreetbets were mostly lower hours before Th
+- **[Alphabet Inc. (GOOG) Dips More Than Broader Market: What You Should Know](https://finnhub.io/api/news?id=1b4d2deaa0b6063a095299aeb06e725545060e43753537a016f8e52cfb288e2e)**  
+*Yahoo · 3h前*  
+In the closing of the recent trading day, Alphabet Inc. (GOOG) stood at $268.46, denoting a -3.64% move from the preceding trading day.
 
-- **[The Dip Is Here: 2 AI Power Stocks Down More Than 45% That I'd Buy Before 2027](https://finnhub.io/api/news?id=a9e48a2cc0376545c95ed27e7390e752e7d0d000b3c050d4c787d27bdff732c1)**  
-*Yahoo · 1h前*  
-The recent sell-off gives investors an opportunity to scoop up these two AI pick-and-shovel stocks.
+- **[Alphabet (GOOGL) Falls More Steeply Than Broader Market: What Investors Need to Know](https://finnhub.io/api/news?id=f2d227aad374236d6c2e791261879f94c1a4e0f32f08e3e646898211426995bd)**  
+*Yahoo · 3h前*  
+In the closing of the recent trading day, Alphabet (GOOGL) stood at $271.98, denoting a -3.74% move from the preceding trading day.
 
 ---
 
@@ -48,7 +48,7 @@ The recent sell-off gives investors an opportunity to scoop up these two AI pick
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-10 | 監控 | $282.54 | — | 自動更新 |
+| 2026-12-11 | 監控 | $271.98 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ The recent sell-off gives investors an opportunity to scoop up these two AI pick
 - [TradingView](https://www.tradingview.com/chart/?symbol=GOOGL)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-10 21:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-11 09:03 HKT*
