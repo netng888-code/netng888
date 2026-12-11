@@ -1,6 +1,6 @@
 # MRVL — 邁威爾科技
 
-> 最後更新：2026-12-11 09:03 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-11 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
+- **[Lumentum Is Up 51% in a Year but Half Off Its High. Should Holders Vote Yes on Marvell’s Deal?](https://finnhub.io/api/news?id=230f0d12ab22dea362467cdbfc9cffa93d7ed09bf0316a09f86fa33abbcb83a8)**  
+*Yahoo · 8h前*  
+Key TakeawaysLumentum is up 51% over the past year, but it sits 51% below its October record close after agreeing on Nov. 2 to be bought by Marvell for 4.
+
+- **[Marvell Lost 10% in a Week. Barclays Sees 120% Upside From Here](https://finnhub.io/api/news?id=fc99a9fb4649a684b24a77752ce8cb22712b50d8cb88e486048817034f328222)**  
+*Yahoo · 8h前*  
+Key TakeawaysMarvell fell 10% in a week as AI chip stocks, Nvidia and Credo included, sold off on OpenAI and Nvidia news and a Fed hike. Marvell’s own outlook r…
+
 - **[Stock Market Today, Dec. 10: Broadcom Jumps on Strong Fiscal Q4 Results and AI Revenue Guidance](https://finnhub.io/api/news?id=1ee958a10b9ae2674b153770c9acc9bb91a499f0e5fe2140f8ae8c7adf1a3e45)**  
-*Yahoo · 2h前*  
+*Yahoo · 14h前*  
 On Dec. 10, 2026, Broadcom shares climbed as first-quarter AI revenue guidance topped Wall Street forecasts.
-
-- **[Marvell Sinks 6% on Nvidia’s Neocloud Warning; CEO Says Demand Isn’t Slowing](https://finnhub.io/api/news?id=4e35f6f93f4a335feac23ec8f13277de994c979f58c5f082a9513d508b1abdab)**  
-*Yahoo · 3h前*  
-Key TakeawaysMarvell shares fell 6% after a Fed rate hike and Nvidia’s warning about neocloud financing delays. The selloff swamped Broadcom’s 245% jump in AI c…
-
-- **[Marvell Technology, Inc. Declares Quarterly Dividend Payment](https://finnhub.io/api/news?id=601c7a2e73036ab3db14ead024597183e28ac2f24cec4fa8dafbf6b80271738b)**  
-*Yahoo · 3h前*  
-SANTA CLARA, Calif., December 10, 2026--Marvell Technology, Inc. (NASDAQ: MRVL), today announced a quarterly dividend of $0.06 per share of common stock, includ…
 
 ---
 
@@ -59,4 +59,4 @@ SANTA CLARA, Calif., December 10, 2026--Marvell Technology, Inc. (NASDAQ: MRVL),
 - [TradingView](https://www.tradingview.com/chart/?symbol=MRVL)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-11 09:03 HKT*
+*由 morning_monitor.py 自動生成　2026-12-11 21:04 HKT*
