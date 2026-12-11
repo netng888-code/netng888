@@ -1,6 +1,6 @@
 # AVGO — 博通
 
-> 最後更新：2026-12-11 09:03 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-11 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Broadcom (AVGO) Stock Can Q4 Earnings Justify Its AI Valuation](https://finnhub.io/api/news?id=856416e0fb8b4d761a72142cf13093b7c15f84ac9574037135126fafd288a63d)**  
+- **[Broadcom Gains as Nvidia Faces New AI Risks](https://finnhub.io/api/news?id=2db517c2a100629455a2091dec6e108146c0334bb2ae0dd38f331126ecc4d4a7)**  
+*Yahoo · 0h前*  
+Strong chip sales set Broadcom apart as funding concerns weigh on the AI industry.
+
+- **[This Week In AI Chips - Quantum Computing Boosted by AI Collaboration Advances](https://finnhub.io/api/news?id=8389356d3c45dea66d070af7c0d1e4427684e98bb67cff63b1331a50d1a109df)**  
 *Yahoo · 1h前*  
-Broadcom just capped fiscal Q4 2026 with the kind of figures many investors had baked into the long-term AI story, yet the stock only rose 2% to US$322.66 on th…
+Recent advancements in AI chips are showcasing significant progress in the field of quantum computing. memQ, an industry leader in quantum networking, has colla…
 
-- **[Stock Market Today, Dec. 10: Broadcom Jumps on Strong Fiscal Q4 Results and AI Revenue Guidance](https://finnhub.io/api/news?id=1ee958a10b9ae2674b153770c9acc9bb91a499f0e5fe2140f8ae8c7adf1a3e45)**  
-*Yahoo · 2h前*  
-On Dec. 10, 2026, Broadcom shares climbed as first-quarter AI revenue guidance topped Wall Street forecasts.
-
-- **[Could Broadcom Actually Climb 114%? Or Is Baird Totally Wrong?](https://finnhub.io/api/news?id=902f3dba178cb0b69ade227cdc5cf5cb61023ef5fbf2d35834582c02d447be89)**  
-*Yahoo · 2h前*  
-Key TakeawaysBaird raised its Broadcom price target to $690 from $630 on Dec. 10.
+- **[Social Buzz: Wallstreetbets Stocks Mixed Premarket Friday; Micron Technology to Advance, GameStop to Decline](https://finnhub.io/api/news?id=0099582de2a16f4ade767d0800f905c004500173a3e0b01b3252003ce7c53b7a)**  
+*Yahoo · 1h前*  
+The most-talked-about stocks in the Reddit subforum Wallstreetbets were mixed hours before Friday's
 
 ---
 
@@ -59,4 +59,4 @@ Key TakeawaysBaird raised its Broadcom price target to $690 from $630 on Dec. 10
 - [TradingView](https://www.tradingview.com/chart/?symbol=AVGO)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-11 09:03 HKT*
+*由 morning_monitor.py 自動生成　2026-12-11 21:04 HKT*
