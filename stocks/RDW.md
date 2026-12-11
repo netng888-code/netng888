@@ -1,6 +1,6 @@
 # RDW — Redwire
 
-> 最後更新：2026-12-11 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-11 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,8 +30,16 @@
 
 ## 📰 最新新聞
 
+- **[Planet Labs PBC Q3 Earnings Call Highlights](https://finnhub.io/api/news?id=78e71d951f3617724e5f125c6cae5d1b2a6f376aad1f2dde699df7900c0b3473)**  
+*Yahoo · 11h前*  
+Planet Labs PBC (NYSE:PL) reported fiscal third-quarter revenue growth of 32% and raised its full-year profitability outlook, while a new €450 million European …
+
+- **[2 Small-Cap Space Stocks That Could Be the Next Rocket Lab](https://finnhub.io/api/news?id=1e651385b9da89e2a557c0a38906ea5079876c893f7feb67af314051ad052a88)**  
+*Yahoo · 20h前*  
+With revenue growth soaring, these two small-cap space stocks are poised to take off.
+
 - **[Can Redwire's Marine Corps Orders Strengthen Its Stalker UAS Business?](https://finnhub.io/api/news?id=f3339e707b3ca20262b91553e247fce8ec205e4389dff30c44d3b67f288743ee)**  
-*Yahoo · 1d前*  
+*Yahoo · 2d前*  
 RDW's Marine Corps orders support Stalker fleet upgrades and sustainment, reinforcing its defense relationship and opening opportunities for further business.
 
 ---
@@ -51,4 +59,4 @@ RDW's Marine Corps orders support Stalker fleet upgrades and sustainment, reinfo
 - [TradingView](https://www.tradingview.com/chart/?symbol=RDW)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-11 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-11 21:04 HKT*
