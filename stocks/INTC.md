@@ -1,6 +1,6 @@
 # INTC — 英特爾 Intel
 
-> 最後更新：2026-12-11 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-11 21:05 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Citi’s $90 Target Says Intel’s 63% Plunge Went Too Far. It All Comes Down to 2028](https://finnhub.io/api/news?id=4880829e0406b0b5930dbdd4d1eb67500478f60a4d5dd50b24607925810abe18)**  
-*Yahoo · 2h前*  
-Key TakeawaysCiti cut its Intel price target to $90 from $100 on Dec. 10 and kept its Buy rating, 69% above the latest close.
+- **[What Is The Biggest Threat To Intel Stock?](https://finnhub.io/api/news?id=2b74c88678f5b04e3f45b9f0fb08b41b65d1f9bccab4607c2dafa8f9effa6326)**  
+*Yahoo · 1h前*  
+Today's big story: Why Love The Yo-Yo Economy.
 
-- **[Fmr. Intel CLO on What Boards Can Learn From Nvidia](https://finnhub.io/api/news?id=a21299624eca7532ca3fd9b961f4f6407544c11158f7bd7efb3283ac798b2295)**  
-*Yahoo · 2h前*  
-Jensen Huang is meeting behind closed doors with the House Intelligence Committee as NVIDIA faces questions following a delayed 10-Q filing. April Miller Boyce,…
+- **[Intel Stock And Two AI Chip Names Facing Export Control Pressure](https://finnhub.io/api/news?id=b6095afc975f73c6437a4517def14a4549ecbf6eb33454bb515b06ff1089d628)**  
+*Yahoo · 1h前*  
+Geopolitics is starting to redraw the AI supply chain, and Nvidia’s regulatory spotlight is forcing investors to rethink where the real leverage now sits. Expor…
 
-- **[Here's Why Intel (INTC) Fell More Than Broader Market](https://finnhub.io/api/news?id=1ffe76fdc5f0e452cdfbf2edccebd13e15303e06462640b73397d8608d4c9be5)**  
-*Yahoo · 3h前*  
-In the most recent trading session, Intel (INTC) closed at $53.28, indicating a -7.42% shift from the previous trading day.
+- **[Is Intel (INTC) Expensive On Its AI Data Collaboration News?](https://finnhub.io/api/news?id=d5a7e810999d3490b00c2e72372374d990693208767070452a80929244c78a36)**  
+*Yahoo · 11h前*  
+Intel (INTC) is back in focus after Duality Technologies announced a three way collaboration with Intel and Red Hat to support stricter control of sensitive AI …
 
 ---
 
@@ -59,4 +59,4 @@ In the most recent trading session, Intel (INTC) closed at $53.28, indicating a 
 - [TradingView](https://www.tradingview.com/chart/?symbol=INTC)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-11 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-11 21:05 HKT*
