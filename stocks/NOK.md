@@ -1,6 +1,6 @@
 # NOK — 諾基亞
 
-> 最後更新：2026-12-14 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-14 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -59,4 +59,4 @@ One AI networking stock has soared for years, while the other trades at a fracti
 - [TradingView](https://www.tradingview.com/chart/?symbol=NOK)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-14 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-14 21:04 HKT*
