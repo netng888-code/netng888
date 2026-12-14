@@ -1,6 +1,6 @@
 # LEU — Centrus Energy
 
-> 最後更新：2026-12-11 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-14 09:05 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$74.25** |
-| 今日變動 | ▼ $5.79　(-7.23%) |
+| 現價 | **$70.94** |
+| 今日變動 | ▼ $3.31　(-4.46%) |
 | 持倉數量 | 8 股 |
 | 平均成本 | $197.500 |
-| 未實現盈虧 | ▼ $986　(▼62.4%) |
+| 未實現盈虧 | ▼ $1,012　(▼64.1%) |
 
 ---
 
@@ -20,27 +20,19 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $96.56 | — |
-| Put Wall（支撐） | $70.00 | -5.7% |
-| Call Wall（阻力） | $75.00 | +1.0% |
+| Gamma Flip | $92.12 | — |
+| Put Wall（支撐） | $55.00 | -22.5% |
+| Call Wall（阻力） | $75.00 | +5.7% |
 
-**狀態：⚠️ 負Gamma區 🔴 逼近Call牆**
+**狀態：⚠️ 負Gamma區 🔵 中間地帶**
 
 ---
 
 ## 📰 最新新聞
 
-- **[Centrus Energy Corp. (LEU) Analyst/Investor Day - Slideshow](https://finnhub.io/api/news?id=f2d344e4fb974ed715d10e2cfaa853098184e7bd784228b983a288300709a0d1)**  
-*SeekingAlpha · 18h前*  
-2026-12-10. The following slide deck was published by Centrus Energy Corp.
-
-- **[CrowdStrike To Rally Around 14%? Here Are 10 Top Analyst Forecasts For Thursday](https://finnhub.io/api/news?id=a44e11ed042abaef42feb78624f71bd1defebb1aeddc96b2616fb8c631585179)**  
-*Benzinga · 1d前*  
-Analysts adjusted price targets and ratings for Adobe, Duos, Broadridge, Centrus, Fortune Brands, UPS and Ardent Health.
-
-- **[HC Wainwright & Co. Maintains Buy on Centrus Energy, Lowers Price Target to $200](https://finnhub.io/api/news?id=b3b0f86508496976544a243a822a32f91cf49d4acb0055a71ef5e8b8a27d1267)**  
-*Benzinga · 1d前*  
-HC Wainwright &amp; Co.  analyst Sameer Joshi   maintains Centrus Energy (NYSE:LEU) with a Buy and lowers the price target from $300 to $200.
+- **[Oklo Has Lost 26% in a Month Despite Teaming Up With NVIDIA and Los Alamos to Speed Up Nuclear Fuel Development. What Will It Take to Get OKLO Stock Back to $25?](https://finnhub.io/api/news?id=5a660f00bd3f07573925d3fa5f59567cdaf22d630fa190950e5ed9e97d46431a)**  
+*Yahoo · 2d前*  
+NVIDIA and Los Alamos are lending their muscle to Oklo's fuel research, yet investors keep heading for the exits. Something bigger than a partnership is steerin…
 
 ---
 
@@ -48,7 +40,7 @@ HC Wainwright &amp; Co.  analyst Sameer Joshi   maintains Centrus Energy (NYSE:L
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-11 | 監控 | $74.25 | — | 自動更新 |
+| 2026-12-14 | 監控 | $70.94 | — | 自動更新 |
 
 ---
 
@@ -59,4 +51,4 @@ HC Wainwright &amp; Co.  analyst Sameer Joshi   maintains Centrus Energy (NYSE:L
 - [TradingView](https://www.tradingview.com/chart/?symbol=LEU)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-11 21:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-14 09:05 HKT*
