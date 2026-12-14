@@ -1,6 +1,6 @@
 # AVGO — 博通
 
-> 最後更新：2026-12-14 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-14 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Not Nvidia. Not Broadcom. This AI Chipmaker Just Posted Record Revenue and Raised Its Outlook.](https://finnhub.io/api/news?id=b3cd0417852cd8e49567945da36b4fecbb3507ddaf883640b826ec298aac3ddc)**  
+- **[AI Chips Today - Revolutionizing Data Centers With Sustainable Cooling Innovations](https://finnhub.io/api/news?id=cd4acb57d24d6ad11e387c7b63cf3eee3fbc676d7b72f6dc30c6cf0419475c33)**  
+*Yahoo · 1h前*  
+Karman Industries has announced a significant development in the thermal and power infrastructure sector for AI data centers with a $320 million Series B fundin…
+
+- **[Oil Collapses, Airlines Soar (UAL) and Chips Bounce Back (AVGO), But Wall Street Still Books Its Second-Worst Week of 2026](https://finnhub.io/api/news?id=e342335742d44da44582b2d71a7e8a8f28d3082a6d6a2143f7ebfedfe456c001)**  
+*ChartMill · 1h前*  
+US stocks found their footing on Friday as a 7% drop in oil sent airline stocks up 10% and chipmakers rebounded. Still, the S&P 500 lost 3.2% for the week. Here…
+
+- **[Congressman Sold Nvidia Stock the Day Jensen Huang Resigned, May Have Lost 30%](https://finnhub.io/api/news?id=b1a39409fd8bee63dd7d184aa35a496556e7f2ef18927edce14ce4c0e0ef260c)**  
 *Yahoo · 2h前*  
-Marvell Technology is a rising star in the AI world.
-
-- **[If a Crash Hits in 2027, These 2 AI Stocks Are the First I'd Buy](https://finnhub.io/api/news?id=110dd68075aba27eb5d20913722c736443efa92f4d2e9a6f7674b560e976138d)**  
-*Yahoo · 4h前*  
-A market crash could create rare opportunities to buy leading AI companies at attractive valuations. Microsoft and Broadcom would be at the top of my shopping l…
-
-- **[Nvidia investors may be walking into a dangerous trap](https://finnhub.io/api/news?id=6d276fd45a5d7529f5bccf1b871cc965b000b594f08fbdfd784b18fe4d6ec849)**  
-*Yahoo · 8h前*  
-It's time to debate AI trades: Nvidia vs. Broadcom.
+Quick Read Rep. John McGuire (R-Va.) disclosed selling $1,000 to $15,000 in Nvidia stock on Nov. 12, the same day CEO Jensen Huang’s resignation was announced. …
 
 ---
 
@@ -59,4 +59,4 @@ It's time to debate AI trades: Nvidia vs. Broadcom.
 - [TradingView](https://www.tradingview.com/chart/?symbol=AVGO)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-14 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-14 21:04 HKT*
