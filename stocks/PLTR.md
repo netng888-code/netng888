@@ -1,6 +1,6 @@
 # PLTR — Palantir
 
-> 最後更新：2026-12-14 09:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-14 21:05 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
+- **[Is Palantir Stock Really Safe As Tech Falls?](https://finnhub.io/api/news?id=d359ce1a5746052ca7b1154b9c7feccc9233b807e36f85f562ffac1a51783879)**  
+*Yahoo · 1h前*  
+If you own Palantir Technologies, the past month may look like proof that it can ride out the tech sell-off. The stock rose about 4% while the Nasdaq-100 fund l…
+
+- **[Will Palantir Be Paying a Dividend in 5 Years?](https://finnhub.io/api/news?id=4e2e7af3af27cc6c3cccbdb3aeb3b379ae40688e27c4b8d4f853404b79cbe858)**  
+*Yahoo · 12h前*  
+The AI software company is piling up billions in cash, yet it ended its stock buyback program in January.
+
 - **[IBM Stock And 2 AI Software Leaders Built for Stricter AI Safety Rules](https://finnhub.io/api/news?id=65125492c9837ed08423bf3d1caa7da60b0e2a274e9df6b99e98a0577ccf4fee)**  
-*Yahoo · 5h前*  
+*Yahoo · 17h前*  
 AI safety moved from specialist debate to front-page story after Microsoft’s latest warning, and that shift in attention is already reshaping how markets think …
-
-- **[‘Incredibly Strong Leader’: Palantir CEO Alex Karp Breaks Silence on Jensen Huang Scandal, Says ‘There Is No Replacing Nvidia’](https://finnhub.io/api/news?id=0a9d1372a314806521e951d78929bb350926209c5a2c463716a79a18c975f293)**  
-*Yahoo · 6h前*  
-Quick Read Palantir CEO Alex Karp defended Nvidia CEO Jensen Huang amid national security scrutiny, calling him an "incredibly strong leader" and saying Nvidia’…
-
-- **[This S&P 500 Stock Is Down More Than 10% From Its High. Here's Why It's Worth Buying Before 2027.](https://finnhub.io/api/news?id=9f19803297139e12b4b2b366ffdb70f979ad805690b5977c1bcc2c02c4ce2c03)**  
-*Yahoo · 9h前*  
-Palantir is no longer just a defense contractor. Its AI software is winning over commercial customers, and analysts forecast 54% revenue growth in 2027.
 
 ---
 
@@ -59,4 +59,4 @@ Palantir is no longer just a defense contractor. Its AI software is winning over
 - [TradingView](https://www.tradingview.com/chart/?symbol=PLTR)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-14 09:05 HKT*
+*由 morning_monitor.py 自動生成　2026-12-14 21:05 HKT*
