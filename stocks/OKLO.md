@@ -1,6 +1,6 @@
 # OKLO — Oklo Inc
 
-> 最後更新：2026-12-14 09:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-14 21:05 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -39,7 +39,7 @@ Nuclear power just took a step closer to the factory floor and the data hall, as
 Everything you want to know about DJT's nuclear fusion deal.
 
 - **[Oklo Is Down 75% in 2026. Its First Isotope Deal Can’t Hide a Slipping Aurora Timeline](https://finnhub.io/api/news?id=cba201a9a2bfa1f9e41d41d2a1c4b2027ed21a986d7b7d3c18d4ef44287c47c8)**  
-*Yahoo · 1d前*  
+*Yahoo · 2d前*  
 Key TakeawaysOklo signed multi-year americium-241 supply deals with Zeno Power on December 7, its first major commercial isotope offtake, but it disclosed no do…
 
 ---
@@ -59,4 +59,4 @@ Key TakeawaysOklo signed multi-year americium-241 supply deals with Zeno Power o
 - [TradingView](https://www.tradingview.com/chart/?symbol=OKLO)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-14 09:05 HKT*
+*由 morning_monitor.py 自動生成　2026-12-14 21:05 HKT*
