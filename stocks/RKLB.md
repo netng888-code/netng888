@@ -1,6 +1,6 @@
 # RKLB — Rocket Lab
 
-> 最後更新：2026-12-14 09:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-14 21:05 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
+- **[How Hard Could A Sell-Off Hit Rocket Lab Stock?](https://finnhub.io/api/news?id=845874d417a416bd7a65f4ea7fbab74ba8e32319a009e8171c888a1de29604cf)**  
+*Yahoo · 1h前*  
+If you own Rocket Lab or are thinking of buying it, you know the shares have had a hard year. They closed on Friday, December 11, about 63% below their highest …
+
 - **[Jefferies Rates SpaceX a Buy With a $210 Target. Is SpaceX’s Selloff Overdone?](https://finnhub.io/api/news?id=2fd4ccf0960125edf91d64bd45dddff6c530f2a6383187666a75908ff1e44556)**  
-*Yahoo · 8h前*  
+*Yahoo · 20h前*  
 Key TakeawaysJefferies rates SpaceX a Buy with a $210 target, 45% above the stock’s Dec. 11 close.
 
 - **[Sitting on a Big Loss in Rocket Lab, AST SpaceMobile, or Archer Aviation? Here's the Tax Move to Make Before Dec. 31 -- and the 30-Day Rule That Can Ruin It.](https://finnhub.io/api/news?id=b3b7e2b5b54a5b66b900253c7a648a06e079f011ae436bf780dc4be24afa6832)**  
-*Yahoo · 9h前*  
+*Yahoo · 21h前*  
 These three space and aviation companies are well off their peaks this year. If you invested at a high, you could turn that into a tax write-off.
-
-- **[The FCC Just Approved 1 Million SpaceX AI Satellites. Here's What It Means for Rocket Lab and AST SpaceMobile.](https://finnhub.io/api/news?id=3925bf5e3d34601513f3a8d479e28e940ae3d4127fd85a66df3d946882756755)**  
-*Yahoo · 12h前*  
-Elon Musk's 1 million-satellite Starmind project could be bad news for AST SpaceMobile stock -- and great news for Rocket Lab.
 
 ---
 
@@ -59,4 +59,4 @@ Elon Musk's 1 million-satellite Starmind project could be bad news for AST Space
 - [TradingView](https://www.tradingview.com/chart/?symbol=RKLB)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-14 09:05 HKT*
+*由 morning_monitor.py 自動生成　2026-12-14 21:05 HKT*
