@@ -1,6 +1,6 @@
 # MRVL — 邁威爾科技
 
-> 最後更新：2026-12-14 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-14 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
+- **[Get Paid Now To Buy Marvell Stock Much Lower](https://finnhub.io/api/news?id=3e560fc525f77a46e4ba072c569a94d0a18a703d2db67bf54228f1cff072a49f)**  
+*Yahoo · 1h前*  
+Marvell Technology stock has lost nearly half its value over the past six months, even though the company's sales grew more than 50% from a year earlier in the …
+
 - **[Not Nvidia. Not Broadcom. This AI Chipmaker Just Posted Record Revenue and Raised Its Outlook.](https://finnhub.io/api/news?id=b3cd0417852cd8e49567945da36b4fecbb3507ddaf883640b826ec298aac3ddc)**  
-*Yahoo · 2h前*  
+*Yahoo · 14h前*  
 Marvell Technology is a rising star in the AI world.
 
 - **[If You Bought Jim Cramer’s Picks 1 Year Ago Today, Here’s What You’d Have](https://finnhub.io/api/news?id=b8b2ac84b403fab519c4dc7cccd9f4d7b8bf0188ba540bce635cfd0aef76ccdc)**  
-*Yahoo · 7h前*  
+*Yahoo · 19h前*  
 Jim Cramer used his December 9, 2025, episode of Mad Money to make a familiar point about investing. He said shareholders can miss some of the biggest gains in …
-
-- **[Opinion: Chips Will “Beat the S&P 500” Over Any 2 to 5 Years, per Adam Parker. Time to Buy Nvidia?](https://finnhub.io/api/news?id=c3ce184f9c9f83a7be4730009b1465a9742760eefdb90bb9fbe6256eaf83d58f)**  
-*Yahoo · 11h前*  
-Key TakeawaysAdam Parker of Trivariate Research said he “couldn’t be more confident” chip stocks will beat the S&P 500 over any two- to five-year stretch. Nvidi…
 
 ---
 
@@ -59,4 +59,4 @@ Key TakeawaysAdam Parker of Trivariate Research said he “couldn’t be more co
 - [TradingView](https://www.tradingview.com/chart/?symbol=MRVL)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-14 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-14 21:04 HKT*
