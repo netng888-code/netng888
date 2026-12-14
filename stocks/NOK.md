@@ -1,6 +1,6 @@
 # NOK — 諾基亞
 
-> 最後更新：2026-12-11 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-14 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$7.54** |
-| 今日變動 | ▼ $0.45　(-5.63%) |
+| 現價 | **$7.47** |
+| 今日變動 | ▼ $0.07　(-0.93%) |
 | 持倉數量 | 200 股 |
 | 平均成本 | $12.458 |
-| 未實現盈虧 | ▼ $984　(▼39.5%) |
+| 未實現盈虧 | ▼ $998　(▼40.0%) |
 
 ---
 
@@ -20,9 +20,9 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $8.38 | — |
-| Put Wall（支撐） | $7.00 | -7.2% |
-| Call Wall（阻力） | $8.00 | +6.1% |
+| Gamma Flip | $8.16 | — |
+| Put Wall（支撐） | $7.00 | -6.3% |
+| Call Wall（阻力） | $8.00 | +7.1% |
 
 **狀態：⚠️ 負Gamma區 🔵 中間地帶**
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[CIEN's Fiscal 2026 Revenues Grow 36%: Can the Momentum Continue?](https://finnhub.io/api/news?id=a9c9de383c4c8cf9e52dd8d841898ae5490975e91f9dc4a6596b229bad4617c3)**  
-*Yahoo · 1h前*  
-Ciena's 36% fiscal 2026 revenue growth and record backlog support a higher 2027 outlook, while supply constraints remain a key hurdle.
+- **[Cognitive Network Market Forecast to Grow from $2.8 Billion (2025) to $13.8 Billion by 2032, Profiling Cisco, Ericsson, Huawei, IBM, Nokia & 14 Other Key Players](https://finnhub.io/api/news?id=a605b4e885ea8b8c93e95c04bdae55fd312488d112fc7a35a41b5763834246d9)**  
+*Yahoo · 2d前*  
+Rising network complexity, 5G and edge computing, and demand for self-optimizing, secure infrastructure are driving adoption, with cognitive network solutions g…
 
-- **[Why Investors Should Be Bullish Ahead Of BlackBerry's Q3 Earnings](https://finnhub.io/api/news?id=021383e8af765fbabfcc7ea91d906e668262ea7db18e690be190f48c45b53eca)**  
-*SeekingAlpha · 1d前*  
-The bull case for BlackBerry ahead of Q3 earnings: four straight beats, $80 million in QNX Q2 revenue and a $950 million backlog support growth.
+- **[Ciena's Q4 Adjusted Gross Margin Down: Is the Pressure Temporary?](https://finnhub.io/api/news?id=471568b81829f37c85a9f9d2dc1543ea2bb6193111fd3fd5397c4db4b5c6446d)**  
+*Yahoo · 2d前*  
+CIEN's Q4 adjusted gross margin fell to 41.5% after an inventory charge. Can cost reductions and a richer product mix support a fiscal 2027 recovery?
 
-- **[Vaisala welcomes Johannes Rastas as Chief Technology Officer](https://finnhub.io/api/news?id=81e6471cfc497fbddc1763860156fc1859134c42f2ec7e3f7c664a795331eeb9)**  
-*Yahoo · 1d前*  
-Vaisala has appointed Johannes Rastas as Chief Technology Officer (CTO). He will join the Vaisala Leadership Team and report to President and CEO Kai Öistämö. R…
+- **[Arista Networks vs Nokia: Which AI Networking Stock Is Better for Retirees?](https://finnhub.io/api/news?id=f9123a38e47d24b9c7bd1b575119f075a64c2c9180a17e5cb088464b61cb6afb)**  
+*Yahoo · 2d前*  
+One AI networking stock has soared for years, while the other trades at a fraction of the price and pays a dividend. For retirees, three tests of growth, valuat…
 
 ---
 
@@ -48,7 +48,7 @@ Vaisala has appointed Johannes Rastas as Chief Technology Officer (CTO). He will
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-11 | 監控 | $7.54 | — | 自動更新 |
+| 2026-12-14 | 監控 | $7.47 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ Vaisala has appointed Johannes Rastas as Chief Technology Officer (CTO). He will
 - [TradingView](https://www.tradingview.com/chart/?symbol=NOK)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-11 21:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-14 09:04 HKT*
