@@ -1,6 +1,6 @@
 # META — Meta Platforms
 
-> 最後更新：2026-12-11 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-14 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$649.34** |
-| 今日變動 | ▼ $1.83　(-0.28%) |
+| 現價 | **$687.34** |
+| 今日變動 | ▲ $38.00　(+5.85%) |
 | 持倉數量 | 3 股 |
 | 平均成本 | $606.333 |
-| 未實現盈虧 | ▲ $129　(▲7.1%) |
+| 未實現盈虧 | ▲ $243　(▲13.4%) |
 
 ---
 
@@ -20,27 +20,27 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $617.59 | — |
-| Put Wall（支撐） | $600.00 | -7.6% |
-| Call Wall（阻力） | $700.00 | +7.8% |
+| Gamma Flip | $615.27 | — |
+| Put Wall（支撐） | $650.00 | -5.4% |
+| Call Wall（阻力） | $700.00 | +1.8% |
 
-**狀態：✅ 正Gamma區 🔵 中間地帶**
+**狀態：✅ 正Gamma區 🟡 接近Call牆**
 
 ---
 
 ## 📰 最新新聞
 
-- **[Anthropic Raises New Concerns Over AI Safety](https://finnhub.io/api/news?id=004055d610a422d88e55c18f74f541f1126792f53c724bbb8f3a10dc5fda52ab)**  
-*Yahoo · 0h前*  
-The Claude developer revises its risk assessment as increasingly powerful models complicate safety evaluations.
+- **[Dow Jones Futures Rise: Can Market Rebound? Oracle, Micron Earnings Ahead](https://finnhub.io/api/news?id=d91c05fa85b5b8bfb2bbee819c6ebd5a9f8f5deec40b9c7baedf99d535b9e9b1)**  
+*Yahoo · 1h前*  
+Tech stocks bounced Friday but it was an ugly market week. Anthropic and Meta lead seven strong stocks. Oracle and Micron earnings loom.
 
-- **[Meta Is Closing WhatsApp to Outside AI Assistants. Who Loses and What Meta Gains.](https://finnhub.io/api/news?id=55aef239d2b4ce63a9f84b40d177a49ccace957e4753c9ff84e1e58d6b68f9a6)**  
-*Yahoo · 0h前*  
-Meta is shutting rival AI assistants out of WhatsApp, and one startup founder is already feeling the cutoff. But a British regulator is circling, and Meta's own…
+- **[Meta Stock Is Back in Positive Territory for 2026. Here's Why I'm Not Buying.](https://finnhub.io/api/news?id=b57ea3ef2c8e96ff2ada09005c953c1c3ddddd4ab8d09d8e3ce36591c6201f83)**  
+*Yahoo · 2h前*  
+The Facebook parent's shares have gained about 23% in three weeks without a new earnings report.
 
-- **[Elon Musk raises red flag just hours after Apple, Google and Microsoft team up on joint statement: ‘No longer secure’](https://finnhub.io/api/news?id=28715d476c8089a92ed0ea1c36dda40d442d29bff7b95e2b6e52e42a9ca1f109)**  
-*Yahoo · 0h前*  
-AI may be raising the stakes.
+- **[Anthropic's Dario Amodei says $348B titans Jensen Huang and Mark Zuckerberg don't truly understand AI](https://finnhub.io/api/news?id=8ae1cbe0628c34bc0ab712fe1313e48aa2e399324f8d18b88f907cb2770aa334)**  
+*Yahoo · 7h前*  
+Anthropic's Dario Amodei says $348B tech titans, Jensen Huang and Mark Zuckerberg, don't truly understand the advanced behaviors of AI.
 
 ---
 
@@ -48,7 +48,7 @@ AI may be raising the stakes.
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-11 | 監控 | $649.34 | — | 自動更新 |
+| 2026-12-14 | 監控 | $687.34 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ AI may be raising the stakes.
 - [TradingView](https://www.tradingview.com/chart/?symbol=META)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-11 21:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-14 09:04 HKT*
