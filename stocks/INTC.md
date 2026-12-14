@@ -1,6 +1,6 @@
 # INTC — 英特爾 Intel
 
-> 最後更新：2026-12-14 09:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-14 21:05 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Jim Cramer sends a strong signal to Intel stock investors](https://finnhub.io/api/news?id=0074e4dcbc81310a3b627c131289a5da9d8fca9d291350be533af5d566b22f26)**  
-*Yahoo · 0h前*  
-One of Cramer’s biggest calls of the year is taking an unexpected turn.
+- **[AI Chips “Outgrew Their Own Packaging,” per SemiAnalysis. It Sees Intel’s EMIB-T at 17% of 2.5D Demand by 2030](https://finnhub.io/api/news?id=af5ec1d4b9d3b69770630106d56bc9d0cc84918f94baeef6d29e6cfa0fedb91d)**  
+*Yahoo · 1h前*  
+Key TakeawaysSemiAnalysis sees TSMC’s CoWoS-L at 77% of 2. 5D packaging demand by 2030 and Intel’s EMIB-T at 17%.
 
-- **[Tesla’s Semiconductor Ambitions Could Undermine Samsung’s $16.5 Billion Chip Deal](https://finnhub.io/api/news?id=fef4068aaf54b8b91962ccc6956928da57b42d5639df231b85598c53e8fd6337)**  
-*Yahoo · 2h前*  
-Tesla needs Samsung to build its next-generation AI chips, yet it is quietly courting the very engineers who make that possible. As a canceled processor exposes…
+- **[What Is Intel (INTC) Telling Investors About Alleged Government Pressure?](https://finnhub.io/api/news?id=cfa816b18f7103483473d14efaf355a58fbd5b77aa3445dc0d532e03e457aac6)**  
+*Yahoo · 8h前*  
+Intel (NasdaqGS: INTC) is facing shareholder lawsuits after reports that its board and CEO were pressured by the Trump administration to accept a funding deal i…
 
-- **[Lawmakers Target Trump’s Equity Stakes. USA Rare Earth Has $1.6 Billion Riding on One](https://finnhub.io/api/news?id=77388675f51fab1013ca36036acccaf92739a50184f64657c4a52e9fb83489a0)**  
-*Yahoo · 7h前*  
-Key TakeawaysBoth versions of this year’s defense bill would stop the Pentagon’s new Economic Defense Coordination Unit from taking equity stakes until the Pent…
+- **[Apple vs. Intel: Here's What Revenue Trends Tell Investors About These Tech Giants](https://finnhub.io/api/news?id=b4b403453c6c4892860b4fba1cace7f2c4cb90477605634369d0ac3ef450e273)**  
+*Yahoo · 10h前*  
+Apple substantially out-earned Intel on total revenue over the last eight quarters, but Intel's own sales have been climbing.
 
 ---
 
@@ -59,4 +59,4 @@ Key TakeawaysBoth versions of this year’s defense bill would stop the Pentagon
 - [TradingView](https://www.tradingview.com/chart/?symbol=INTC)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-14 09:05 HKT*
+*由 morning_monitor.py 自動生成　2026-12-14 21:05 HKT*
