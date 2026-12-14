@@ -1,6 +1,6 @@
 # META — Meta Platforms
 
-> 最後更新：2026-12-14 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-14 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Dow Jones Futures Rise: Can Market Rebound? Oracle, Micron Earnings Ahead](https://finnhub.io/api/news?id=d91c05fa85b5b8bfb2bbee819c6ebd5a9f8f5deec40b9c7baedf99d535b9e9b1)**  
+- **[Should You Worry About AI In 2027? The Top Spot Changed Hands 41 Times](https://finnhub.io/api/news?id=7343858dc673df6b62e6f095c931a8e8406efab20b40978bb033810f1dad6d4a)**  
 *Yahoo · 1h前*  
-Tech stocks bounced Friday but it was an ugly market week. Anthropic and Meta lead seven strong stocks. Oracle and Micron earnings loom.
+For questions about this article or underlying research, email help@trefis.com.
 
-- **[Meta Stock Is Back in Positive Territory for 2026. Here's Why I'm Not Buying.](https://finnhub.io/api/news?id=b57ea3ef2c8e96ff2ada09005c953c1c3ddddd4ab8d09d8e3ce36591c6201f83)**  
-*Yahoo · 2h前*  
-The Facebook parent's shares have gained about 23% in three weeks without a new earnings report.
+- **[Oil Collapses, Airlines Soar (UAL) and Chips Bounce Back (AVGO), But Wall Street Still Books Its Second-Worst Week of 2026](https://finnhub.io/api/news?id=e342335742d44da44582b2d71a7e8a8f28d3082a6d6a2143f7ebfedfe456c001)**  
+*ChartMill · 1h前*  
+US stocks found their footing on Friday as a 7% drop in oil sent airline stocks up 10% and chipmakers rebounded. Still, the S&P 500 lost 3.2% for the week. Here…
 
-- **[Anthropic's Dario Amodei says $348B titans Jensen Huang and Mark Zuckerberg don't truly understand AI](https://finnhub.io/api/news?id=8ae1cbe0628c34bc0ab712fe1313e48aa2e399324f8d18b88f907cb2770aa334)**  
-*Yahoo · 7h前*  
-Anthropic's Dario Amodei says $348B tech titans, Jensen Huang and Mark Zuckerberg, don't truly understand the advanced behaviors of AI.
+- **[The Data Center Build-Out Is “Poised to Slow Down” Next Year, per Torsten Slok. Bad News for Nvidia](https://finnhub.io/api/news?id=f6b8c8d721b76a426c94852b133131a146c06b3e06744f00d0c02a0c745f99d5)**  
+*Yahoo · 1h前*  
+Key TakeawaysApollo chief economist Torsten Slok said the data center build-out is set to slow next year, right after the Fed raised rates on Dec. 9.
 
 ---
 
@@ -59,4 +59,4 @@ Anthropic's Dario Amodei says $348B tech titans, Jensen Huang and Mark Zuckerber
 - [TradingView](https://www.tradingview.com/chart/?symbol=META)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-14 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-14 21:04 HKT*
