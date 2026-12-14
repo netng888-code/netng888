@@ -1,6 +1,6 @@
 # ISRG — 直覺外科公司
 
-> 最後更新：2026-12-14 09:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-14 21:05 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -39,7 +39,7 @@ Medtronic bets on artificial intelligence and its extensive relationships with h
 SYK's FDA clearance for Amplified IVL expands its vascular portfolio and could open growth opportunities in treating complex arterial disease.
 
 - **[Intuitive Surgical, Inc. (ISRG) is Attracting Investor Attention: Here is What You Should Know](https://finnhub.io/api/news?id=740efdeaa3069c29eed9db8d0f0f7cc0343cb44d3f5af73a06770b780b1d572e)**  
-*Yahoo · 2d前*  
+*Yahoo · 3d前*  
 Zacks.com users have recently been watching Intuitive Surgical (ISRG) quite a bit. Thus, it is worth knowing the facts that could determine the stock's prospect…
 
 ---
@@ -59,4 +59,4 @@ Zacks.com users have recently been watching Intuitive Surgical (ISRG) quite a bi
 - [TradingView](https://www.tradingview.com/chart/?symbol=ISRG)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-14 09:05 HKT*
+*由 morning_monitor.py 自動生成　2026-12-14 21:05 HKT*
