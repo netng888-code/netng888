@@ -1,6 +1,6 @@
 # INTC — 英特爾 Intel
 
-> 最後更新：2026-12-11 21:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-14 09:05 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$53.28** |
-| 今日變動 | ▼ $4.27　(-7.42%) |
+| 現價 | **$54.65** |
+| 今日變動 | ▲ $1.37　(+2.57%) |
 | 持倉數量 | 10 股 |
 | 平均成本 | $107.000 |
-| 未實現盈虧 | ▼ $537　(▼50.2%) |
+| 未實現盈虧 | ▼ $524　(▼48.9%) |
 
 ---
 
@@ -20,9 +20,9 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $58.01 | — |
-| Put Wall（支撐） | $50.00 | -6.2% |
-| Call Wall（阻力） | $60.00 | +12.6% |
+| Gamma Flip | $59.48 | — |
+| Put Wall（支撐） | $50.00 | -8.5% |
+| Call Wall（阻力） | $60.00 | +9.8% |
 
 **狀態：⚠️ 負Gamma區 🔵 中間地帶**
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[What Is The Biggest Threat To Intel Stock?](https://finnhub.io/api/news?id=2b74c88678f5b04e3f45b9f0fb08b41b65d1f9bccab4607c2dafa8f9effa6326)**  
-*Yahoo · 1h前*  
-Today's big story: Why Love The Yo-Yo Economy.
+- **[Jim Cramer sends a strong signal to Intel stock investors](https://finnhub.io/api/news?id=0074e4dcbc81310a3b627c131289a5da9d8fca9d291350be533af5d566b22f26)**  
+*Yahoo · 0h前*  
+One of Cramer’s biggest calls of the year is taking an unexpected turn.
 
-- **[Intel Stock And Two AI Chip Names Facing Export Control Pressure](https://finnhub.io/api/news?id=b6095afc975f73c6437a4517def14a4549ecbf6eb33454bb515b06ff1089d628)**  
-*Yahoo · 1h前*  
-Geopolitics is starting to redraw the AI supply chain, and Nvidia’s regulatory spotlight is forcing investors to rethink where the real leverage now sits. Expor…
+- **[Tesla’s Semiconductor Ambitions Could Undermine Samsung’s $16.5 Billion Chip Deal](https://finnhub.io/api/news?id=fef4068aaf54b8b91962ccc6956928da57b42d5639df231b85598c53e8fd6337)**  
+*Yahoo · 2h前*  
+Tesla needs Samsung to build its next-generation AI chips, yet it is quietly courting the very engineers who make that possible. As a canceled processor exposes…
 
-- **[Is Intel (INTC) Expensive On Its AI Data Collaboration News?](https://finnhub.io/api/news?id=d5a7e810999d3490b00c2e72372374d990693208767070452a80929244c78a36)**  
-*Yahoo · 11h前*  
-Intel (INTC) is back in focus after Duality Technologies announced a three way collaboration with Intel and Red Hat to support stricter control of sensitive AI …
+- **[Lawmakers Target Trump’s Equity Stakes. USA Rare Earth Has $1.6 Billion Riding on One](https://finnhub.io/api/news?id=77388675f51fab1013ca36036acccaf92739a50184f64657c4a52e9fb83489a0)**  
+*Yahoo · 7h前*  
+Key TakeawaysBoth versions of this year’s defense bill would stop the Pentagon’s new Economic Defense Coordination Unit from taking equity stakes until the Pent…
 
 ---
 
@@ -48,7 +48,7 @@ Intel (INTC) is back in focus after Duality Technologies announced a three way c
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-11 | 監控 | $53.28 | — | 自動更新 |
+| 2026-12-14 | 監控 | $54.65 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ Intel (INTC) is back in focus after Duality Technologies announced a three way c
 - [TradingView](https://www.tradingview.com/chart/?symbol=INTC)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-11 21:05 HKT*
+*由 morning_monitor.py 自動生成　2026-12-14 09:05 HKT*
