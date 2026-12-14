@@ -1,6 +1,6 @@
 # NVDA — 英偉達
 
-> 最後更新：2026-12-14 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-14 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Dow Jones Futures Rise: Can Market Rebound? Oracle, Micron Earnings Ahead](https://finnhub.io/api/news?id=d91c05fa85b5b8bfb2bbee819c6ebd5a9f8f5deec40b9c7baedf99d535b9e9b1)**  
+- **[YieldMax® ETFs Announces Distributions on MSST, NVIT, and TEST](https://finnhub.io/api/news?id=40577d693b9348ed94f34367b642ae461fbb3a0ad11e69ef35b90b74ee05a33a)**  
 *Yahoo · 1h前*  
-Tech stocks bounced Friday but it was an ugly market week. Anthropic and Meta lead seven strong stocks. Oracle and Micron earnings loom.
+CHICAGO, MILWAUKEE and NEW YORK, Dec. 14, 2026 (GLOBE NEWSWIRE) -- YieldMax® today announced distributions for the YieldMax® Performance & Distribution Target 2…
 
-- **[Opinion: “The U.S. Economy Is Basically an AI Economy,” per a CNBC Guest. Nvidia’s Slide Is Everyone’s Problem Now](https://finnhub.io/api/news?id=cecc33d3b28f76ebe1763dec4e41860b1e9faa540db2b5a67a9bc47a002ba384)**  
+- **[Energy Transfer vs. Enterprise Products Partners: Which High-Yield Pipeline Stock Will Outperform in 2027?](https://finnhub.io/api/news?id=64769a7e079acef1e9c4cfc83b42b1623d08ffd60666017b7904ace6ef06f20e)**  
 *Yahoo · 1h前*  
-Key TakeawaysNvidia (NVDA) hit its lowest share price of 2026 on December 11, despite quarterly revenue more than doubling year over year. Microsoft (MSFT) and …
+Energy Transfer and Enterprise Products Partners are two top midstream stocks heading into 2027, but one clearly offers more upside.
 
-- **[Stock Futures Are Rising Ahead of Oracle, Micron Earnings](https://finnhub.io/api/news?id=03996e3a1414d7833dee6f050479566e017067f6699de738510124712bf2c94e)**  
+- **[Lockheed Martin Expects Up to $8 Billion in Free Cash Flow This Year. Here's What That Means for Its Dividend in 2027.](https://finnhub.io/api/news?id=60e749de0111f46b0d4ec42f918f291eb0aaa52d4628a768798a2ea23ea46a91)**  
 *Yahoo · 1h前*  
-The week will also feature testimony by Commerce Secretary Howard Lutnick as the Senate questions oversight of U.S. export controls.
+Lockheed Martin has increased its dividend for the past 24 years, and investors can expect more of the same next year as well.
 
 ---
 
@@ -59,4 +59,4 @@ The week will also feature testimony by Commerce Secretary Howard Lutnick as the
 - [TradingView](https://www.tradingview.com/chart/?symbol=NVDA)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-14 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-14 21:04 HKT*
