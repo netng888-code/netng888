@@ -1,6 +1,6 @@
 # OKLO — Oklo Inc
 
-> 最後更新：2026-12-11 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-14 09:05 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$18.40** |
-| 今日變動 | ▼ $1.30　(-6.60%) |
+| 現價 | **$18.13** |
+| 今日變動 | ▼ $0.27　(-1.47%) |
 | 持倉數量 | 40 股 |
 | 平均成本 | $30.059 |
-| 未實現盈虧 | ▼ $466　(▼38.8%) |
+| 未實現盈虧 | ▼ $477　(▼39.7%) |
 
 ---
 
@@ -20,9 +20,9 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $19.47 | — |
-| Put Wall（支撐） | $17.50 | -4.9% |
-| Call Wall（阻力） | $25.00 | +35.9% |
+| Gamma Flip | $21.73 | — |
+| Put Wall（支撐） | $17.50 | -3.5% |
+| Call Wall（阻力） | $25.00 | +37.9% |
 
 **狀態：⚠️ 負Gamma區 🔵 中間地帶**
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[As Oklo Signs a New Nuclear Battery Power Deal, Here’s How You Should Play OKLO Stock](https://finnhub.io/api/news?id=1a6a0241af757160a857605679489c3d5deea6feddaeebb844a41fcdc1986efd)**  
-*Yahoo · 14h前*  
-Oklo’s latest nuclear battery deal offers a fresh growth catalyst, but is OKLO stock worth buying?
+- **[3 Nuclear Energy Stocks for AI Power After X Energy Wins US Approval](https://finnhub.io/api/news?id=5a41d98c5a0fc28ed30eb11c4126015e90a366b05a5bfb9e50f698502550eb23)**  
+*Yahoo · 1d前*  
+Nuclear power just took a step closer to the factory floor and the data hall, as X-energy secured U.S. regulatory approval for its first Xe-100 project with Dow…
 
-- **[Oklo Sinks 7% as Hot Inflation and a Fed Hike Hit Rate-Sensitive Nuclear Stocks](https://finnhub.io/api/news?id=6ea1e10f787ee38ab6d18bc137fb354387fd4aa422435809fe97cb24169cc42e)**  
-*Yahoo · 15h前*  
-Key TakeawaysOklo fell 7% today, with NuScale Power and Fervo Energy, after November inflation came in at 3. 7%, a day after a Federal Reserve rate hike.
+- **[Trump Media Bet The House On Bitcoin Just Before 'Holy Grail' Nuke Merger Closes](https://finnhub.io/api/news?id=0fe413777fd3f90bce20a3070445f870603b405d0c903cc7038aba116d9b71fb)**  
+*Yahoo · 1d前*  
+Everything you want to know about DJT's nuclear fusion deal.
 
-- **[NuScale Sinks 8% on BofA Downgrade After Romania Loss: Northland Calls It “Disappointing, but Not Unexpected”](https://finnhub.io/api/news?id=911a81900ba03992fccf386419b8bdcd081409a2fdc5928c889def7f84a6c5b0)**  
-*Yahoo · 16h前*  
-Key TakeawaysNuScale fell 8% today on a Bank of America downgrade, a day after Romania dropped it from the Doicești reactor project. Northland, still at Outperf…
+- **[Oklo Is Down 75% in 2026. Its First Isotope Deal Can’t Hide a Slipping Aurora Timeline](https://finnhub.io/api/news?id=cba201a9a2bfa1f9e41d41d2a1c4b2027ed21a986d7b7d3c18d4ef44287c47c8)**  
+*Yahoo · 1d前*  
+Key TakeawaysOklo signed multi-year americium-241 supply deals with Zeno Power on December 7, its first major commercial isotope offtake, but it disclosed no do…
 
 ---
 
@@ -48,7 +48,7 @@ Key TakeawaysNuScale fell 8% today on a Bank of America downgrade, a day after R
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-11 | 監控 | $18.40 | — | 自動更新 |
+| 2026-12-14 | 監控 | $18.13 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ Key TakeawaysNuScale fell 8% today on a Bank of America downgrade, a day after R
 - [TradingView](https://www.tradingview.com/chart/?symbol=OKLO)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-11 21:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-14 09:05 HKT*
