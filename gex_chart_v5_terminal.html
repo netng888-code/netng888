@@ -796,13 +796,19 @@
     (6) 頁頂「GEX TERMINAL」旁加細字版號＋更新日期。
     ⚠️ 假期前夜（例如2027-01-17週日晚、2026-12-24晚）有冇夜盤，交易所未有明確資料，暫時按「下一曆日係假期＝冇夜盤」處理，
     日後核實後改detectSessionAt()。futu_bridge／telegram_bot嘅session函數仍要同步改（等Futu確認）。
+  v5.55（2026-12-14）：持倉股數／成本按Futu結單CSV（2026-11-30，512份結單重放，已對結單22隻持倉0差異）全面校正，並擴充Watchlist。
+    (1) PORTFOLIO：TSM 10→5股（2026-11-18只買咗5股，之前輸入錯誤）；其餘18隻股數無誤，成本改用CSV加權平均成本（含手續費，
+        例如GOOGL 245.04→245.4806），Dashboard舊成本唔含手續費所以全部略細。
+    (2) HOLDINGS quicklinks按2026-11-30結單價×股數重新排序（TSM因減半由第4位降至第5位）。
+    (3) WATCHLIST新增32隻過往持倉／曾買期權標的（AA／AAPL／ABSI／AI／AMZN／ARM／ASTS／COIN／CRCL／DKNG／EUAD／EWY／LEN／LYTE／MP／MSTR／MU／NVDL／QBTS／QCOM／RDDT／SANA／SMCI／SOUN／TEM／TSLQ／UGL／UNG／UPST／BLSH／SLV／SQQQ），原有36隻保留；ANT暫不加入（待確認Futu GEX查唔查到）。
+    純前端資料更新：唔使升級futu_bridge；telegram_bot／index.html／github_gex_updater嘅PORTFOLIO要同步（TSM 10→5）。
   ═══════════════════════════════════════════════════
 -->
 <html lang="zh-HK">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>GEX Chart — Futu Bridge (v5.54)</title>
+<title>GEX Chart — Futu Bridge (v5.55)</title>
 <script>
 // v5.30：render前先set好data-theme，避免先閃一下預設色（flash of wrong theme）
 (function(){
@@ -1301,7 +1307,7 @@ footer{margin-top:20px;display:flex;align-items:center;justify-content:space-bet
 
 <header>
   <div class="h-left">
-    <h1>GEX TERMINAL<span class="ver-tag">v5.54 · 更新 2026-12-03</span></h1>
+    <h1>GEX TERMINAL<span class="ver-tag">v5.55 · 更新 2026-12-14</span></h1>
     <div class="sub">Futu Bridge · 持倉總覽 + GEX + K線 + Money Flow</div>
   </div>
   <div style="text-align:right">
@@ -1971,7 +1977,7 @@ let gexReqSeq = 0, klineReqSeq = 0, aiReqSeq = 0, whyReqSeq = 0;
 
 // ── Futu 持倉 + Watchlist（quicklinks 來源）────────────────────
 // 持倉：holdings_US CSV（依市值降序）。改持倉後記得同步更新呢度。
-const HOLDINGS = ['GOOGL','AVGO','NVDA','TSM','MRVL','TER','META','PLTR','LEU','NOK','OKLO','RDW','ISRG','INTC','CIFR','RKLB','VRT','RR','SERV'];
+const HOLDINGS = ['GOOGL','NVDA','AVGO','META','TSM','NOK','MRVL','TER','PLTR','OKLO','ISRG','LEU','CIFR','INTC','RKLB','VRT','RDW','RR','SERV'];
 // Watchlist：GitHub live mywatchlist.html（21隻）+ 用戶另外要求加入嘅5隻（GLD/KLAC/LRCX/AMAT/ASML）
 // + 2026-07-10新增5隻生物科技/製藥股（LLY/VRTX/REGN/MRNA/BNTX）
 // + 2026-07-18新增SKHY（SK海力士ADR，2026年7月NASDAQ新上市，原代碼SKHYV
@@ -1980,7 +1986,7 @@ const HOLDINGS = ['GOOGL','AVGO','NVDA','TSM','MRVL','TER','META','PLTR','LEU','
 //   COHR（Coherent，光學元件/AI數據中心互連）／NBIS（Nebius Group，
 //   AI基建雲）／LITE（Lumentum——原持倉，2026-08已於$940全數沽出
 //   鎖利+$120清倉，改放watchlist繼續追蹤，唔再喺HOLDINGS清單）
-const WATCHLIST = ['GLD','SPCX','INTC','NOK','TSLA','RGTI','HOOD','AMD','IONQ','BB','SNDK','SNOW','MDT','IBM','TXN','FLEX','TER','NVT','INSP','MPWR','IFNNY','NPCE','KLAC','LRCX','AMAT','ASML','LLY','VRTX','REGN','MRNA','BNTX','SKHY','CRWV','COHR','NBIS','LITE'];
+const WATCHLIST = ['GLD','SPCX','INTC','NOK','TSLA','RGTI','HOOD','AMD','IONQ','BB','SNDK','SNOW','MDT','IBM','TXN','FLEX','TER','NVT','INSP','MPWR','IFNNY','NPCE','KLAC','LRCX','AMAT','ASML','LLY','VRTX','REGN','MRNA','BNTX','SKHY','CRWV','COHR','NBIS','LITE','AA','AAPL','ABSI','AI','AMZN','ARM','ASTS','COIN','CRCL','DKNG','EUAD','EWY','LEN','LYTE','MP','MSTR','MU','NVDL','QBTS','QCOM','RDDT','SANA','SMCI','SOUN','TEM','TSLQ','UGL','UNG','UPST','BLSH','SLV','SQQQ'];
 
 function buildQuicklinks() {
   document.getElementById('hold-cnt').textContent = `(${HOLDINGS.length})`;
@@ -2000,26 +2006,27 @@ buildQuicklinks();
 // ── 持倉靜態數據（成本 + 股數）── 移植自futu.html，用返
 // holdings_US_20260706.csv 最新數字修正咗MU（2→1股，7/2有部分賣出）
 // 同NOK（100@13.50→150@13.167，之前個file漏咗一次加倉）
+// v5.55：股數／成本以Futu結單CSV重放為準（加權平均成本，已含手續費；TSM 10→5股）。
 const PORTFOLIO = {
-  'GOOGL':{qty:20,  cost:245.04  },
-  'NVDA': {qty:30,  cost:176.0417},
-  'AVGO': {qty:10,  cost:378.602 },
-  'TSM':  {qty:10,  cost:360.00  },
-  'MRVL': {qty:10,  cost:223.9121},
-  'TER':  {qty:5,   cost:92.00   },
-  'META': {qty:3,   cost:606.333 },
-  'NOK':  {qty:200, cost:12.458  },
-  'RDW':  {qty:40,  cost:15.65   },
-  'LEU':  {qty:8,   cost:197.50  },
-  'OKLO': {qty:40,  cost:30.05875},
-  'RKLB': {qty:10,  cost:76.00   },
-  'PLTR': {qty:6,   cost:127.304 },
-  'ISRG': {qty:2,   cost:453.10  },
-  'INTC': {qty:10,  cost:107.00  },
-  'CIFR': {qty:100, cost:10.00   },
-  'RR':   {qty:300, cost:2.445   },
-  'VRT':  {qty:2,   cost:303.76  },
-  'SERV': {qty:30,  cost:11.743  },
+  'GOOGL':{qty:20,  cost:245.4806},
+  'NVDA': {qty:30,  cost:176.2838},
+  'AVGO': {qty:10,  cost:379.3708},
+  'TSM':  {qty:5,   cost:360.4020},
+  'MRVL': {qty:10,  cost:224.4624},
+  'TER':  {qty:5,   cost:92.2020},
+  'META': {qty:3,   cost:608.3233},
+  'NOK':  {qty:200, cost:12.4903},
+  'RDW':  {qty:40,  cost:15.6928},
+  'LEU':  {qty:8,   cost:198.0012},
+  'OKLO': {qty:40,  cost:30.2073},
+  'RKLB': {qty:10,  cost:76.3020},
+  'PLTR': {qty:6,   cost:127.8882},
+  'ISRG': {qty:2,   cost:454.1000},
+  'INTC': {qty:10,  cost:107.2020},
+  'CIFR': {qty:100, cost:10.0229},
+  'RR':   {qty:300, cost:2.4633},
+  'VRT':  {qty:2,   cost:304.7600},
+  'SERV': {qty:30,  cost:11.9453},
 };
 
 const PRE_FIELDS = ['pre_price','pre_change_rate','pre_change_val','pre_volume','pre_high_price','pre_low_price'];
