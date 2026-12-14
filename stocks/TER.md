@@ -1,6 +1,6 @@
 # TER — 泰瑞達
 
-> 最後更新：2026-12-14 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-14 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -31,11 +31,11 @@
 ## 📰 最新新聞
 
 - **[3 AI Infrastructure Stocks Retail Investors Are Watching For Data Center Growth](https://finnhub.io/api/news?id=95a8d36dfba53fa5e80aa00af937bd3b47b36710efe9eb2eb76a7dde8c5eefa6)**  
-*Yahoo · 8h前*  
+*Yahoo · 20h前*  
 AI is no longer just a software story; it is a race for the chips, data centers and cloud plumbing that keep models like Anthropic’s systems running. That shift…
 
 - **[Teradyne (NASDAQ:TER) Delivers High-Growth Metrics and Improving Fundamentals](https://finnhub.io/api/news?id=7d601309cb2505b9c4f386b1dae0dcc90b6e9a4ed27479cd062d7ebaf613767e)**  
-*ChartMill · 1d前*  
+*ChartMill · 2d前*  
 Teradyne passes most of Navellier’s Little Book growth screen on earnings, sales, cash flow and ROE, but cyclicality and valuation risks remain.
 
 - **[S&P 500 Top Movers for December 11, 2026: Airlines and Semiconductor Stocks Among Gainers, Energy and Financials Among Decliners](https://finnhub.io/api/news?id=ec97fa566abb5848d134392c1edb57a7f526f79907da753c3b8704fca359bca5)**  
@@ -59,4 +59,4 @@ S&P 500 top movers on December 11, 2026: United Airlines, Broadcom, Southwest, F
 - [TradingView](https://www.tradingview.com/chart/?symbol=TER)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-14 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-14 21:04 HKT*
