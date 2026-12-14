@@ -1,6 +1,6 @@
 # TER — 泰瑞達
 
-> 最後更新：2026-12-11 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-14 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$211.44** |
-| 今日變動 | ▼ $17.22　(-7.53%) |
+| 現價 | **$225.77** |
+| 今日變動 | ▲ $14.33　(+6.78%) |
 | 持倉數量 | 5 股 |
 | 平均成本 | $92.000 |
-| 未實現盈虧 | ▲ $597　(▲129.8%) |
+| 未實現盈虧 | ▲ $669　(▲145.4%) |
 
 ---
 
@@ -20,27 +20,27 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $243.65 | — |
-| Put Wall（支撐） | $195.00 | -7.8% |
-| Call Wall（阻力） | $250.00 | +18.2% |
+| Gamma Flip | $263.66 | — |
+| Put Wall（支撐） | $220.00 | -2.6% |
+| Call Wall（阻力） | $227.50 | +0.8% |
 
-**狀態：⚠️ 負Gamma區 🔵 中間地帶**
+**狀態：⚠️ 負Gamma區 🔴 逼近Call牆**
 
 ---
 
 ## 📰 最新新聞
 
-- **[Best Growth Stocks to Buy for December 11th](https://finnhub.io/api/news?id=6c97f15c3a3a45342a933ffe4d6be6dc71626a2d611016c67701e7eca2c0ef29)**  
-*Yahoo · 5h前*  
-OSCR, PBR and TER made it to the Zacks Rank #1 (Strong Buy) growth stocks list on December 11th, 2026.
+- **[3 AI Infrastructure Stocks Retail Investors Are Watching For Data Center Growth](https://finnhub.io/api/news?id=95a8d36dfba53fa5e80aa00af937bd3b47b36710efe9eb2eb76a7dde8c5eefa6)**  
+*Yahoo · 8h前*  
+AI is no longer just a software story; it is a race for the chips, data centers and cloud plumbing that keep models like Anthropic’s systems running. That shift…
 
-- **[Can Teradyne (TER) Justify Its Price With Future Cash Flow?](https://finnhub.io/api/news?id=ee161c06cf6ff12f4a965f247fbf4c8988dc342fc03c11f38792dcfefb3c9afb)**  
-*Yahoo · 6h前*  
-Teradyne has given long term holders a powerful ride, with the share price moving sharply over the past few years and more recently pulling back. That mix of a …
+- **[Teradyne (NASDAQ:TER) Delivers High-Growth Metrics and Improving Fundamentals](https://finnhub.io/api/news?id=7d601309cb2505b9c4f386b1dae0dcc90b6e9a4ed27479cd062d7ebaf613767e)**  
+*ChartMill · 1d前*  
+Teradyne passes most of Navellier’s Little Book growth screen on earnings, sales, cash flow and ROE, but cyclicality and valuation risks remain.
 
-- **[Teradyne (TER) Stock Slides as Market Rises: Facts to Know Before You Trade](https://finnhub.io/api/news?id=29bf0602ca3add73a1a9eeffb61e8b8afceb7f45a7f6a883aa1b1b7ebc9b1176)**  
-*Yahoo · 2d前*  
-In the most recent trading session, Teradyne (TER) closed at $221.44, indicating a -6.01% shift from the previous trading day.
+- **[S&P 500 Top Movers for December 11, 2026: Airlines and Semiconductor Stocks Among Gainers, Energy and Financials Among Decliners](https://finnhub.io/api/news?id=ec97fa566abb5848d134392c1edb57a7f526f79907da753c3b8704fca359bca5)**  
+*ChartMill · 2d前*  
+S&P 500 top movers on December 11, 2026: United Airlines, Broadcom, Southwest, Flex, Delta and Micron gained; Dell, Principal, APA, Halliburton and Huntington B…
 
 ---
 
@@ -48,7 +48,7 @@ In the most recent trading session, Teradyne (TER) closed at $221.44, indicating
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-11 | 監控 | $211.44 | — | 自動更新 |
+| 2026-12-14 | 監控 | $225.77 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ In the most recent trading session, Teradyne (TER) closed at $221.44, indicating
 - [TradingView](https://www.tradingview.com/chart/?symbol=TER)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-11 21:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-14 09:04 HKT*
