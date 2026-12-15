@@ -1,6 +1,6 @@
 # NOK — 諾基亞
 
-> 最後更新：2026-12-15 09:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-15 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,7 +30,17 @@
 
 ## 📰 最新新聞
 
-- 暫無新聞
+- **[BT and Nokia expand strategic partnership to boost network capacity and performance](https://finnhub.io/api/news?id=8dc8dfc86f405d0888db26e87e9112ad1446567b73795dc6adba795a958d1882)**  
+*Yahoo · 6h前*  
+Press ReleaseBT and Nokia expand strategic partnership to boost network capacity and performance Partnership will help BT deliver greater network capacity, perf…
+
+- **[Top Stocks Under $20 to Buy and Hold](https://finnhub.io/api/news?id=1c195874c3780f652b1202e354c0b1bd38aca094056a2134c802f90ead0603f8)**  
+*Yahoo · 14h前*  
+Our top picks for stocks priced under $20 offer strong fundamentals and reliable dividends, so they represent good value, too.
+
+- **[Ciena Dropped 5% in a Week on an Inventory Charge. Evercore Sees 46% Upside From Here](https://finnhub.io/api/news?id=5eefa34b7b65be90d6fa8b70b6a96e6b7acb5df8add38db89ac92918e88e5254)**  
+*Yahoo · 18h前*  
+Key TakeawaysCiena stock fell 5% in a week after an inventory charge pushed adjusted EPS to $1. 89, below the $2.
 
 ---
 
@@ -49,4 +59,4 @@
 - [TradingView](https://www.tradingview.com/chart/?symbol=NOK)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-15 09:05 HKT*
+*由 morning_monitor.py 自動生成　2026-12-15 21:04 HKT*
