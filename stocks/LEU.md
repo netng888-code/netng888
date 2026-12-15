@@ -1,6 +1,6 @@
 # LEU — Centrus Energy
 
-> 最後更新：2026-12-14 21:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-15 09:05 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$70.94** |
-| 今日變動 | ▼ $3.31　(-4.46%) |
+| 現價 | **$71.54** |
+| 今日變動 | ▲ $0.60　(+0.85%) |
 | 持倉數量 | 8 股 |
-| 平均成本 | $197.500 |
-| 未實現盈虧 | ▼ $1,012　(▼64.1%) |
+| 平均成本 | $198.001 |
+| 未實現盈虧 | ▼ $1,012　(▼63.9%) |
 
 ---
 
@@ -20,9 +20,9 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $92.12 | — |
-| Put Wall（支撐） | $55.00 | -22.5% |
-| Call Wall（阻力） | $75.00 | +5.7% |
+| Gamma Flip | $88.11 | — |
+| Put Wall（支撐） | $70.00 | -2.2% |
+| Call Wall（阻力） | $75.00 | +4.8% |
 
 **狀態：⚠️ 負Gamma區 🔵 中間地帶**
 
@@ -30,9 +30,9 @@
 
 ## 📰 最新新聞
 
-- **[Oklo Has Lost 26% in a Month Despite Teaming Up With NVIDIA and Los Alamos to Speed Up Nuclear Fuel Development. What Will It Take to Get OKLO Stock Back to $25?](https://finnhub.io/api/news?id=5a660f00bd3f07573925d3fa5f59567cdaf22d630fa190950e5ed9e97d46431a)**  
-*Yahoo · 2d前*  
-NVIDIA and Los Alamos are lending their muscle to Oklo's fuel research, yet investors keep heading for the exits. Something bigger than a partnership is steerin…
+- **[Needham Maintains Buy on Centrus Energy, Raises Price Target to $125](https://finnhub.io/api/news?id=0a13ba5469823a3198a78fcc832666b1b2f493b9abdf8b4c34d5c0bb1eddc32c)**  
+*Benzinga · 17h前*  
+Needham  analyst Sean Milligan   maintains Centrus Energy (NYSE:LEU) with a Buy and raises the price target from $111 to $125.
 
 ---
 
@@ -40,7 +40,7 @@ NVIDIA and Los Alamos are lending their muscle to Oklo's fuel research, yet inve
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-14 | 監控 | $70.94 | — | 自動更新 |
+| 2026-12-15 | 監控 | $71.54 | — | 自動更新 |
 
 ---
 
@@ -51,4 +51,4 @@ NVIDIA and Los Alamos are lending their muscle to Oklo's fuel research, yet inve
 - [TradingView](https://www.tradingview.com/chart/?symbol=LEU)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-14 21:05 HKT*
+*由 morning_monitor.py 自動生成　2026-12-15 09:05 HKT*
