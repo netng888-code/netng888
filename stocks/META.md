@@ -1,6 +1,6 @@
 # META — Meta Platforms
 
-> 最後更新：2026-12-15 09:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-15 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Meta's $1M Investment the First of $120M Commitment to the Power To Care, Supporting Entergy Louisiana Customers in Need](https://finnhub.io/api/news?id=472c881bafe89f6c610e624da9ac12580165680fad9611647f48fc13dc16c119)**  
-*Yahoo · 2h前*  
-Funding will help vulnerable Louisiana households access utility bill assistanceBATON ROUGE, LA / ACCESS Newswire / December 14, 2026 / By Jordyn MartinMeta has…
+- **[Meta's $299 Muse Charm Is a Bet Against Apple's App Store](https://finnhub.io/api/news?id=932cdaa34c05d416bcd0c0ae7209facbebcb1df1a954d5c205deebb5c9a6f3fd)**  
+*Yahoo · 1h前*  
+This social media enterprise's new pocket gadget looks like a toy, but it could be a play for control of AI commerce.
 
-- **[Update: Meta Platforms Must Keep WhatsApp Open to Rival AI Agents Pending UK Investigation, CMA Says](https://finnhub.io/api/news?id=ed51e5f756ba27e3e8187b5f5ae51f13908e5291ebf9e96037b296adf804e109)**  
-*Yahoo · 2h前*  
-(Updates to add company's comment in paragraph four and five.) Meta Platforms (META) must let thi
+- **[Nvidia Gives Amazon 364 Days to Pay for AI Chips in Stunning Deal](https://finnhub.io/api/news?id=969568a4d5091bdb36975a30b1396f035ffa59d62918bd1c75922d070daa9e2b)**  
+*Yahoo · 1h前*  
+Amazon and Meta Get Longer Payment Windows From Nvidia
 
-- **[Oracle Second-Quarter Results Top Estimates as Cloud Infrastructure Sales Surge](https://finnhub.io/api/news?id=520a9ef8100233d3f404b0e9c758051706170ad808a149fe511c468aeff3dc93)**  
-*Yahoo · 3h前*  
-Oracle's (ORCL) fiscal second-quarter results surpassed Wall Street's estimates, driven by accelerat
+- **[Is Meta Stock Paying You Enough For The Swings?](https://finnhub.io/api/news?id=054d03bbb59f64333ba83363a093b5945cb4f556c47ac7eb3166189064d13bfb)**  
+*Yahoo · 1h前*  
+If you own Meta Platforms, or may buy it next to an index fund, you're dealing with a stock that moved about 8% or more in a day at least five times in the past…
 
 ---
 
@@ -59,4 +59,4 @@ Oracle's (ORCL) fiscal second-quarter results surpassed Wall Street's estimates,
 - [TradingView](https://www.tradingview.com/chart/?symbol=META)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-15 09:05 HKT*
+*由 morning_monitor.py 自動生成　2026-12-15 21:04 HKT*
