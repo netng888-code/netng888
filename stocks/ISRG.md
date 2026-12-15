@@ -1,6 +1,6 @@
 # ISRG — 直覺外科公司
 
-> 最後更新：2026-12-15 09:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-15 21:05 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
+- **[Can Intuitive Surgical Stock Jump 40%?](https://finnhub.io/api/news?id=629352247ca1318df84ea97124cd2d3d40fbd5f0dd6b571d9c08452f7ba57f62)**  
+*Yahoo · 1h前*  
+You may still think of Intuitive Surgical as a company that sells expensive surgical robots, but most of its sales come from the instruments hospitals keep buyi…
+
 - **[Michael Burry Says US Firms ‘Very Much In Bed’ With China But Pay No Valuation Penalty; Shorts CRBG On AI Data Center Exposure](https://finnhub.io/api/news?id=14a909bbea9168cb788d2672de05c3f98e812681fb550f6529d800a50f053c1f)**  
-*Yahoo · 2h前*  
+*Yahoo · 14h前*  
 In a post on Substack, the investor highlighted what he called the “Big Bad China myth.”
 
 - **[Will ISRG's Cost Savings Offset Pricing Pressure and Drive Margins?](https://finnhub.io/api/news?id=fe0a07c82261d1d2654f826a4777d36c46c86d48f65b7bcbb7d1e221f01af12e)**  
-*Yahoo · 10h前*  
+*Yahoo · 22h前*  
 Can Intuitive Surgical's manufacturing efficiencies offset instrument pricing cuts and rising costs as it targets stronger margins in 2027?
-
-- **[Philips Expands Sleep Therapy Portfolio With New Altis Full Face Mask](https://finnhub.io/api/news?id=ccf2dbdbc22cf6692d24af3471a98b38033a05899837e9a58791e410b9953b44)**  
-*Yahoo · 10h前*  
-PHG expands its sleep therapy portfolio with the launch of Altis Full Face Mask, designed to improve patient comfort, fit and usability.
 
 ---
 
@@ -59,4 +59,4 @@ PHG expands its sleep therapy portfolio with the launch of Altis Full Face Mask,
 - [TradingView](https://www.tradingview.com/chart/?symbol=ISRG)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-15 09:05 HKT*
+*由 morning_monitor.py 自動生成　2026-12-15 21:05 HKT*
