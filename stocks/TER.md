@@ -1,6 +1,6 @@
 # TER — 泰瑞達
 
-> 最後更新：2026-12-14 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-15 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$225.77** |
-| 今日變動 | ▲ $14.33　(+6.78%) |
+| 現價 | **$220.03** |
+| 今日變動 | ▼ $5.74　(-2.54%) |
 | 持倉數量 | 5 股 |
-| 平均成本 | $92.000 |
-| 未實現盈虧 | ▲ $669　(▲145.4%) |
+| 平均成本 | $92.202 |
+| 未實現盈虧 | ▲ $639　(▲138.6%) |
 
 ---
 
@@ -20,27 +20,27 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $263.66 | — |
-| Put Wall（支撐） | $220.00 | -2.6% |
-| Call Wall（阻力） | $227.50 | +0.8% |
+| Gamma Flip | $257.44 | — |
+| Put Wall（支撐） | $220.00 | -0.0% |
+| Call Wall（阻力） | $227.50 | +3.4% |
 
-**狀態：⚠️ 負Gamma區 🔴 逼近Call牆**
+**狀態：⚠️ 負Gamma區 🟢 逼近Put牆支撐**
 
 ---
 
 ## 📰 最新新聞
 
-- **[3 AI Infrastructure Stocks Retail Investors Are Watching For Data Center Growth](https://finnhub.io/api/news?id=95a8d36dfba53fa5e80aa00af937bd3b47b36710efe9eb2eb76a7dde8c5eefa6)**  
-*Yahoo · 20h前*  
-AI is no longer just a software story; it is a race for the chips, data centers and cloud plumbing that keep models like Anthropic’s systems running. That shift…
+- **[Universal Display Corporation Announces the Appointment of New Board Member](https://finnhub.io/api/news?id=2d24f5c2a04401113a15093e24bd347d4699708f8343ed4131f032ca86ac607b)**  
+*Yahoo · 3h前*  
+EWING, N.J., December 14, 2026--UDC today announced the appointment of Sanjay Mehta to its Board of Directors, effective January 1, 2027.
 
-- **[Teradyne (NASDAQ:TER) Delivers High-Growth Metrics and Improving Fundamentals](https://finnhub.io/api/news?id=7d601309cb2505b9c4f386b1dae0dcc90b6e9a4ed27479cd062d7ebaf613767e)**  
-*ChartMill · 2d前*  
-Teradyne passes most of Navellier’s Little Book growth screen on earnings, sales, cash flow and ROE, but cyclicality and valuation risks remain.
+- **[Semiconductor Equipment’s Quality-Growth Discount Widens After 39% Six-Month Selloff](https://finnhub.io/api/news?id=c8212ed26570dc84e2940bdcf9195b9054e886342cfd38888c4830226649c743)**  
+*ChartMill · 11h前*  
+Semiconductor equipment stocks have sold off despite strong margins and growth. ASML, AMAT, LRCX and TER stay on watchlists as profitability anchors.
 
-- **[S&P 500 Top Movers for December 11, 2026: Airlines and Semiconductor Stocks Among Gainers, Energy and Financials Among Decliners](https://finnhub.io/api/news?id=ec97fa566abb5848d134392c1edb57a7f526f79907da753c3b8704fca359bca5)**  
-*ChartMill · 2d前*  
-S&P 500 top movers on December 11, 2026: United Airlines, Broadcom, Southwest, Flex, Delta and Micron gained; Dell, Principal, APA, Halliburton and Huntington B…
+- **[Why Did Teradyne Stock Rise?](https://finnhub.io/api/news?id=34386ffe20991712c4394dc49e4d82c2624c71ac5756fb29cdacee42b36ea2f8)**  
+*Yahoo · 11h前*  
+Teradyne stock rose 6.8% on Friday, December 11. The S&P 500 gained 0.3% that day. The earnings calendar and S&P index announcements showed nothing for Teradyne…
 
 ---
 
@@ -48,7 +48,7 @@ S&P 500 top movers on December 11, 2026: United Airlines, Broadcom, Southwest, F
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-14 | 監控 | $225.77 | — | 自動更新 |
+| 2026-12-15 | 監控 | $220.03 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ S&P 500 top movers on December 11, 2026: United Airlines, Broadcom, Southwest, F
 - [TradingView](https://www.tradingview.com/chart/?symbol=TER)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-14 21:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-15 09:04 HKT*
