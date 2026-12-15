@@ -1,6 +1,6 @@
 # INTC — 英特爾 Intel
 
-> 最後更新：2026-12-15 09:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-15 21:05 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Oracle, Nvidia, Anthropic, Bristol Myers, Boeing, Meta, DJT, and More Stocks That Explain Today’s Market](https://finnhub.io/api/news?id=a66cb5ddb746ff727b1302d025023d30b62b50348861530cc560d2cb74687a79)**  
+- **[Broadcom and Micron Lead Wall Street's AI Chip Picks as 2027 Risks Build](https://finnhub.io/api/news?id=d68205d04d3172d7513725694c36c88e410d73e95c6991ad583def441947977f)**  
+*Yahoo · 1h前*  
+Broadcom and Micron Emerge as Top AI Chip Picks as Wall Street Warns of a 2027 Spending Slowdown
+
+- **[Apple vs. Intel: As AI Stocks Face Growing Scrutiny, Which Tech Giant Offers Better Value for 2027?](https://finnhub.io/api/news?id=4e60e43bbd12323379c0007bc1b940061570269e05a8fae198d827200752c1c3)**  
+*Yahoo · 2h前*  
+Apple's enormous cash-generating business and Intel's ambitious semiconductor turnaround present two very different investment opportunities as the technology i…
+
+- **[Market Chatter: Intel Joins Toray Engineering in Tackling Chip-Packaging Bottleneck](https://finnhub.io/api/news?id=6ad3164dba846c9f21a0a30f50a8a2ccbe3c59108bfb5e3f54e6c46bb76a4fb0)**  
 *Yahoo · 3h前*  
-Oracle advances in the run-up to the software company’s earnings, while Anthropic rises ahead of its post-IPO lockup expiring.
-
-- **[Cathie Wood’s ARK Bought $11 Million of AMD Last Week While Selling NVIDIA. AMD Stock Has Sunk 25% in a Month Despite a 94% Gain This Year](https://finnhub.io/api/news?id=d6a054c31107d722bc3b20d2e3f1ebaafa68a5e79f7c7189119657b6d7260577)**  
-*Yahoo · 5h前*  
-Cathie Wood's ARK made a pointed swap in AI chips just as the whole sector buckled. Was it a contrarian bet on AMD's Helios ramp, or a mistake the rate hikes an…
-
-- **[Most-Active S&P 500 Stocks in Today's US Session](https://finnhub.io/api/news?id=dc52dcff3aedec584e1531fd1e5a6bf13fdeecceccbb82e5a0a9a6f041ef98c1)**  
-*ChartMill · 5h前*  
-NVIDIA led the most-active S&P 500 list with 135.37M shares traded in today's US session, while Tesla, Sandisk, and Oracle gained and Netflix and Intel fell.
+Intel (INTC) is working with Japan's Toray Engineering on a key technology for AI chips to improve c
 
 ---
 
@@ -59,4 +59,4 @@ NVIDIA led the most-active S&P 500 list with 135.37M shares traded in today's US
 - [TradingView](https://www.tradingview.com/chart/?symbol=INTC)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-15 09:05 HKT*
+*由 morning_monitor.py 自動生成　2026-12-15 21:05 HKT*
