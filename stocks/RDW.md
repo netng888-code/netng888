@@ -1,6 +1,6 @@
 # RDW — Redwire
 
-> 最後更新：2026-12-15 09:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-15 21:05 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -31,7 +31,7 @@
 ## 📰 最新新聞
 
 - **[Redwire Lost 18% in a Month. Roth Sees 137% Upside From Here](https://finnhub.io/api/news?id=65c8606e2560cef8276894f167b5d4c478e4068135bb996f647f90db88448a62)**  
-*Yahoo · 6h前*  
+*Yahoo · 18h前*  
 Key TakeawaysRedwire stock fell 18% in the past month, mostly in November’s AI-led sell-off, which also hit AST SpaceMobile and Rocket Lab. Redwire’s own news o…
 
 ---
@@ -51,4 +51,4 @@ Key TakeawaysRedwire stock fell 18% in the past month, mostly in November’s AI
 - [TradingView](https://www.tradingview.com/chart/?symbol=RDW)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-15 09:05 HKT*
+*由 morning_monitor.py 自動生成　2026-12-15 21:05 HKT*
