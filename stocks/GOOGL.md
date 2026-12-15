@@ -1,6 +1,6 @@
 # GOOGL — 谷歌-A
 
-> 最後更新：2026-12-14 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-15 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$268.85** |
-| 今日變動 | ▼ $3.13　(-1.15%) |
+| 現價 | **$266.59** |
+| 今日變動 | ▼ $2.26　(-0.84%) |
 | 持倉數量 | 20 股 |
-| 平均成本 | $245.040 |
-| 未實現盈虧 | ▲ $476　(▲9.7%) |
+| 平均成本 | $245.481 |
+| 未實現盈虧 | ▲ $422　(▲8.6%) |
 
 ---
 
@@ -20,9 +20,9 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $283.88 | — |
-| Put Wall（支撐） | $250.00 | -7.0% |
-| Call Wall（阻力） | $300.00 | +11.6% |
+| Gamma Flip | $280.57 | — |
+| Put Wall（支撐） | $250.00 | -6.2% |
+| Call Wall（阻力） | $300.00 | +12.5% |
 
 **狀態：⚠️ 負Gamma區 🔵 中間地帶**
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Should You Worry About AI In 2027? The Top Spot Changed Hands 41 Times](https://finnhub.io/api/news?id=7343858dc673df6b62e6f095c931a8e8406efab20b40978bb033810f1dad6d4a)**  
-*Yahoo · 1h前*  
-For questions about this article or underlying research, email help@trefis.com.
+- **['Everything has a trade-off ': Quiet data centers may come at a cost to communities](https://finnhub.io/api/news?id=a378f1c16ea8619afac59b005bbfe725c66282745e7b4ee3b7cba1bcef71d16a)**  
+*Yahoo · 2h前*  
+Karman Industries co-founder and CEO David Tearse joins Yahoo Finance's Deirdre Bosa to discuss the trade-offs of quieter data centers tied to on-site power gen…
 
-- **[Oil Collapses, Airlines Soar (UAL) and Chips Bounce Back (AVGO), But Wall Street Still Books Its Second-Worst Week of 2026](https://finnhub.io/api/news?id=e342335742d44da44582b2d71a7e8a8f28d3082a6d6a2143f7ebfedfe456c001)**  
-*ChartMill · 1h前*  
-US stocks found their footing on Friday as a 7% drop in oil sent airline stocks up 10% and chipmakers rebounded. Still, the S&P 500 lost 3.2% for the week. Here…
+- **[Oracle Second-Quarter Results Top Estimates as Cloud Infrastructure Sales Surge](https://finnhub.io/api/news?id=520a9ef8100233d3f404b0e9c758051706170ad808a149fe511c468aeff3dc93)**  
+*Yahoo · 3h前*  
+Oracle's (ORCL) fiscal second-quarter results surpassed Wall Street's estimates, driven by accelerat
 
-- **[The Data Center Build-Out Is “Poised to Slow Down” Next Year, per Torsten Slok. Bad News for Nvidia](https://finnhub.io/api/news?id=f6b8c8d721b76a426c94852b133131a146c06b3e06744f00d0c02a0c745f99d5)**  
-*Yahoo · 1h前*  
-Key TakeawaysApollo chief economist Torsten Slok said the data center build-out is set to slow next year, right after the Fed raised rates on Dec. 9.
+- **[Billionaires Laura and John Arnold’s Foundation Reported a $345 Million 13F Portfolio, Up 4.5%, With Just 5 Positions and Alphabet as Its Biggest Stock](https://finnhub.io/api/news?id=c64c8c800547a2d542fcb67393e7efa81cd1bca996392ade75c72c9c07c73102)**  
+*Yahoo · 3h前*  
+A billionaire energy trader turned philanthropist keeps a surprisingly tiny stock portfolio, and most of it isn't even in individual companies. See what two tec…
 
 ---
 
@@ -48,7 +48,7 @@ Key TakeawaysApollo chief economist Torsten Slok said the data center build-out 
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-14 | 監控 | $268.85 | — | 自動更新 |
+| 2026-12-15 | 監控 | $266.59 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ Key TakeawaysApollo chief economist Torsten Slok said the data center build-out 
 - [TradingView](https://www.tradingview.com/chart/?symbol=GOOGL)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-14 21:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-15 09:04 HKT*
