@@ -1,6 +1,6 @@
 # RKLB — Rocket Lab
 
-> 最後更新：2026-12-15 09:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-15 21:05 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[AST SpaceMobile vs. Rocket Lab: Which Space Stock Is a Better Buy for 2027?](https://finnhub.io/api/news?id=d75ec8ef1ce50da0d98dc168b0b304d9f26ef2f59ca9da8efdcbc73510dea0ce)**  
-*Yahoo · 3h前*  
-Two space giants, two very different bets: one aims to beat cellular dead zones from orbit, the other already launches rockets for government and commercial cus…
+- **[Rocket Lab Just Landed a $591 Million Satellite Contract From Viasat. Here's What I Think of the Stock Now.](https://finnhub.io/api/news?id=00f9797bda35ed0ee81285409d7da969521d48f8dbe961a5a7d6a5b77f9aba0f)**  
+*Yahoo · 4h前*  
+The order is big for the space company's satellite business, but it equals less than 2% of its market value.
 
-- **[Intuitive Machines Just Dropped 29% in a Month. Is It Time to Sell, or Load Up?](https://finnhub.io/api/news?id=8bb63e431ed818a49563d692e2ed5e987a3ae8a7651a72b744d4db1e0d894ff7)**  
-*Yahoo · 6h前*  
-Key TakeawaysIntuitive Machines stock is down 29% in the past month despite record third-quarter revenue of $269 million, positive free cash flow and a $1. 9 bi…
+- **[SpaceX Faces Fresh Competition as Ex-Google CEO Eric Schmidt Lands Massive Amazon Rocket Deal](https://finnhub.io/api/news?id=7981f17c4b86f689a1554aa652f32a37dffe44944332f8975be20e44f28d5409)**  
+*Yahoo · 8h前*  
+Quick Read Amazon ordered 28 launches from Eric Schmidt’s Relativity Space as it races to build its satellite internet network and compete with SpaceX. With Spa…
 
-- **[Wells Fargo’s Ken Gawrelski Just Cut His SpaceX Target to $240. The Stock Is Up 11% in a Week Anyway as Goldman Sachs Sees Trillion-Dollar Opportunities](https://finnhub.io/api/news?id=be7e6279c149c4944afdb9b41bc1577620c6f3e48791df107e175bf4623b16b5)**  
-*Yahoo · 6h前*  
-A supportive Wall Street analyst just lowered his SpaceX target, yet buyers kept piling in while rivals slid. Goldman Sachs sees a far bigger prize ahead, but o…
+- **[Rocket Lab: Valuation Is Still Not Cheap](https://finnhub.io/api/news?id=e522e222bf51c0d813ce8a09310cde3fdecc8769dfaa8a783a7ead841c6bb691)**  
+*SeekingAlpha · 9h前*  
+Rocket Lab's (RKLB) execution and $3.6 billion backlog are set against a 36x forward price-to-sales multiple and Neutron launch risk.
 
 ---
 
@@ -59,4 +59,4 @@ A supportive Wall Street analyst just lowered his SpaceX target, yet buyers kept
 - [TradingView](https://www.tradingview.com/chart/?symbol=RKLB)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-15 09:05 HKT*
+*由 morning_monitor.py 自動生成　2026-12-15 21:05 HKT*
