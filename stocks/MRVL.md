@@ -1,6 +1,6 @@
 # MRVL — 邁威爾科技
 
-> 最後更新：2026-12-15 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-15 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[S&P 500 After-Hours Gainers: Postmarket Movers](https://finnhub.io/api/news?id=c7f44986159f49bb6bdff94c9443fff25d17ede3b493aba283274346fa3c7e66)**  
-*ChartMill · 2h前*  
-S&P 500 after-hours gainers include Oracle, APA, Analog Devices, Coherent and Marvell, with technology and energy names rising after the US session closed.
+- **[Bank of America’s $200 Target Says Marvell’s Selloff Went Too Far](https://finnhub.io/api/news?id=ace61253d5630f7fb34349ab93edf6c149003e44324c5e3b341581b59427a4e7)**  
+*Yahoo · 2h前*  
+Key TakeawaysBank of America upgraded Marvell to Buy from Neutral with a $200 target. That’s 28% above today’s price, after a 53% fall from the stock’s June hig…
 
-- **[Oracle, Nvidia, Anthropic, Bristol Myers, Boeing, Meta, DJT, and More Stocks That Explain Today’s Market](https://finnhub.io/api/news?id=a66cb5ddb746ff727b1302d025023d30b62b50348861530cc560d2cb74687a79)**  
-*Yahoo · 3h前*  
-Oracle advances in the run-up to the software company’s earnings, while Anthropic rises ahead of its post-IPO lockup expiring.
+- **[Fabrinet Is Down 31% in 2026 Despite Record Sales: Dead Money, or Due for a Bounce?](https://finnhub.io/api/news?id=b91e69a23a78dae4cac0973141918d56df89fb7cd1913bf56c1b2faa1cd3d956)**  
+*Yahoo · 2h前*  
+Key TakeawaysFabrinet stock is down 31% in 2026, even though revenue rose 51% to a record $1. 47 billion in its latest quarter.
 
-- **[Broadcom Is Up 11% in a Week, and Nomura Sees Custom AI Chip Shipments Roughly Doubling. What Will It Take to Get AVGO Stock Back to $400?](https://finnhub.io/api/news?id=b81ade195acfcb3209579279bc32243ec4d119f9dcffc4fb3950131fb4f90ce1)**  
+- **[What Marvell Technology Holders Bought Into Before A 75% Run](https://finnhub.io/api/news?id=596fe42df200c1e36bdfce6675b5edabd05ab57600e7c2568e690ed0bb183644)**  
 *Yahoo · 5h前*  
-Broadcom rallied while NVIDIA and AMD slid, and a bullish forecast for custom AI chips has bulls dreaming of a return to old highs. Five conditions stand in the…
+If you had bought Marvell Technology on 14 December 2025, the past year now looks very different to the debate that raged back then about its AI data center til…
 
 ---
 
@@ -59,4 +59,4 @@ Broadcom rallied while NVIDIA and AMD slid, and a bullish forecast for custom AI
 - [TradingView](https://www.tradingview.com/chart/?symbol=MRVL)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-15 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-15 21:04 HKT*
