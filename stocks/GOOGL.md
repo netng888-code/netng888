@@ -1,6 +1,6 @@
 # GOOGL — 谷歌-A
 
-> 最後更新：2026-12-15 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-15 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **['Everything has a trade-off ': Quiet data centers may come at a cost to communities](https://finnhub.io/api/news?id=a378f1c16ea8619afac59b005bbfe725c66282745e7b4ee3b7cba1bcef71d16a)**  
-*Yahoo · 2h前*  
-Karman Industries co-founder and CEO David Tearse joins Yahoo Finance's Deirdre Bosa to discuss the trade-offs of quieter data centers tied to on-site power gen…
+- **[Oracle Stock Jumps After Earnings Beat as Cloud Revenue Explodes 80%](https://finnhub.io/api/news?id=6250e560b19c4075c0c270c85d4483d352174df7dcd3c79305a171d7a40b5b83)**  
+*Yahoo · 1h前*  
+Oracle Stock Rallies as AI Infrastructure Demand Fuels a Massive Cloud Growth Surge
 
-- **[Oracle Second-Quarter Results Top Estimates as Cloud Infrastructure Sales Surge](https://finnhub.io/api/news?id=520a9ef8100233d3f404b0e9c758051706170ad808a149fe511c468aeff3dc93)**  
-*Yahoo · 3h前*  
-Oracle's (ORCL) fiscal second-quarter results surpassed Wall Street's estimates, driven by accelerat
+- **[Google Is Pursuing Memory Deals “Into 2035,” per an Investor Post. Micron’s 2031 Contracts May Not Be the Longest](https://finnhub.io/api/news?id=57c00ba6d678eb469a73ca1ca03432c26b1f57c8e6209b409d12b0b39706d6a2)**  
+*Yahoo · 1h前*  
+Key TakeawaysAn investor’s post on X says Alphabet’s Google is pursuing memory supply agreements “into 2035,” past the 2031 deals Micron has described. KeyBanc …
 
-- **[Billionaires Laura and John Arnold’s Foundation Reported a $345 Million 13F Portfolio, Up 4.5%, With Just 5 Positions and Alphabet as Its Biggest Stock](https://finnhub.io/api/news?id=c64c8c800547a2d542fcb67393e7efa81cd1bca996392ade75c72c9c07c73102)**  
-*Yahoo · 3h前*  
-A billionaire energy trader turned philanthropist keeps a surprisingly tiny stock portfolio, and most of it isn't even in individual companies. See what two tec…
+- **[Amazon, Google unlikely to dump Anthropic stock despite massive lockup expiration](https://finnhub.io/api/news?id=fc2769348624f8ebf731215436cdc9efdc50583bd44b0ea269dabf9f64f985f8)**  
+*Yahoo · 1h前*  
+Keep an eye on what Google and Amazon do with their Anthropic stock.
 
 ---
 
@@ -59,4 +59,4 @@ A billionaire energy trader turned philanthropist keeps a surprisingly tiny stoc
 - [TradingView](https://www.tradingview.com/chart/?symbol=GOOGL)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-15 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-15 21:04 HKT*
