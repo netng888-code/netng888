@@ -1,6 +1,6 @@
 # PLTR — Palantir
 
-> 最後更新：2026-12-15 09:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-15 21:05 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Palantir Among Early Winners From Congress' Stop-Gap Funding Bill](https://finnhub.io/api/news?id=ed1b0135d6cc157b275484e26117cb35533a9d0740e7b692c188b39ecaf56f7a)**  
-*Yahoo · 6h前*  
-President Trump, Congress pass stopgap funding bill. Palantir, Lockheed Martin lead key programs. Iran war powers, Golden Dome funding were excluded.
+- **[The Win-Win Income Trade On Palantir Stock](https://finnhub.io/api/news?id=cc506535bbb5195a4517b4ecb23a4859766765e197c0ace5919d6fc8b18fe2f3)**  
+*Yahoo · 1h前*  
+Palantir Technologies pays no dividend, so owning the stock gives you no income. But there is an easily overlooked way to earn some from it. You sell a cash-sec…
 
-- **[Three AI Stocks And This Aircraft Parts Maker Get Bullish Analyst Vote](https://finnhub.io/api/news?id=404e4506c5fd99e7c8e55be880ee7660e8f0df21cac2c2483a40d6c8384fa911)**  
-*Yahoo · 6h前*  
-Three AI stocks, Palantir, Arista Networks and Monolithic Power Systems are near buy points with analysts seeing profits rising in 2026 and 2027.
+- **[Arms revenue hit record $766B last year, SIPRI says](https://finnhub.io/api/news?id=0afb26bc86f8b095ffc7431e7583b2b5e86e04372d2b9fe66b59c17793848bcc)**  
+*Yahoo · 2h前*  
+The arms revenue of the world's largest defense contractors rose by nearly 8% in 2025, reaching a record $766 billion, according to the Stockholm International …
 
-- **[Palantir: The Thinking Machines Lab Deal Just Unlocked A Major Catalyst](https://finnhub.io/api/news?id=9089198de5382fdb12c6b6ad9fc3de37d4ae5ff88488a0363f3a9ab7a6c3e1b1)**  
-*SeekingAlpha · 8h前*  
-Palantir Technologies could deliver market-beating returns in 2027 as AIP adoption and falling AI model costs accelerate revenue and free cash flow growth.
+- **[Palantir Technologies (PLTR) Wins Pentagon Drone Fleet AI Prize Challenge](https://finnhub.io/api/news?id=e2e1c4c5a1ca75d2165538f82133fda1c8becda88b0fc7812726d930bcca614e)**  
+*Yahoo · 9h前*  
+Palantir Technologies (NasdaqGS:PLTR) was selected by the U.S. Department of Defense as a winner in the Autonomous Vehicle Orchestrator prize challenge for dron…
 
 ---
 
@@ -59,4 +59,4 @@ Palantir Technologies could deliver market-beating returns in 2027 as AIP adopti
 - [TradingView](https://www.tradingview.com/chart/?symbol=PLTR)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-15 09:05 HKT*
+*由 morning_monitor.py 自動生成　2026-12-15 21:05 HKT*
