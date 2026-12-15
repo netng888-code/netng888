@@ -1,6 +1,6 @@
 # OKLO — Oklo Inc
 
-> 最後更新：2026-12-15 09:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-15 21:05 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[3 Nuclear Energy Stocks for AI Power After X Energy Wins US Approval](https://finnhub.io/api/news?id=5a41d98c5a0fc28ed30eb11c4126015e90a366b05a5bfb9e50f698502550eb23)**  
-*Yahoo · 2d前*  
-Nuclear power just took a step closer to the factory floor and the data hall, as X-energy secured U.S. regulatory approval for its first Xe-100 project with Dow…
+- **[BWX Technologies Is Down 26% in 2026. Its CEO Says the Price Doesn’t Reflect “Company Performance.” Time to Load Up?](https://finnhub.io/api/news?id=01bc76f69bf256216aed5d1fce502eecf049a52a1a3d01223cd8acfa9c692ced)**  
+*Yahoo · 1h前*  
+Key TakeawaysBWX Technologies stock is down 26% in 2026 after being sold off with other nuclear stocks like Oklo and Cameco, even though it raised its earnings …
 
-- **[Trump Media Bet The House On Bitcoin Just Before 'Holy Grail' Nuke Merger Closes](https://finnhub.io/api/news?id=0fe413777fd3f90bce20a3070445f870603b405d0c903cc7038aba116d9b71fb)**  
-*Yahoo · 2d前*  
-Everything you want to know about DJT's nuclear fusion deal.
+- **[Centrus Energy Dropped 32% in a Month, Even as It Was “Hitting the Gas.” Time to Sell, or Load Up?](https://finnhub.io/api/news?id=5d22eb1e3180e576242ebd9505bf6757b6785865aed137c747d721e9681ca0ca)**  
+*Yahoo · 17h前*  
+Key TakeawaysCentrus Energy shares have fallen 37% in the past month, even though the company raised its 2026 revenue guidance at its Dec. 7 investor day.
 
-- **[Oklo Is Down 75% in 2026. Its First Isotope Deal Can’t Hide a Slipping Aurora Timeline](https://finnhub.io/api/news?id=cba201a9a2bfa1f9e41d41d2a1c4b2027ed21a986d7b7d3c18d4ef44287c47c8)**  
-*Yahoo · 2d前*  
-Key TakeawaysOklo signed multi-year americium-241 supply deals with Zeno Power on December 7, its first major commercial isotope offtake, but it disclosed no do…
+- **[OKLO Stock Slides 20% in Six Sessions: Is It Worth Buying Now?](https://finnhub.io/api/news?id=a461075693ab29f0b165fd71cc6eb068625a8929b0721485d132839ec8a8e970)**  
+*Yahoo · 23h前*  
+OKLO's cash reserve and reactor progress support its long-term case, while losses, dilution and a long road to power sales keep execution risks in focus.
 
 ---
 
@@ -59,4 +59,4 @@ Key TakeawaysOklo signed multi-year americium-241 supply deals with Zeno Power o
 - [TradingView](https://www.tradingview.com/chart/?symbol=OKLO)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-15 09:05 HKT*
+*由 morning_monitor.py 自動生成　2026-12-15 21:05 HKT*
