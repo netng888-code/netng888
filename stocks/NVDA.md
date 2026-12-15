@@ -1,6 +1,6 @@
 # NVDA — 英偉達
 
-> 最後更新：2026-12-15 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-15 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Prediction: NXP Semiconductors Will Be One of the S&P 500's Best Stocks of 2027. Here's Why It's a Buy Before the End of the Year.](https://finnhub.io/api/news?id=f5c271edc222f5c52e7012519830fee27ea814920cc4352b73bd661399470b68)**  
+- **[AI Fears Weigh on Asian Markets, Closing Tuesday in Red](https://finnhub.io/api/news?id=a50428eb3544383628a40e79fc787b3a9126a53a7ac541d2fca15df1cf5aee6f)**  
 *Yahoo · 1h前*  
-Can NXP Semiconductors finish among the S&P 500's top 10% performers in 2027? Surging earnings, expanding margins, and a bargain forward valuation point to a lo…
+Asian markets closed in the red Tuesday, weighed down by artificial intelligence concerns, coupled w
 
-- **[Dow Jones Futures: S&P 500, Nasdaq, Nvidia Sell Off But Anthropic, SpaceX, Tesla Rally; Oracle Climbs On Earnings](https://finnhub.io/api/news?id=20917ed444a3510e55f6b4c7f7b5cbc122cfab9d65f6a9dcf3808e3441736cda)**  
+- **[Nvidia Gives Amazon 364 Days to Pay for AI Chips in Stunning Deal](https://finnhub.io/api/news?id=969568a4d5091bdb36975a30b1396f035ffa59d62918bd1c75922d070daa9e2b)**  
 *Yahoo · 1h前*  
-Dow Jones Futures: The S&P 500, Nasdaq and Nvidia stock sold off Monday, while Anthropic, SpaceX and Tesla rallied.
+Amazon and Meta Get Longer Payment Windows From Nvidia
 
-- **[Uzbekistan lines up $33bn of US deals on G20 debut in Miami](https://finnhub.io/api/news?id=8d0b5555ebef2c26e0e7b684400be2a1f9abd79eeef3417af0e9654cb5a8ecf3)**  
+- **[A Firm Tied to an Alibaba Executive Rented Restricted Nvidia Chips. What That Means for Investors.](https://finnhub.io/api/news?id=9f5c5ce5134eefd71b7eaf2edfb8d602e26270ff188cce69ec59db5772b936e4)**  
 *Yahoo · 1h前*  
-IntelliNews summary: On sidelines of G20, Uzbekistan says $9bn of a $35bn three-year programme agreed with the US in 2025 has been delivered. Uzbekistan Airways…
+Restricted chips stayed in place while the computing power crossed borders. Bloomberg traced a rental chain linking an Alibaba executive's firm to a data center…
 
 ---
 
@@ -59,4 +59,4 @@ IntelliNews summary: On sidelines of G20, Uzbekistan says $9bn of a $35bn three-
 - [TradingView](https://www.tradingview.com/chart/?symbol=NVDA)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-15 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-15 21:04 HKT*
