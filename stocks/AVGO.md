@@ -1,6 +1,6 @@
 # AVGO — 博通
 
-> 最後更新：2026-12-15 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-15 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Citi’s top semiconductor stock picks for 2027](https://finnhub.io/api/news?id=c318403ef6e6fe9478748ce39d08141c6449d0bbfb71da06b8381e3ed5c32d26)**  
-*Yahoo · 5h前*  
-Investing.com -- Citi has named its top semiconductor stock picks heading into 2027, flagging a sector in the mid-to-late stages of its cycle. The firm cut esti…
+- **[Broadcom and Micron Lead Wall Street's AI Chip Picks as 2027 Risks Build](https://finnhub.io/api/news?id=d68205d04d3172d7513725694c36c88e410d73e95c6991ad583def441947977f)**  
+*Yahoo · 1h前*  
+Broadcom and Micron Emerge as Top AI Chip Picks as Wall Street Warns of a 2027 Spending Slowdown
 
-- **[Cathie Wood’s ARK Bought $11 Million of AMD Last Week While Selling NVIDIA. AMD Stock Has Sunk 25% in a Month Despite a 94% Gain This Year](https://finnhub.io/api/news?id=d6a054c31107d722bc3b20d2e3f1ebaafa68a5e79f7c7189119657b6d7260577)**  
-*Yahoo · 5h前*  
-Cathie Wood's ARK made a pointed swap in AI chips just as the whole sector buckled. Was it a contrarian bet on AMD's Helios ramp, or a mistake the rate hikes an…
+- **[Broadcom Has Just Piled More Misery on Nvidia Stock Investors](https://finnhub.io/api/news?id=bb784430509cacff366fa9b2923bf6fa95d0f7b174946e199eb59e13bb57ebc5)**  
+*Yahoo · 3h前*  
+Broadcom management notes that it is taking away market share from companies selling graphics processing units.
 
-- **[Broadcom Is Up 11% in a Week, and Nomura Sees Custom AI Chip Shipments Roughly Doubling. What Will It Take to Get AVGO Stock Back to $400?](https://finnhub.io/api/news?id=b81ade195acfcb3209579279bc32243ec4d119f9dcffc4fb3950131fb4f90ce1)**  
-*Yahoo · 5h前*  
-Broadcom rallied while NVIDIA and AMD slid, and a bullish forecast for custom AI chips has bulls dreaming of a return to old highs. Five conditions stand in the…
+- **[Nscale Reportedly Eyes Arrangements With Google, Nvidia After Delaying IPO Amid Financing Strain](https://finnhub.io/api/news?id=39366ec16d6dd81255a99f591eae8eefb49241438852cebaf54db326d6b07857)**  
+*Yahoo · 7h前*  
+Reuters reported that Nscale explored a reverse merger with Ionic Digital.
 
 ---
 
@@ -59,4 +59,4 @@ Broadcom rallied while NVIDIA and AMD slid, and a bullish forecast for custom AI
 - [TradingView](https://www.tradingview.com/chart/?symbol=AVGO)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-15 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-15 21:04 HKT*
