@@ -1,6 +1,6 @@
 # TER — 泰瑞達
 
-> 最後更新：2026-12-15 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-15 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -31,15 +31,15 @@
 ## 📰 最新新聞
 
 - **[Universal Display Corporation Announces the Appointment of New Board Member](https://finnhub.io/api/news?id=2d24f5c2a04401113a15093e24bd347d4699708f8343ed4131f032ca86ac607b)**  
-*Yahoo · 3h前*  
+*Yahoo · 15h前*  
 EWING, N.J., December 14, 2026--UDC today announced the appointment of Sanjay Mehta to its Board of Directors, effective January 1, 2027.
 
 - **[Semiconductor Equipment’s Quality-Growth Discount Widens After 39% Six-Month Selloff](https://finnhub.io/api/news?id=c8212ed26570dc84e2940bdcf9195b9054e886342cfd38888c4830226649c743)**  
-*ChartMill · 11h前*  
+*ChartMill · 23h前*  
 Semiconductor equipment stocks have sold off despite strong margins and growth. ASML, AMAT, LRCX and TER stay on watchlists as profitability anchors.
 
 - **[Why Did Teradyne Stock Rise?](https://finnhub.io/api/news?id=34386ffe20991712c4394dc49e4d82c2624c71ac5756fb29cdacee42b36ea2f8)**  
-*Yahoo · 11h前*  
+*Yahoo · 23h前*  
 Teradyne stock rose 6.8% on Friday, December 11. The S&P 500 gained 0.3% that day. The earnings calendar and S&P index announcements showed nothing for Teradyne…
 
 ---
@@ -59,4 +59,4 @@ Teradyne stock rose 6.8% on Friday, December 11. The S&P 500 gained 0.3% that da
 - [TradingView](https://www.tradingview.com/chart/?symbol=TER)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-15 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-15 21:04 HKT*
