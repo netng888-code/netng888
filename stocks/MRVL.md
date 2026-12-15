@@ -1,6 +1,6 @@
 # MRVL — 邁威爾科技
 
-> 最後更新：2026-12-14 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-15 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$148.86** |
-| 今日變動 | ▲ $3.69　(+2.54%) |
+| 現價 | **$147.51** |
+| 今日變動 | ▼ $1.35　(-0.91%) |
 | 持倉數量 | 10 股 |
-| 平均成本 | $223.912 |
-| 未實現盈虧 | ▼ $751　(▼33.5%) |
+| 平均成本 | $224.462 |
+| 未實現盈虧 | ▼ $770　(▼34.3%) |
 
 ---
 
@@ -20,27 +20,27 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $181.80 | — |
-| Put Wall（支撐） | $145.00 | -2.6% |
-| Call Wall（阻力） | $150.00 | +0.8% |
+| Gamma Flip | $171.87 | — |
+| Put Wall（支撐） | $145.00 | -1.7% |
+| Call Wall（阻力） | $150.00 | +1.7% |
 
-**狀態：⚠️ 負Gamma區 🔴 逼近Call牆**
+**狀態：⚠️ 負Gamma區 🟡 接近Call牆**
 
 ---
 
 ## 📰 最新新聞
 
-- **[Get Paid Now To Buy Marvell Stock Much Lower](https://finnhub.io/api/news?id=3e560fc525f77a46e4ba072c569a94d0a18a703d2db67bf54228f1cff072a49f)**  
-*Yahoo · 1h前*  
-Marvell Technology stock has lost nearly half its value over the past six months, even though the company's sales grew more than 50% from a year earlier in the …
+- **[S&P 500 After-Hours Gainers: Postmarket Movers](https://finnhub.io/api/news?id=c7f44986159f49bb6bdff94c9443fff25d17ede3b493aba283274346fa3c7e66)**  
+*ChartMill · 2h前*  
+S&P 500 after-hours gainers include Oracle, APA, Analog Devices, Coherent and Marvell, with technology and energy names rising after the US session closed.
 
-- **[Not Nvidia. Not Broadcom. This AI Chipmaker Just Posted Record Revenue and Raised Its Outlook.](https://finnhub.io/api/news?id=b3cd0417852cd8e49567945da36b4fecbb3507ddaf883640b826ec298aac3ddc)**  
-*Yahoo · 14h前*  
-Marvell Technology is a rising star in the AI world.
+- **[Oracle, Nvidia, Anthropic, Bristol Myers, Boeing, Meta, DJT, and More Stocks That Explain Today’s Market](https://finnhub.io/api/news?id=a66cb5ddb746ff727b1302d025023d30b62b50348861530cc560d2cb74687a79)**  
+*Yahoo · 3h前*  
+Oracle advances in the run-up to the software company’s earnings, while Anthropic rises ahead of its post-IPO lockup expiring.
 
-- **[If You Bought Jim Cramer’s Picks 1 Year Ago Today, Here’s What You’d Have](https://finnhub.io/api/news?id=b8b2ac84b403fab519c4dc7cccd9f4d7b8bf0188ba540bce635cfd0aef76ccdc)**  
-*Yahoo · 19h前*  
-Jim Cramer used his December 9, 2025, episode of Mad Money to make a familiar point about investing. He said shareholders can miss some of the biggest gains in …
+- **[Broadcom Is Up 11% in a Week, and Nomura Sees Custom AI Chip Shipments Roughly Doubling. What Will It Take to Get AVGO Stock Back to $400?](https://finnhub.io/api/news?id=b81ade195acfcb3209579279bc32243ec4d119f9dcffc4fb3950131fb4f90ce1)**  
+*Yahoo · 5h前*  
+Broadcom rallied while NVIDIA and AMD slid, and a bullish forecast for custom AI chips has bulls dreaming of a return to old highs. Five conditions stand in the…
 
 ---
 
@@ -48,7 +48,7 @@ Jim Cramer used his December 9, 2025, episode of Mad Money to make a familiar po
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-14 | 監控 | $148.86 | — | 自動更新 |
+| 2026-12-15 | 監控 | $147.51 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ Jim Cramer used his December 9, 2025, episode of Mad Money to make a familiar po
 - [TradingView](https://www.tradingview.com/chart/?symbol=MRVL)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-14 21:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-15 09:04 HKT*
