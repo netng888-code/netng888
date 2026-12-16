@@ -1,6 +1,6 @@
 # OKLO — Oklo Inc
 
-> 最後更新：2026-12-15 21:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-16 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$18.41** |
-| 今日變動 | ▲ $0.28　(+1.54%) |
+| 現價 | **$18.23** |
+| 今日變動 | ▼ $0.18　(-0.98%) |
 | 持倉數量 | 40 股 |
 | 平均成本 | $30.207 |
-| 未實現盈虧 | ▼ $472　(▼39.1%) |
+| 未實現盈虧 | ▼ $479　(▼39.7%) |
 
 ---
 
@@ -20,9 +20,9 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $21.23 | — |
-| Put Wall（支撐） | $17.50 | -4.9% |
-| Call Wall（阻力） | $25.00 | +35.8% |
+| Gamma Flip | $19.59 | — |
+| Put Wall（支撐） | $17.50 | -4.0% |
+| Call Wall（阻力） | $20.00 | +9.7% |
 
 **狀態：⚠️ 負Gamma區 🔵 中間地帶**
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[BWX Technologies Is Down 26% in 2026. Its CEO Says the Price Doesn’t Reflect “Company Performance.” Time to Load Up?](https://finnhub.io/api/news?id=01bc76f69bf256216aed5d1fce502eecf049a52a1a3d01223cd8acfa9c692ced)**  
-*Yahoo · 1h前*  
-Key TakeawaysBWX Technologies stock is down 26% in 2026 after being sold off with other nuclear stocks like Oklo and Cameco, even though it raised its earnings …
+- **[Prediction: 2 Nuclear Stocks That Will Be Worth More Than Oklo 5 Years From Now](https://finnhub.io/api/news?id=8355a49156d3ba797f30897ad4de71e15808301535891e4b855f0033474010b7)**  
+*Yahoo · 4h前*  
+Oklo gets the headlines, but BWX Technologies and Cameco already supply the nuclear industry with fuel, reactor parts, and related services.
 
-- **[Centrus Energy Dropped 32% in a Month, Even as It Was “Hitting the Gas.” Time to Sell, or Load Up?](https://finnhub.io/api/news?id=5d22eb1e3180e576242ebd9505bf6757b6785865aed137c747d721e9681ca0ca)**  
-*Yahoo · 17h前*  
-Key TakeawaysCentrus Energy shares have fallen 37% in the past month, even though the company raised its 2026 revenue guidance at its Dec. 7 investor day.
+- **[NuScale Falls 2% as Rothschild Launches Nuclear Coverage With a Sell Rating](https://finnhub.io/api/news?id=90029f15f6024d8335bf53246e8060771b48890db1df93cf79f12023f968e0d2)**  
+*Yahoo · 5h前*  
+Key TakeawaysNuScale Power fell 2% after Rothschild & Co Redburn initiated coverage with a Sell rating and a $1. 60 price target.
 
-- **[OKLO Stock Slides 20% in Six Sessions: Is It Worth Buying Now?](https://finnhub.io/api/news?id=a461075693ab29f0b165fd71cc6eb068625a8929b0721485d132839ec8a8e970)**  
-*Yahoo · 23h前*  
-OKLO's cash reserve and reactor progress support its long-term case, while losses, dilution and a long road to power sales keep execution risks in focus.
+- **[5 AI Stocks to Buy on the Dip](https://finnhub.io/api/news?id=815c082e0355ff669d4165edc1bb6c10462a4d9de1ec9b8339cca39b85d9b214)**  
+*Yahoo · 7h前*  
+Worries about how the AI buildout is being paid for have driven a sharp selloff in technology stocks in recent weeks. Investors have questioned the durability a…
 
 ---
 
@@ -48,7 +48,7 @@ OKLO's cash reserve and reactor progress support its long-term case, while losse
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-15 | 監控 | $18.41 | — | 自動更新 |
+| 2026-12-16 | 監控 | $18.23 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ OKLO's cash reserve and reactor progress support its long-term case, while losse
 - [TradingView](https://www.tradingview.com/chart/?symbol=OKLO)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-15 21:05 HKT*
+*由 morning_monitor.py 自動生成　2026-12-16 09:04 HKT*
