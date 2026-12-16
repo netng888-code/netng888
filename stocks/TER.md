@@ -1,6 +1,6 @@
 # TER — 泰瑞達
 
-> 最後更新：2026-12-15 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-16 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$220.03** |
-| 今日變動 | ▼ $5.74　(-2.54%) |
+| 現價 | **$217.92** |
+| 今日變動 | ▼ $2.11　(-0.96%) |
 | 持倉數量 | 5 股 |
 | 平均成本 | $92.202 |
-| 未實現盈虧 | ▲ $639　(▲138.6%) |
+| 未實現盈虧 | ▲ $629　(▲136.4%) |
 
 ---
 
@@ -20,27 +20,27 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $257.44 | — |
-| Put Wall（支撐） | $220.00 | -0.0% |
-| Call Wall（阻力） | $227.50 | +3.4% |
+| Gamma Flip | $254.29 | — |
+| Put Wall（支撐） | $195.00 | -10.5% |
+| Call Wall（阻力） | $220.00 | +1.0% |
 
-**狀態：⚠️ 負Gamma區 🟢 逼近Put牆支撐**
+**狀態：⚠️ 負Gamma區 🔴 逼近Call牆**
 
 ---
 
 ## 📰 最新新聞
 
-- **[Universal Display Corporation Announces the Appointment of New Board Member](https://finnhub.io/api/news?id=2d24f5c2a04401113a15093e24bd347d4699708f8343ed4131f032ca86ac607b)**  
-*Yahoo · 15h前*  
-EWING, N.J., December 14, 2026--UDC today announced the appointment of Sanjay Mehta to its Board of Directors, effective January 1, 2027.
+- **[Can KEYS' Testing Solutions Drive Growth in Automotive Connectivity?](https://finnhub.io/api/news?id=02f1c50cb0c9edbf42731e3293d1557bde66bee76de5bda27eb5712fba964d14)**  
+*Yahoo · 10h前*  
+KEYS strengthens its automotive testing footprint with advanced 5G and emergency communication validation solutions at KATECH's accredited laboratory.
 
-- **[Semiconductor Equipment’s Quality-Growth Discount Widens After 39% Six-Month Selloff](https://finnhub.io/api/news?id=c8212ed26570dc84e2940bdcf9195b9054e886342cfd38888c4830226649c743)**  
-*ChartMill · 23h前*  
-Semiconductor equipment stocks have sold off despite strong margins and growth. ASML, AMAT, LRCX and TER stay on watchlists as profitability anchors.
+- **[Semiconductor Electrical Analysis Solutions Market Forecast to Grow from $6.07 Billion (2026) to $8.26 Billion by 2032, Profiling Keysight, Advantest, Teradyne & 13 Other Key Players](https://finnhub.io/api/news?id=42e44d1c85e10886fa75e18ab3e7a6a1ca486f2d61dc6096cb1e3e9124e6b5e8)**  
+*Yahoo · 10h前*  
+Advanced packaging, chiplets and tighter reliability requirements are increasing demand for connected electrical characterization and failure-analysis workflows…
 
-- **[Why Did Teradyne Stock Rise?](https://finnhub.io/api/news?id=34386ffe20991712c4394dc49e4d82c2624c71ac5756fb29cdacee42b36ea2f8)**  
-*Yahoo · 23h前*  
-Teradyne stock rose 6.8% on Friday, December 11. The S&P 500 gained 0.3% that day. The earnings calendar and S&P index announcements showed nothing for Teradyne…
+- **[S&P 500 Premarket Gainers: Oracle Leads With 5.49% Rise](https://finnhub.io/api/news?id=73050b5d3401512d635cee6d29576cd0e69a9d2ccd5fdecb0a323c1ff90a69cc)**  
+*ChartMill · 11h前*  
+S&P 500 premarket gainers led by Oracle at 5.49%, followed by Teradyne, Micron, Coherent, CenterPoint Energy, Comcast, Marvell, Tesla, Bloom Energy and Sandisk.
 
 ---
 
@@ -48,7 +48,7 @@ Teradyne stock rose 6.8% on Friday, December 11. The S&P 500 gained 0.3% that da
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-15 | 監控 | $220.03 | — | 自動更新 |
+| 2026-12-16 | 監控 | $217.92 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ Teradyne stock rose 6.8% on Friday, December 11. The S&P 500 gained 0.3% that da
 - [TradingView](https://www.tradingview.com/chart/?symbol=TER)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-15 21:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-16 09:04 HKT*
