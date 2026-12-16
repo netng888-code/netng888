@@ -1,6 +1,6 @@
 # MRVL — 邁威爾科技
 
-> 最後更新：2026-12-16 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-16 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
+- **[Marvell Technology: A Strong Buy As AI Growth Outpaces Valuation Fears](https://finnhub.io/api/news?id=b6464b15f2c9f863be7bb2d48e507a9fac79b953533b5544561e52b7dc72d1a2)**  
+*SeekingAlpha · 5h前*  
+Marvell Technology remains a Strong Buy, with a $225 price target implying nearly 53% upside after simplified Lumentum share issuance.
+
+- **[U.S. stock futures fall as rate hike fears, tech losses batter Wall St](https://finnhub.io/api/news?id=61d6b299cc1aaea1f87c6d868d3fba50970c929f3dd9cceabb8bc64d26464f8a)**  
+*Yahoo · 11h前*  
+Investing.com-- U.S. stock index futures fell on Tuesday evening, remaining largely depressed as fears of rising interest rates and persistent losses in technol…
+
 - **[Bank of America Sees Deeper Chip Selloff, Names 5 Stocks for 2027 Recovery](https://finnhub.io/api/news?id=beeed6a01e0fe4df110504586c22f16ef8d1b47c72e90f36488aef58db6c730e)**  
-*Yahoo · 3h前*  
+*Yahoo · 15h前*  
 Bank of America sees chip stocks falling 10% to 15% more before a 2027 bottom. See the 5 stocks it picked for the rebound.
-
-- **[Marvell’s (MRVL) Growth Has More Room to Run](https://finnhub.io/api/news?id=067717f6435091f47aa6a440a81c959faa0017062757d1ae03212d48cacdab3b)**  
-*Yahoo · 3h前*  
-Marvell Technology’s (MRVL) growth has more room to run, supported by accelerating demand for its data center products and a stronger revenue outlook. In Q3 FY2…
-
-- **[Dell Technologies vs. Marvell Technology: Which Tech Stock Is a Better Buy for 2027?](https://finnhub.io/api/news?id=e0cddfff5ee9e95a8da9ae666e9d85edd959c88abb3a745d59a6b70ef42b231c)**  
-*Yahoo · 4h前*  
-Dell's revenue jumped 72% on AI server demand, while Marvell posts a higher net margin, but which stock fits your 2027 plans?
 
 ---
 
@@ -59,4 +59,4 @@ Dell's revenue jumped 72% on AI server demand, while Marvell posts a higher net 
 - [TradingView](https://www.tradingview.com/chart/?symbol=MRVL)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-16 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-16 21:04 HKT*
