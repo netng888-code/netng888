@@ -1,6 +1,6 @@
 # RKLB — Rocket Lab
 
-> 最後更新：2026-12-15 21:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-16 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$56.92** |
-| 今日變動 | ▲ $1.08　(+1.93%) |
+| 現價 | **$57.02** |
+| 今日變動 | ▲ $0.10　(+0.18%) |
 | 持倉數量 | 10 股 |
 | 平均成本 | $76.302 |
-| 未實現盈虧 | ▼ $194　(▼25.4%) |
+| 未實現盈虧 | ▼ $193　(▼25.3%) |
 
 ---
 
@@ -20,27 +20,27 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $57.55 | — |
-| Put Wall（支撐） | $50.00 | -12.2% |
-| Call Wall（阻力） | $60.00 | +5.4% |
+| Gamma Flip | $56.41 | — |
+| Put Wall（支撐） | $50.00 | -12.3% |
+| Call Wall（阻力） | $65.00 | +14.0% |
 
-**狀態：⚠️ 負Gamma區 🔵 中間地帶**
+**狀態：✅ 正Gamma區 🔵 中間地帶**
 
 ---
 
 ## 📰 最新新聞
 
-- **[Rocket Lab Just Landed a $591 Million Satellite Contract From Viasat. Here's What I Think of the Stock Now.](https://finnhub.io/api/news?id=00f9797bda35ed0ee81285409d7da969521d48f8dbe961a5a7d6a5b77f9aba0f)**  
-*Yahoo · 4h前*  
-The order is big for the space company's satellite business, but it equals less than 2% of its market value.
+- **[3 Dates in 2027 That Will Decide Where Rocket Lab Stock Goes Next](https://finnhub.io/api/news?id=8b402da670641b7d8aa1ff80d8387f7bace19c6daf38ec02df236125d1e394e2)**  
+*Yahoo · 3h前*  
+Investors should keep an eye on the Neutron, the Iridium acquisition, and its NASA launches.
 
-- **[SpaceX Faces Fresh Competition as Ex-Google CEO Eric Schmidt Lands Massive Amazon Rocket Deal](https://finnhub.io/api/news?id=7981f17c4b86f689a1554aa652f32a37dffe44944332f8975be20e44f28d5409)**  
-*Yahoo · 8h前*  
-Quick Read Amazon ordered 28 launches from Eric Schmidt’s Relativity Space as it races to build its satellite internet network and compete with SpaceX. With Spa…
+- **[RKLB, IRDM Stocks Edge Higher After FCC Clears Rocket Lab's $8B Iridium Takeover](https://finnhub.io/api/news?id=5b58b9f2a4300f56d954d4eb58dcdb9d11547be4f9b573d3abb1c4ba87454610)**  
+*Yahoo · 3h前*  
+The FCC approval covers the company’s acquisition of Iridium’s licenses covering 8 megahertz of L-band spectrum for direct-to-device services, its operational c…
 
-- **[Rocket Lab: Valuation Is Still Not Cheap](https://finnhub.io/api/news?id=e522e222bf51c0d813ce8a09310cde3fdecc8769dfaa8a783a7ead841c6bb691)**  
-*SeekingAlpha · 9h前*  
-Rocket Lab's (RKLB) execution and $3.6 billion backlog are set against a 36x forward price-to-sales multiple and Neutron launch risk.
+- **[Rocket Lab Lands $591 Million Viasat Deal](https://finnhub.io/api/news?id=b72f2101940b774d3ae529e06aa9ce872bb7fd7c8e5ce2488e9419d718c7697f)**  
+*Yahoo · 3h前*  
+A big satellite order shows what Rocket Lab can build while its big rocket is still on the ground.
 
 ---
 
@@ -48,7 +48,7 @@ Rocket Lab's (RKLB) execution and $3.6 billion backlog are set against a 36x for
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-15 | 監控 | $56.92 | — | 自動更新 |
+| 2026-12-16 | 監控 | $57.02 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ Rocket Lab's (RKLB) execution and $3.6 billion backlog are set against a 36x for
 - [TradingView](https://www.tradingview.com/chart/?symbol=RKLB)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-15 21:05 HKT*
+*由 morning_monitor.py 自動生成　2026-12-16 09:04 HKT*
