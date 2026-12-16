@@ -1,6 +1,6 @@
 # NVDA — 英偉達
 
-> 最後更新：2026-12-16 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-16 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Buy Alphabet & Micron? 5 stocks to watch after the AI sell-off](https://finnhub.io/api/news?id=b6510e1556824bcf7a8d0b6ba778627bb5a733846f8d424a10197b654d303cb5)**  
-*Yahoo · 0h前*  
-Mark Gibbens, CIO of Gibbens Capital Management, sees opportunity in beaten-down AI stocks, though his choices carry different risks.
+- **[The Dow Wipes Out Its 2026 Gain as Hot Core Inflation Overshadows Oracle's Comeback](https://finnhub.io/api/news?id=5da25fd701bd7c58cc2e679046e83c995ca717047a869ed13247eae5eaeee286)**  
+*ChartMill · 0h前*  
+The Dow fell 1.6% and is now negative for 2026 after core producer prices rose twice as fast as expected. Oracle jumped almost 10% on cloud growth, Cloudflare s…
 
-- **[Dow Jones Futures Fall After Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Rise](https://finnhub.io/api/news?id=0f1b6b37c6b66975a4eba55e48789c5708edb8bd8934321400ba3acc34010163)**  
-*Yahoo · 0h前*  
-Another solid open fizzled, with the Dow Jones and Nvidia setting fresh lows. Anthropic and Cloudflare were winners.
-
-- **[Nvidia Reportedly Sweetens Payment, Financing Terms For Major US Cloud Buyers Amid Chip Export Shifts](https://finnhub.io/api/news?id=4e50a3854525852f785e688267481debdd14758c34f2f428e50ac2e0b53159c5)**  
+- **[Trump on Nvidia and Jensen Huang: 'I don't want to preside over a depression'](https://finnhub.io/api/news?id=89bc9346868ede90be605a1ca545a4058c90db9b96944d9c650c4759e36b4fed)**  
 *Yahoo · 1h前*  
-Nvidia is offering generous financing and extended payment windows to U.S. tech giants like Oracle and Amazon to bolster demand as shifting export rules threate…
+President Trump explains his stance on Nvidia CEO Jensen Huang.
+
+- **[US Traders Can Now Bet on Apple, Nvidia and 55 More Stocks and ETFs Through Coinbase Perps](https://finnhub.io/api/news?id=d99d9f1ec67a57b89f058669306d4c2d6248e1c7b598278db44e19487b80ff05)**  
+*Yahoo · 1h前*  
+The contracts never expire and are sold through futures commission merchants, bringing a product Coinbase launched for non-US users in March to its CFTC-regulat…
 
 ---
 
@@ -59,4 +59,4 @@ Nvidia is offering generous financing and extended payment windows to U.S. tech 
 - [TradingView](https://www.tradingview.com/chart/?symbol=NVDA)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-16 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-16 21:04 HKT*
