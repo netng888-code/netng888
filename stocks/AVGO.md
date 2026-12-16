@@ -1,6 +1,6 @@
 # AVGO — 博通
 
-> 最後更新：2026-12-16 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-16 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Stock Market Today, Dec. 15: Oracle's Gains Aren't Enough to Overcome Sticky Inflation Data](https://finnhub.io/api/news?id=d3adebddc68583e131892887270eef567f4a2e91e0187b991d783a43488a8e48)**  
-*Yahoo · 2h前*  
-Wholesale inflation data pressured markets as Nvidia fell to a fresh annual low today, Dec. 15, 2026.
+- **[AI Chips Update - AI Infrastructure Boom Fuels Tech Supply Chain Growth](https://finnhub.io/api/news?id=704ef7579106872e12ecadb2757b8664dfff671d8c642be22d117cef33edbbd1)**  
+*Yahoo · 1h前*  
+The demand for AI infrastructure is experiencing significant growth as the need for advanced chips, high-performance servers, and expansive data centers escalat…
 
-- **[Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off](https://finnhub.io/api/news?id=9cff2d369100dc1ae6e315d00af272e6cbada064175d38f9531e6870eb4e4168)**  
-*Yahoo · 2h前*  
-Nvidia shares extended their recent decline Tuesday as fresh uncertainty surrounding China chip exports and intensifying competition raised new questions about …
-
-- **[Bank of America Sees Deeper Chip Selloff, Names 5 Stocks for 2027 Recovery](https://finnhub.io/api/news?id=beeed6a01e0fe4df110504586c22f16ef8d1b47c72e90f36488aef58db6c730e)**  
+- **[Why Broadcom Is a Top AI Stock for 2027](https://finnhub.io/api/news?id=1e8e590a682c6d45f232077505f6408d188d6881f9cd05cf4aa20bbef8ef603d)**  
 *Yahoo · 3h前*  
-Bank of America sees chip stocks falling 10% to 15% more before a 2027 bottom. See the 5 stocks it picked for the rebound.
+Broadcom just hiked its dividend by 11% amid surging AI chip demand.
+
+- **[Broadcom (NASDAQ:AVGO): High-Growth Leadership With Momentum Awaiting Confirmation](https://finnhub.io/api/news?id=5be1233d31228080baff075937dc9491acc664f550b77f4fe45f95807bdbb0b5)**  
+*ChartMill · 3h前*  
+Broadcom (AVGO) meets key CAN SLIM fundamental criteria with strong growth and ROE, but mixed technicals and a weak market trend warrant investor caution.
 
 ---
 
@@ -59,4 +59,4 @@ Bank of America sees chip stocks falling 10% to 15% more before a 2027 bottom. S
 - [TradingView](https://www.tradingview.com/chart/?symbol=AVGO)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-16 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-16 21:04 HKT*
