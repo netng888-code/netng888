@@ -1,6 +1,6 @@
 # RKLB — Rocket Lab
 
-> 最後更新：2026-12-16 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-16 21:05 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
+- **[A Rocket Maker, a Conglomerate, and a Snack Giant: The Best 3 Stocks to Buy for 2027 Outside of Tech](https://finnhub.io/api/news?id=0146a7241aef33eb776533cab7200c8371e6e915f26ba2bc85d4fe86f015e421)**  
+*Yahoo · 11h前*  
+One needs a new rocket to fly in 2027, and one needs almost nothing to change.
+
 - **[3 Dates in 2027 That Will Decide Where Rocket Lab Stock Goes Next](https://finnhub.io/api/news?id=8b402da670641b7d8aa1ff80d8387f7bace19c6daf38ec02df236125d1e394e2)**  
-*Yahoo · 3h前*  
+*Yahoo · 15h前*  
 Investors should keep an eye on the Neutron, the Iridium acquisition, and its NASA launches.
 
 - **[RKLB, IRDM Stocks Edge Higher After FCC Clears Rocket Lab's $8B Iridium Takeover](https://finnhub.io/api/news?id=5b58b9f2a4300f56d954d4eb58dcdb9d11547be4f9b573d3abb1c4ba87454610)**  
-*Yahoo · 3h前*  
+*Yahoo · 15h前*  
 The FCC approval covers the company’s acquisition of Iridium’s licenses covering 8 megahertz of L-band spectrum for direct-to-device services, its operational c…
-
-- **[Rocket Lab Lands $591 Million Viasat Deal](https://finnhub.io/api/news?id=b72f2101940b774d3ae529e06aa9ce872bb7fd7c8e5ce2488e9419d718c7697f)**  
-*Yahoo · 3h前*  
-A big satellite order shows what Rocket Lab can build while its big rocket is still on the ground.
 
 ---
 
@@ -59,4 +59,4 @@ A big satellite order shows what Rocket Lab can build while its big rocket is st
 - [TradingView](https://www.tradingview.com/chart/?symbol=RKLB)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-16 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-16 21:05 HKT*
