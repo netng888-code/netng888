@@ -1,6 +1,6 @@
 # TER — 泰瑞達
 
-> 最後更新：2026-12-16 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-16 21:05 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -31,15 +31,15 @@
 ## 📰 最新新聞
 
 - **[Can KEYS' Testing Solutions Drive Growth in Automotive Connectivity?](https://finnhub.io/api/news?id=02f1c50cb0c9edbf42731e3293d1557bde66bee76de5bda27eb5712fba964d14)**  
-*Yahoo · 10h前*  
+*Yahoo · 22h前*  
 KEYS strengthens its automotive testing footprint with advanced 5G and emergency communication validation solutions at KATECH's accredited laboratory.
 
 - **[Semiconductor Electrical Analysis Solutions Market Forecast to Grow from $6.07 Billion (2026) to $8.26 Billion by 2032, Profiling Keysight, Advantest, Teradyne & 13 Other Key Players](https://finnhub.io/api/news?id=42e44d1c85e10886fa75e18ab3e7a6a1ca486f2d61dc6096cb1e3e9124e6b5e8)**  
-*Yahoo · 10h前*  
+*Yahoo · 22h前*  
 Advanced packaging, chiplets and tighter reliability requirements are increasing demand for connected electrical characterization and failure-analysis workflows…
 
 - **[S&P 500 Premarket Gainers: Oracle Leads With 5.49% Rise](https://finnhub.io/api/news?id=73050b5d3401512d635cee6d29576cd0e69a9d2ccd5fdecb0a323c1ff90a69cc)**  
-*ChartMill · 11h前*  
+*ChartMill · 23h前*  
 S&P 500 premarket gainers led by Oracle at 5.49%, followed by Teradyne, Micron, Coherent, CenterPoint Energy, Comcast, Marvell, Tesla, Bloom Energy and Sandisk.
 
 ---
@@ -59,4 +59,4 @@ S&P 500 premarket gainers led by Oracle at 5.49%, followed by Teradyne, Micron, 
 - [TradingView](https://www.tradingview.com/chart/?symbol=TER)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-16 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-16 21:05 HKT*
