@@ -1,6 +1,6 @@
 # ISRG — 直覺外科公司
 
-> 最後更新：2026-12-16 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-16 21:05 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Intuitive Surgical, Inc. (ISRG) Declines More Than Market: Some Information for Investors](https://finnhub.io/api/news?id=6ac037afe65c446de5aab015178801be6c92ebb14b23dbd29d298530291cedfb)**  
+- **[Intuitive Surgical Shares Slid Even Though Sales Rose](https://finnhub.io/api/news?id=a8b9f8ceceab6ae4085326a8ffe01c7ad8692a8e53b6f152a112686b609c3a75)**  
+*Yahoo · 1h前*  
+If you had looked at Intuitive Surgical at the start of 2026, the story on record was a bullish da Vinci 5 rollout, an aging population, and a thick stream of r…
+
+- **[Can Intuitive Surgical (ISRG) Stay Reasonable After Its $80 Million Robot Win?](https://finnhub.io/api/news?id=6c7a5c70e8d900e29710bdfe4b1e9c9a4d9195aeee475bc450eb07df91a93f8f)**  
 *Yahoo · 3h前*  
-The latest trading day saw Intuitive Surgical, Inc. (ISRG) settling at $401.95, representing a -2.05% change from its previous close.
+Intuitive Surgical has had a tough run in 2026, and the selloff is putting fresh focus on a basic question for you as an investor: whether the current share pri…
 
-- **[Dexcom Expands Glucose Monitoring Access Across Asia Pacific](https://finnhub.io/api/news?id=2b296b9bbe22760c56431834857513b6b03e7bbbc4b2d5fe1f0d811ce3b54e9b)**  
-*Yahoo · 9h前*  
-DXCM is expanding CGM access in Japan and the Philippines, adding new products to its Asia Pacific growth plans.
-
-- **[COO's CooperVision Launches Advanced MyDay Toric Multifocal Lens](https://finnhub.io/api/news?id=be25abd1c799861d97d4765f777c200520e753ef4ae3a8da6d94d0a2dba24b1f)**  
-*Yahoo · 10h前*  
-The Cooper Companies launches MyDay toric multifocal for astigmatism and presbyopia, with a 99% fitting success rate and a global rollout expected from 2027.
+- **[Intuitive Surgical (ISRG) Gets $80 Million Da Vinci 5 Backing From Major Customer](https://finnhub.io/api/news?id=709f6d420392e761dd420f0fcf8c05272de32660e841e5c64199bad278a31bec)**  
+*Yahoo · 4h前*  
+Intuitive Surgical (NasdaqGS: ISRG) customer Allegheny Health Network is investing US$80 million in 24 new da Vinci 5 surgical systems. The purchase creates the…
 
 ---
 
@@ -59,4 +59,4 @@ The Cooper Companies launches MyDay toric multifocal for astigmatism and presbyo
 - [TradingView](https://www.tradingview.com/chart/?symbol=ISRG)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-16 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-16 21:05 HKT*
