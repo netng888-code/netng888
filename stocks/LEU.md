@@ -1,6 +1,6 @@
 # LEU — Centrus Energy
 
-> 最後更新：2026-12-15 21:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-16 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$71.54** |
-| 今日變動 | ▲ $0.60　(+0.85%) |
+| 現價 | **$69.77** |
+| 今日變動 | ▼ $1.77　(-2.47%) |
 | 持倉數量 | 8 股 |
 | 平均成本 | $198.001 |
-| 未實現盈虧 | ▼ $1,012　(▼63.9%) |
+| 未實現盈虧 | ▼ $1,026　(▼64.8%) |
 
 ---
 
@@ -20,9 +20,9 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $88.11 | — |
-| Put Wall（支撐） | $70.00 | -2.2% |
-| Call Wall（阻力） | $75.00 | +4.8% |
+| Gamma Flip | $85.32 | — |
+| Put Wall（支撐） | $65.00 | -6.8% |
+| Call Wall（阻力） | $75.00 | +7.5% |
 
 **狀態：⚠️ 負Gamma區 🔵 中間地帶**
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Centrus Energy's Tennessee Expansion Drives U.S. Manufacturing Supply Chain](https://finnhub.io/api/news?id=ec5beb30425906d1b629e32de81afb887d42829981d97e20228d869d755abcc8)**  
-*Yahoo · 1h前*  
-Centrus Energy Corp. (NYSE: LEU) today announced that its more than $560 million expansion of its Oak Ridge, Tennessee centrifuge manufacturing facility has gen…
+- **[NuScale Falls 2% as Rothschild Launches Nuclear Coverage With a Sell Rating](https://finnhub.io/api/news?id=90029f15f6024d8335bf53246e8060771b48890db1df93cf79f12023f968e0d2)**  
+*Yahoo · 5h前*  
+Key TakeawaysNuScale Power fell 2% after Rothschild & Co Redburn initiated coverage with a Sell rating and a $1. 60 price target.
 
-- **[Centrus Energy Dropped 32% in a Month, Even as It Was “Hitting the Gas.” Time to Sell, or Load Up?](https://finnhub.io/api/news?id=5d22eb1e3180e576242ebd9505bf6757b6785865aed137c747d721e9681ca0ca)**  
-*Yahoo · 17h前*  
-Key TakeawaysCentrus Energy shares have fallen 37% in the past month, even though the company raised its 2026 revenue guidance at its Dec. 7 investor day.
+- **[Oklo Slides 5% as Rothschild & Co Redburn Starts Coverage With a Sell Rating and a $12 Target. The Stock Is Now Down 76% This Year](https://finnhub.io/api/news?id=27b574b7b25423c09b0ebdb4f89677d6db20d33ab47a54112e627fe5ce6939c9)**  
+*Yahoo · 10h前*  
+A Wall Street firm just told investors Oklo still has room to fall, even after most of its value vanished. Its calls on two other nuclear names reveal an odd tw…
 
-- **[Needham Maintains Buy on Centrus Energy, Raises Price Target to $125](https://finnhub.io/api/news?id=0a13ba5469823a3198a78fcc832666b1b2f493b9abdf8b4c34d5c0bb1eddc32c)**  
-*Benzinga · 1d前*  
-Needham  analyst Sean Milligan   maintains Centrus Energy (NYSE:LEU) with a Buy and raises the price target from $111 to $125.
+- **[Goldman downgraded, Block upgraded: Wall Street's top analyst calls](https://finnhub.io/api/news?id=71cfbedbeba1f3b7748efa10f89944cfe0b1df28ab57ef8e53bdd7804a00da93)**  
+*Yahoo · 10h前*  
+Goldman downgraded, Block upgraded: Wall Street's top analyst calls
 
 ---
 
@@ -48,7 +48,7 @@ Needham  analyst Sean Milligan   maintains Centrus Energy (NYSE:LEU) with a Buy 
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-15 | 監控 | $71.54 | — | 自動更新 |
+| 2026-12-16 | 監控 | $69.77 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ Needham  analyst Sean Milligan   maintains Centrus Energy (NYSE:LEU) with a Buy 
 - [TradingView](https://www.tradingview.com/chart/?symbol=LEU)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-15 21:05 HKT*
+*由 morning_monitor.py 自動生成　2026-12-16 09:04 HKT*
