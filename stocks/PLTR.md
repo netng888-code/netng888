@@ -1,6 +1,6 @@
 # PLTR — Palantir
 
-> 最後更新：2026-12-16 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-16 21:05 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Palantir Technologies Inc. (PLTR) Increases Despite Market Slip: Here's What You Need to Know](https://finnhub.io/api/news?id=f98c7aca25287af06bb8a4be1ac9039408dd0898fd531d8fe2e752cabb04f3d8)**  
-*Yahoo · 3h前*  
-In the most recent trading session, Palantir Technologies Inc. (PLTR) closed at $177.96, indicating a +1.18% shift from the previous trading day.
+- **[Palantir and Zeta add Tealium data to expanded partnership](https://finnhub.io/api/news?id=749318e23b549db16d1bfb7a34fd33d79f52b17f22ea18326579221238293cda)**  
+*Yahoo · 2h前*  
+The planned capabilities could let businesses fine-tune open-weight models on customer data while retaining control of information and models.
 
-- **[Zacks Investment Ideas feature highlights: Palantir Technologies, Zeta Global and Meta Platforms](https://finnhub.io/api/news?id=fc9a68407445e5871be5f92898202d3e7e936942aa8e49b3c4bab0356370bcc8)**  
-*Yahoo · 7h前*  
-Palantir, Zeta Global and Meta Platforms could lead the next phase of the AI boom as adoption, monetization and profitability take center stage.
+- **[Retirees Never Bought Palantir. Their Tech ETF Did, After Its 2,600% Run](https://finnhub.io/api/news?id=e888aa6d68184bf5b3d8cb5efad4a6f961192ef3bb972bf2ee98cb51dfc32e8e)**  
+*Yahoo · 2h前*  
+You never placed a Palantir trade, yet your tech fund did, and it arrived late to the party. Here is how sector ETFs quietly steer retirement money toward last …
 
-- **[AI Stocks Hit by ‘Perfect Storm’: Dan Ives Says the 'Strong Will Get Stronger' — His 7 Stock Picks](https://finnhub.io/api/news?id=b678f0b47b6dcd169d163067ad479f918399ebb5d3d5f3cdb965136f28904af9)**  
-*Yahoo · 7h前*  
-Quick Read Wedbush analyst Dan Ives says a combination of political uncertainty, Nvidia-related concerns, data center financing pressures and tighter semiconduc…
+- **[Ahead Of Earnings, Accenture Remains One Of The Best AI Bets](https://finnhub.io/api/news?id=42d6ec8320068f8a57f9a08e82f9caed6191a0a52488901c26b229c786f817cf)**  
+*SeekingAlpha · 5h前*  
+The bull case for Accenture: its model-agnostic AI integration strategy positions it to benefit from adoption, at roughly 17x trailing earnings.
 
 ---
 
@@ -59,4 +59,4 @@ Quick Read Wedbush analyst Dan Ives says a combination of political uncertainty,
 - [TradingView](https://www.tradingview.com/chart/?symbol=PLTR)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-16 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-16 21:05 HKT*
