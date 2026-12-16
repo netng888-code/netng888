@@ -1,6 +1,6 @@
 # GOOGL — 谷歌-A
 
-> 最後更新：2026-12-15 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-16 09:03 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$266.59** |
-| 今日變動 | ▼ $2.26　(-0.84%) |
+| 現價 | **$262.57** |
+| 今日變動 | ▼ $4.02　(-1.51%) |
 | 持倉數量 | 20 股 |
 | 平均成本 | $245.481 |
-| 未實現盈虧 | ▲ $422　(▲8.6%) |
+| 未實現盈虧 | ▲ $342　(▲7.0%) |
 
 ---
 
@@ -20,27 +20,27 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $280.57 | — |
-| Put Wall（支撐） | $250.00 | -6.2% |
-| Call Wall（阻力） | $300.00 | +12.5% |
+| Gamma Flip | $278.11 | — |
+| Put Wall（支撐） | $260.00 | -1.0% |
+| Call Wall（阻力） | $300.00 | +14.3% |
 
-**狀態：⚠️ 負Gamma區 🔵 中間地帶**
+**狀態：⚠️ 負Gamma區 🟢 逼近Put牆支撐**
 
 ---
 
 ## 📰 最新新聞
 
-- **[Oracle Stock Jumps After Earnings Beat as Cloud Revenue Explodes 80%](https://finnhub.io/api/news?id=6250e560b19c4075c0c270c85d4483d352174df7dcd3c79305a171d7a40b5b83)**  
-*Yahoo · 1h前*  
-Oracle Stock Rallies as AI Infrastructure Demand Fuels a Massive Cloud Growth Surge
+- **[World Brand Lab Releases '2026 World's 500 Most Influential Brands'](https://finnhub.io/api/news?id=898cab59e8e0f5dcb5fa5063638e0236c722b3efe8feab74e3aa4a700faa21f3)**  
+*Yahoo · 2h前*  
+Microsoft, Google, and Apple claimed the top three slots. The US has the most representation, while China, with 48 brands on the list, firmly holds the third po…
 
-- **[Google Is Pursuing Memory Deals “Into 2035,” per an Investor Post. Micron’s 2031 Contracts May Not Be the Longest](https://finnhub.io/api/news?id=57c00ba6d678eb469a73ca1ca03432c26b1f57c8e6209b409d12b0b39706d6a2)**  
-*Yahoo · 1h前*  
-Key TakeawaysAn investor’s post on X says Alphabet’s Google is pursuing memory supply agreements “into 2035,” past the 2031 deals Micron has described. KeyBanc …
+- **[Amazon, Meta and Netflix Are Mark Mahaney’s “Top Three Picks in Large Cap.” Time to Buy?](https://finnhub.io/api/news?id=35071be4179edd23c40a8d6eeb9440f285aec613e0b0ffac33a6edfc579ae867)**  
+*Yahoo · 2h前*  
+Key TakeawaysEvercore ISI’s Mark Mahaney named Amazon, Meta and Netflix his top three large-cap picks for 2027, calling the setup the most attractive he’s seen …
 
-- **[Amazon, Google unlikely to dump Anthropic stock despite massive lockup expiration](https://finnhub.io/api/news?id=fc2769348624f8ebf731215436cdc9efdc50583bd44b0ea269dabf9f64f985f8)**  
-*Yahoo · 1h前*  
-Keep an eye on what Google and Amazon do with their Anthropic stock.
+- **[Beyond Record IPOs: IFR’s US Editor Stephen Lacey, Live at NYSE](https://finnhub.io/api/news?id=89f13a9b84df61271c4803949664565791ae69494ca6cb453bf6f522e1bf8c05)**  
+*Yahoo · 2h前*  
+CorpGov’s IPO Edge hosted a fireside chat from the floor of the New York Stock Exchange with Stephen Lacey, US Editor, International Financing Review, a publica…
 
 ---
 
@@ -48,7 +48,7 @@ Keep an eye on what Google and Amazon do with their Anthropic stock.
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-15 | 監控 | $266.59 | — | 自動更新 |
+| 2026-12-16 | 監控 | $262.57 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ Keep an eye on what Google and Amazon do with their Anthropic stock.
 - [TradingView](https://www.tradingview.com/chart/?symbol=GOOGL)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-15 21:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-16 09:03 HKT*
