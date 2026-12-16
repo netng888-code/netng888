@@ -1,6 +1,6 @@
 # INTC — 英特爾 Intel
 
-> 最後更新：2026-12-16 09:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-16 21:05 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[He Finds Hedge Funds Buried in the Default Fund of His $1.1 Million 401(k) and Takes His Employer to Court Over Missed Returns. The Supreme Court Decides by June Whether Cases Like His Even Get Heard](https://finnhub.io/api/news?id=4c0dfa16182b937927db6cc8238d53012fb18f3859e49902cf9af5fa20ec4b48)**  
-*Yahoo · 4h前*  
-A single word, benchmark, could decide whether workers can sue over hedge funds hiding in their 401(k) default fund. The Supreme Court rules by June, and the ch…
+- **[2 Stocks I Bought During November's Sell-Off That I'll Keep Buying in 2027](https://finnhub.io/api/news?id=6a8bf963c2ef337861fb8710ea48092817e0702b07dac3c2a3ec1b8ecc6a6264)**  
+*Yahoo · 1h前*  
+These AI infrastructure stocks have been cut roughly in half, and I think the market is too pessimistic.
 
-- **[Most Active S&P 500 Stocks on Dec. 15, 2026: NVIDIA, Oracle and Sandisk Lead](https://finnhub.io/api/news?id=3d8c1de026dccfe1283f69888b901e8597a25f80fe82b73d0e3bdcb909354660)**  
-*ChartMill · 5h前*  
-NVIDIA, Oracle and Sandisk led the most heavily traded S&P 500 stocks on Dec. 15, 2026, with mixed price moves across the list.
+- **[NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports — Nvidia Misses BofA’s Top 5 For 2027](https://finnhub.io/api/news?id=773fb4ce35580fa7b64fd58553cd41999ae567dbb8c8ee9209d55f4a3c85f96d)**  
+*Yahoo · 5h前*  
+Micron made BofA’s top five alongside Marvell, Coherent and Synopsys despite a price target cut ahead of Thursday’s earnings.
 
-- **[AMD Is Up 97% This Year but Has Tumbled 21% in the Past Month. Can AMD Stock Climb to $500 Before the End of 2027?](https://finnhub.io/api/news?id=3d6aa57ff48c8b72aca4b59bad45cefaf2f4d961a0c8c960f3ab9ade36369ee0)**  
-*Yahoo · 6h前*  
-AMD handed back a big chunk of its blockbuster rally in just weeks, while its biggest rivals told very different stories. Whether the Helios rack ramp can rebui…
+- **[What Intel Doubters Overlooked](https://finnhub.io/api/news?id=4b09c5829b2b71d01da4633c4c2dd8f8db5ae9b614883818b85d094475d8b406)**  
+*Yahoo · 5h前*  
+If Intel sat on your watchlist instead of in your account, the move over the last twelve months might feel expensive. Holding Intel over the past year would hav…
 
 ---
 
@@ -59,4 +59,4 @@ AMD handed back a big chunk of its blockbuster rally in just weeks, while its bi
 - [TradingView](https://www.tradingview.com/chart/?symbol=INTC)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-16 09:05 HKT*
+*由 morning_monitor.py 自動生成　2026-12-16 21:05 HKT*
