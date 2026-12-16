@@ -1,6 +1,6 @@
 # META — Meta Platforms
 
-> 最後更新：2026-12-16 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-16 21:05 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Amazon, Meta and Netflix Are Mark Mahaney’s “Top Three Picks in Large Cap.” Time to Buy?](https://finnhub.io/api/news?id=35071be4179edd23c40a8d6eeb9440f285aec613e0b0ffac33a6edfc579ae867)**  
+- **[The Dow Wipes Out Its 2026 Gain as Hot Core Inflation Overshadows Oracle's Comeback](https://finnhub.io/api/news?id=5da25fd701bd7c58cc2e679046e83c995ca717047a869ed13247eae5eaeee286)**  
+*ChartMill · 0h前*  
+The Dow fell 1.6% and is now negative for 2026 after core producer prices rose twice as fast as expected. Oracle jumped almost 10% on cloud growth, Cloudflare s…
+
+- **[Google Unleashes New Gemini AI Agent to Take On OpenAI and Meta](https://finnhub.io/api/news?id=0c5e035e95ab5d255a0721fc6e1f7717e914ef3294cd042cbc47906e531e0b63)**  
+*Yahoo · 1h前*  
+Google Takes Aim at OpenAI and Meta With a New AI Agent That Works in the Background
+
+- **[What's Different About Oracle Stock After Earnings?](https://finnhub.io/api/news?id=dfb5495c8a3304dee44ccd6c5deef7b2bf98774d104c858055c37445b5f25736)**  
 *Yahoo · 2h前*  
-Key TakeawaysEvercore ISI’s Mark Mahaney named Amazon, Meta and Netflix his top three large-cap picks for 2027, calling the setup the most attractive he’s seen …
-
-- **[Democratic Senators Introduce Bill To Tax AI Data Centers On Power Usage](https://finnhub.io/api/news?id=9b72e7f902c344ca2fa799eb434602398211597882bf5e4ba1acf1d669c7c577)**  
-*Yahoo · 3h前*  
-Democratic Senators Elizabeth Warren and Lisa Blunt Rochester on Tuesday introduced a tiered electricity tax on large artificial intelligence data centers.
-
-- **[Is Oracle proving that the AI buildout is still alive? 'Pieces are coming together'](https://finnhub.io/api/news?id=897a6e7aa6cdc6c1f89ea11bf2111e483e6b5b78d0c1765309aa9847272a2c5a)**  
-*Yahoo · 3h前*  
-Oracle stock (ORCL) climbed higher in Tuesday's regular trading hours after topping fiscal second quarter revenue estimates, driven by cloud computing demand. C…
+If you own Oracle, or have been waiting to buy it, its latest report was hard to miss. The stock rose about 10% on Tuesday, December 15, the day after the repor…
 
 ---
 
@@ -59,4 +59,4 @@ Oracle stock (ORCL) climbed higher in Tuesday's regular trading hours after topp
 - [TradingView](https://www.tradingview.com/chart/?symbol=META)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-16 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-16 21:05 HKT*
