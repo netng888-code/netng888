@@ -1,6 +1,6 @@
 # MRVL — 邁威爾科技
 
-> 最後更新：2026-12-17 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-17 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
+- **[Astera Labs Is Down 57% From Its High. RBC’s $400 Target Says the Selloff Went Too Far](https://finnhub.io/api/news?id=aab5c3a53aa0c3cfa61187b0b06e8d6d0b6a0c33ef1f5ea9bd59611deffcd5e1)**  
+*Yahoo · 10h前*  
+Key TakeawaysRBC Capital reiterated its Outperform rating and $400 target on Astera Labs on Dec. 16, a day the stock rose 10.
+
 - **[Memory Card Launch Could Change The Case For Penguin Solutions Stock](https://finnhub.io/api/news?id=4554debf9d85d2a0cbd8462426f0853ed7151c831b76b9de47049e2d4a1e4025)**  
-*Yahoo · 1h前*  
+*Yahoo · 13h前*  
 Penguin Solutions launched the SMART CXL-8F2W-D4 memory add in card, which uses DDR4 and a Marvell CXL controller to expand system capacity for AI data centers,…
 
 - **[Lumentum Soars 8% With Marvell as China Says Trump Is “Willing to Export More Chips”](https://finnhub.io/api/news?id=be8389d4f878486957e859be304bc87c473382a94e816cceb2be2416497c2148)**  
-*Yahoo · 2h前*  
+*Yahoo · 14h前*  
 Key TakeawaysLumentum shares rose 8% today as chip stocks rallied on China’s account that President Trump is willing to export more chips there. Lumentum now mo…
-
-- **[‘The Robust Growth Continues in Q1 2027,’ Says Broadcom CEO Hock Tan. The Stock Just Rose 4%, Extending a 17% One-Week Rally](https://finnhub.io/api/news?id=2bc58d8816d74a5a59c83a764751753f1487b00df714a2a3f281998369fe79c8)**  
-*Yahoo · 4h前*  
-Bank of America just dethroned NVIDIA as its favorite chip stock, and Broadcom is the one wearing the crown. But a quiet warning about further chip losses and o…
 
 ---
 
@@ -59,4 +59,4 @@ Bank of America just dethroned NVIDIA as its favorite chip stock, and Broadcom i
 - [TradingView](https://www.tradingview.com/chart/?symbol=MRVL)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-17 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-17 21:04 HKT*
