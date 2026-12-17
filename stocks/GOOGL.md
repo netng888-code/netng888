@@ -1,6 +1,6 @@
 # GOOGL — 谷歌-A
 
-> 最後更新：2026-12-16 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-17 09:03 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$262.57** |
-| 今日變動 | ▼ $4.02　(-1.51%) |
+| 現價 | **$266.00** |
+| 今日變動 | ▲ $3.43　(+1.31%) |
 | 持倉數量 | 20 股 |
 | 平均成本 | $245.481 |
-| 未實現盈虧 | ▲ $342　(▲7.0%) |
+| 未實現盈虧 | ▲ $410　(▲8.4%) |
 
 ---
 
@@ -20,27 +20,27 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $278.11 | — |
-| Put Wall（支撐） | $260.00 | -1.0% |
-| Call Wall（阻力） | $300.00 | +14.3% |
+| Gamma Flip | $276.60 | — |
+| Put Wall（支撐） | $260.00 | -2.3% |
+| Call Wall（阻力） | $300.00 | +12.8% |
 
-**狀態：⚠️ 負Gamma區 🟢 逼近Put牆支撐**
+**狀態：⚠️ 負Gamma區 🔵 中間地帶**
 
 ---
 
 ## 📰 最新新聞
 
-- **[Google Unleashes New Gemini AI Agent to Take On OpenAI and Meta](https://finnhub.io/api/news?id=0c5e035e95ab5d255a0721fc6e1f7717e914ef3294cd042cbc47906e531e0b63)**  
+- **[This Wall Street Analyst's Top 3 Picks for 2027 Are Too Good to Ignore. I'd Be Buying All 3 of These AI Stock Right Now](https://finnhub.io/api/news?id=77e5f42567f7ae81f0e33f50f13cd2371dc407e741732652917f10cc3586359c)**  
 *Yahoo · 1h前*  
-Google Takes Aim at OpenAI and Meta With a New AI Agent That Works in the Background
+J.P. Morgan named Alphabet, Amazon, and Meta Platforms as its top internet stock picks for 2027.
 
-- **[OpenAI's Skydive kicks off a new era of self-driving computers](https://finnhub.io/api/news?id=ab4144a9efccfe555f407134b3722698e8ce30b2c8e39a2d0d4242fb463a817f)**  
+- **[Broadcom partners with SpaceX as chipmaker reveals half its revenue comes from 5 customers](https://finnhub.io/api/news?id=9d423ef3ce6873d295407d6094ca545589cd460546ba6344cca302c52b4e185d)**  
 *Yahoo · 2h前*  
-Skydive's bright idea of vibe computing with your voice strikes an important inflection point.
+Just five end customers accounted for 50% of Broadcom's net revenue in fiscal 2026, up from 40% a year earlier, according to a new filing.
 
-- **[How Does a Top High-Yield Fund Do It? With Plenty of Stocks and Cash.](https://finnhub.io/api/news?id=9f3a5e11fab8502564c444b510e1103b32eef674f66b1085102b6c0afee00507)**  
+- **[Why Warby Parker’s Lack of A-List Celebrities Is a Problem for Its AI Glasses](https://finnhub.io/api/news?id=2d45fe47fc24bdd88ef044e479713e430e00a9b4cc471c7bbce5f782295ba581)**  
 *Yahoo · 2h前*  
-Fidelity Capital & Income takes an eclectic approach to finding yield. Lately its largest holdings include well-known tech stocks like Meta Platforms.
+Store signage and social media marketing efforts have been more limited compared with rival smart glasses sellers, one Wall Street analyst says.
 
 ---
 
@@ -48,7 +48,7 @@ Fidelity Capital & Income takes an eclectic approach to finding yield. Lately it
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-16 | 監控 | $262.57 | — | 自動更新 |
+| 2026-12-17 | 監控 | $266.00 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ Fidelity Capital & Income takes an eclectic approach to finding yield. Lately it
 - [TradingView](https://www.tradingview.com/chart/?symbol=GOOGL)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-16 21:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-17 09:03 HKT*
