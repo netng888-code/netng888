@@ -1,6 +1,6 @@
 # RKLB — Rocket Lab
 
-> 最後更新：2026-12-16 21:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-17 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$57.02** |
-| 今日變動 | ▲ $0.10　(+0.18%) |
+| 現價 | **$53.79** |
+| 今日變動 | ▼ $3.23　(-5.66%) |
 | 持倉數量 | 10 股 |
 | 平均成本 | $76.302 |
-| 未實現盈虧 | ▼ $193　(▼25.3%) |
+| 未實現盈虧 | ▼ $225　(▼29.5%) |
 
 ---
 
@@ -20,27 +20,27 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $56.41 | — |
-| Put Wall（支撐） | $50.00 | -12.3% |
-| Call Wall（阻力） | $65.00 | +14.0% |
+| Gamma Flip | $56.48 | — |
+| Put Wall（支撐） | $50.00 | -7.0% |
+| Call Wall（阻力） | $60.00 | +11.5% |
 
-**狀態：✅ 正Gamma區 🔵 中間地帶**
+**狀態：⚠️ 負Gamma區 🔵 中間地帶**
 
 ---
 
 ## 📰 最新新聞
 
-- **[A Rocket Maker, a Conglomerate, and a Snack Giant: The Best 3 Stocks to Buy for 2027 Outside of Tech](https://finnhub.io/api/news?id=0146a7241aef33eb776533cab7200c8371e6e915f26ba2bc85d4fe86f015e421)**  
-*Yahoo · 11h前*  
-One needs a new rocket to fly in 2027, and one needs almost nothing to change.
+- **[SS&C Technologies Holdings Set to Join S&P MidCap 400; KBR and Miami International Holdings to Join S&P SmallCap 600](https://finnhub.io/api/news?id=c3e94ebba8ada7f0e454878924bcf7f75e8946e486bbc5a3739092bb2e092ac3)**  
+*Yahoo · 1h前*  
+S&P Dow Jones Indices will make the following changes to the S&P MidCap 400 and S&P SmallCap 600 effective prior to the opening of trading on Tuesday, December …
 
-- **[3 Dates in 2027 That Will Decide Where Rocket Lab Stock Goes Next](https://finnhub.io/api/news?id=8b402da670641b7d8aa1ff80d8387f7bace19c6daf38ec02df236125d1e394e2)**  
-*Yahoo · 15h前*  
-Investors should keep an eye on the Neutron, the Iridium acquisition, and its NASA launches.
+- **[Stock Market Today, Dec. 16: Rocket Lab Falls After FCC Clears Iridium Acquisition Amid Financing Questions](https://finnhub.io/api/news?id=8aecc4299e63da7429dd52ee3214d2cabba2669fcb7b7dd8295dfd2c86367800)**  
+*Yahoo · 2h前*  
+Heavy trading accompanied the drop in the space launch company's shares as its pending satellite deal drew scrutiny, today, Dec. 16, 2026.
 
-- **[RKLB, IRDM Stocks Edge Higher After FCC Clears Rocket Lab's $8B Iridium Takeover](https://finnhub.io/api/news?id=5b58b9f2a4300f56d954d4eb58dcdb9d11547be4f9b573d3abb1c4ba87454610)**  
-*Yahoo · 15h前*  
-The FCC approval covers the company’s acquisition of Iridium’s licenses covering 8 megahertz of L-band spectrum for direct-to-device services, its operational c…
+- **[Rocket Lab (RKLB) Lands A 160 Satellite Bus Order, Is The Stock Fully Valued?](https://finnhub.io/api/news?id=7b3a839548dbf2995541695ca4743224bb5ee2191c29ca8bb35dc8edf0dd33ca)**  
+*Yahoo · 2h前*  
+Rocket Lab (RKLB) just landed a US$591 million order from Viasat’s Equatys venture for 160 “Flatellite” satellite buses, a first commercial constellation win th…
 
 ---
 
@@ -48,7 +48,7 @@ The FCC approval covers the company’s acquisition of Iridium’s licenses cove
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-16 | 監控 | $57.02 | — | 自動更新 |
+| 2026-12-17 | 監控 | $53.79 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ The FCC approval covers the company’s acquisition of Iridium’s licenses cove
 - [TradingView](https://www.tradingview.com/chart/?symbol=RKLB)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-16 21:05 HKT*
+*由 morning_monitor.py 自動生成　2026-12-17 09:04 HKT*
