@@ -1,6 +1,6 @@
 # NVDA — 英偉達
 
-> 最後更新：2026-12-17 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-17 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[The Stock Market Is Doing Something for Only the 3rd Time in 155 Years, and History Says It's Clear What Comes Next for Stocks](https://finnhub.io/api/news?id=2e349c61f82e435d14eb4ec77174e2ccd6122bb77a52d20e915eeedb1944f956)**  
-*Yahoo · 0h前*  
-Pricey stocks and sticky inflation don't bode well for the market.
-
-- **[The S&P 500 Is Fighting to Stay Positive for 2026 and Joe Terranova Sees One Source of Selling Pressure Fading](https://finnhub.io/api/news?id=8e54585b004e5cd9821fa32555dc2098315b67ac87339095a55b98e1bf13262d)**  
-*Yahoo · 0h前*  
-Tax-loss selling is about to loosen its grip on the market, according to one CNBC regular. But a bigger force may keep pushing stocks down after the calendar fl…
-
-- **[Anthropic in talks to raise $17B in debt financing to buy Nvidia chips in wake of Jensen Huang scandal: report](https://finnhub.io/api/news?id=0b1a8ee7a8ecd87275d75e5dcc6fc75c634bd5f0d334b69c08c3a31aa757dc6d)**  
+- **[Why Wall Street can't fund AI's $1.8 trillion bill: Apollo's Reed Rayman](https://finnhub.io/api/news?id=0bba0607e0a7f3e46099a23e1411c752d5b7e51bf4a46ccfb75350cd3cd03522)**  
 *Yahoo · 1h前*  
-It would be the first deal as part of a $500 billion financing agreement that Nvidia CEO Jensen Huang announced earlier this year.
+Apollo Global Management partner and Yahoo Chairman Reed Rayman sits down with Yahoo Finance Executive Editor Brian Sozzi to break down the money problem behind…
+
+- **[Lutnick hearing live updates: Commerce Secretary  to face bipartisan grilling over Nvidia chip scandal](https://finnhub.io/api/news?id=5c63782bf7ebad6dc55803dc3b8055b625b5d24ffec668c16b3ea6b9f38e8f56)**  
+*Yahoo · 1h前*  
+Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee.
+
+- **[Elon Musk Denies the SpaceX and Broadcom Chip Report but Broadcom Stock Is Rising Anyway](https://finnhub.io/api/news?id=56601883ddfd9ec0c3b286b4f8774e4cd6054a3453932fd82bf2295e4fa0c8c6)**  
+*Yahoo · 1h前*  
+Two words from Elon Musk were supposed to sink a Reuters scoop about a custom AI chip. Broadcom's stock kept climbing, and the real reason may have little to do…
 
 ---
 
@@ -59,4 +59,4 @@ It would be the first deal as part of a $500 billion financing agreement that Nv
 - [TradingView](https://www.tradingview.com/chart/?symbol=NVDA)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-17 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-17 21:04 HKT*
