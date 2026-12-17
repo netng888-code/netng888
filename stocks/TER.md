@@ -1,6 +1,6 @@
 # TER — 泰瑞達
 
-> 最後更新：2026-12-17 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-17 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
+- **[Why Is Teradyne (TER) Robotics Profitability A Bigger AI Growth Signal?](https://finnhub.io/api/news?id=aa6e5bc8cebb230eb237b0044e9ad68e14e82c6e6b5df724c592ae7b0aaea1d1)**  
+*Yahoo · 1h前*  
+Teradyne (NasdaqGS:TER) reported that its robotics segment has reached profitability for the first time. Management linked the profitable robotics unit to its b…
+
+- **[Earnings Upgrades Might Change The Case For Teradyne Stock](https://finnhub.io/api/news?id=1d6d32e00c5ba95aeb97429aaf4151f578a01b6456aedbf68d727a204258fecb)**  
+*Yahoo · 2h前*  
+Teradyne recently attracted a cluster of positive analyst actions that followed an upward shift in earnings estimates tied to its core testing and robotics busi…
+
 - **[S&P 500 Top Gainers and Losers in Today's US Session](https://finnhub.io/api/news?id=5675a96f0026d1068f0b6c3d7fc4f07ffd9c493e18a7df818cb40ade1ecf59c0)**  
-*ChartMill · 4h前*  
+*ChartMill · 16h前*  
 Jabil leads S&P 500 gainers, up 18.82% to $282.6, while Las Vegas Sands leads decliners, down 5.79% to $34.35, in today's US session.
-
-- **[Is Teradyne (TER) a Buy as Wall Street Analysts Look Optimistic?](https://finnhub.io/api/news?id=445540f36a0d9d33b7b579e0debbef6497fb72f9577743894bdc6cb7bc1b04a3)**  
-*Yahoo · 5h前*  
-The average brokerage recommendation (ABR) for Teradyne (TER) is equivalent to a Buy. The overly optimistic recommendations of Wall Street analysts make the eff…
-
-- **[Teradyne (TER) Upgraded to Strong Buy: Here's What You Should Know](https://finnhub.io/api/news?id=d8c6554762bef2c7793bf2db16ef4f554d2ef7a89e980340ff2e219781c6c1bb)**  
-*Yahoo · 9h前*  
-Teradyne (TER) might move higher on growing optimism about its earnings prospects, which is reflected by its upgrade to a Zacks Rank #1 (Strong Buy).
 
 ---
 
@@ -59,4 +59,4 @@ Teradyne (TER) might move higher on growing optimism about its earnings prospect
 - [TradingView](https://www.tradingview.com/chart/?symbol=TER)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-17 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-17 21:04 HKT*
