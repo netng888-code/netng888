@@ -1,6 +1,6 @@
 # GOOGL — 谷歌-A
 
-> 最後更新：2026-12-17 09:03 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-17 21:03 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[This Wall Street Analyst's Top 3 Picks for 2027 Are Too Good to Ignore. I'd Be Buying All 3 of These AI Stock Right Now](https://finnhub.io/api/news?id=77e5f42567f7ae81f0e33f50f13cd2371dc407e741732652917f10cc3586359c)**  
+- **[Alphabet (NASDAQ:GOOGL) Fits GARP Investing With Growth at a Reasonable Price](https://finnhub.io/api/news?id=26121ce9ada082f3e7cfe856a8be98c59461fe6c0e3b031753e095d721e8dc3d)**  
+*ChartMill · 0h前*  
+Alphabet fits Peter Lynch's GARP screen with a PEG below 1, strong profitability, low debt, and reasonable growth at an attractive valuation.
+
+- **[Apple stock could be in serious trouble in 2027 as these risks loom](https://finnhub.io/api/news?id=2fa5815b34425bcf96ad3c5404c0f878714f7f5e29efe9ce7a82c8258a100e4e)**  
 *Yahoo · 1h前*  
-J.P. Morgan named Alphabet, Amazon, and Meta Platforms as its top internet stock picks for 2027.
+Apple is not a perfect stock, despite current views to the contrary.
 
-- **[Broadcom partners with SpaceX as chipmaker reveals half its revenue comes from 5 customers](https://finnhub.io/api/news?id=9d423ef3ce6873d295407d6094ca545589cd460546ba6344cca302c52b4e185d)**  
-*Yahoo · 2h前*  
-Just five end customers accounted for 50% of Broadcom's net revenue in fiscal 2026, up from 40% a year earlier, according to a new filing.
-
-- **[Why Warby Parker’s Lack of A-List Celebrities Is a Problem for Its AI Glasses](https://finnhub.io/api/news?id=2d45fe47fc24bdd88ef044e479713e430e00a9b4cc471c7bbce5f782295ba581)**  
-*Yahoo · 2h前*  
-Store signage and social media marketing efforts have been more limited compared with rival smart glasses sellers, one Wall Street analyst says.
+- **[What Anthropic's $121 Billion Bill Means For Google Stock](https://finnhub.io/api/news?id=051825dea6ec14d72c6973076a04547d013c87b1c2a2b7f68e9812790e8c4c2f)**  
+*Yahoo · 1h前*  
+If you're asking whether Google stock is a good buy right now, Anthropic's huge computing bill is a real plus, but it's too small to be your reason for buying. …
 
 ---
 
@@ -59,4 +59,4 @@ Store signage and social media marketing efforts have been more limited compared
 - [TradingView](https://www.tradingview.com/chart/?symbol=GOOGL)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-17 09:03 HKT*
+*由 morning_monitor.py 自動生成　2026-12-17 21:03 HKT*
