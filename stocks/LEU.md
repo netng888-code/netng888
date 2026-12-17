@@ -1,6 +1,6 @@
 # LEU — Centrus Energy
 
-> 最後更新：2026-12-17 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-17 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[NuScale Falls 2% as Rothschild Launches Nuclear Coverage With a Sell Rating](https://finnhub.io/api/news?id=90029f15f6024d8335bf53246e8060771b48890db1df93cf79f12023f968e0d2)**  
-*Yahoo · 1d前*  
-Key TakeawaysNuScale Power fell 2% after Rothschild & Co Redburn initiated coverage with a Sell rating and a $1. 60 price target.
+- **[Oklo Is Down 74% This Year, and Rothschild Now Rates It a Sell With a $12 Target. What Will It Take to Get OKLO Stock Back to $23?](https://finnhub.io/api/news?id=71edaa967a0ce43182e48d81513c16e8ec415cd6b7481a1a5e6db8fc530b3e97)**  
+*Yahoo · 16h前*  
+A Wall Street bear says Oklo must bankroll its own reactors before selling a single watt, and shareholders carry the bill. Three milestones in Idaho and Ohio co…
 
-- **[Oklo Slides 5% as Rothschild & Co Redburn Starts Coverage With a Sell Rating and a $12 Target. The Stock Is Now Down 76% This Year](https://finnhub.io/api/news?id=27b574b7b25423c09b0ebdb4f89677d6db20d33ab47a54112e627fe5ce6939c9)**  
-*Yahoo · 1d前*  
-A Wall Street firm just told investors Oklo still has room to fall, even after most of its value vanished. Its calls on two other nuclear names reveal an odd tw…
+- **[Rothschild’s Fred Hill Rates NuScale a Sell With a $1.60 Target, Even Though He Says Small Reactors ‘Could Be the Answer.’ The Stock Is Down 81% This Year](https://finnhub.io/api/news?id=cd834a79bfd60a3298e426c1d30a8832bf93f430550492db84857c9dc65eac2e)**  
+*Yahoo · 16h前*  
+One analyst thinks small modular reactors could power the future, yet he still wants nothing to do with the sector's best-known name. The reason traces back to …
 
-- **[Goldman downgraded, Block upgraded: Wall Street's top analyst calls](https://finnhub.io/api/news?id=71cfbedbeba1f3b7748efa10f89944cfe0b1df28ab57ef8e53bdd7804a00da93)**  
-*Yahoo · 1d前*  
-Goldman downgraded, Block upgraded: Wall Street's top analyst calls
+- **[Is Rothschild & Co Redburn Wrong About Oklo? Wall Street Still Sees $48](https://finnhub.io/api/news?id=fb7195c0d14f7d3a4a22996e42065ab305b1e66312bff3aaed557be3c13a7ef1)**  
+*Yahoo · 22h前*  
+Key TakeawaysRothschild & Co Redburn initiated coverage of Oklo on Dec. 15 with a Sell rating and a $12 target, 34% below the last close and far under the $48 c…
 
 ---
 
@@ -59,4 +59,4 @@ Goldman downgraded, Block upgraded: Wall Street's top analyst calls
 - [TradingView](https://www.tradingview.com/chart/?symbol=LEU)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-17 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-17 21:04 HKT*
