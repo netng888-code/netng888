@@ -1,6 +1,6 @@
 # INTC — 英特爾 Intel
 
-> 最後更新：2026-12-16 21:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-17 09:05 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$51.32** |
-| 今日變動 | ▼ $0.54　(-1.04%) |
+| 現價 | **$53.65** |
+| 今日變動 | ▲ $2.33　(+4.54%) |
 | 持倉數量 | 10 股 |
 | 平均成本 | $107.202 |
-| 未實現盈虧 | ▼ $559　(▼52.1%) |
+| 未實現盈虧 | ▼ $536　(▼50.0%) |
 
 ---
 
@@ -20,27 +20,27 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $57.20 | — |
-| Put Wall（支撐） | $50.00 | -2.6% |
-| Call Wall（阻力） | $55.00 | +7.2% |
+| Gamma Flip | $56.48 | — |
+| Put Wall（支撐） | $50.00 | -6.8% |
+| Call Wall（阻力） | $55.00 | +2.5% |
 
-**狀態：⚠️ 負Gamma區 🔵 中間地帶**
+**狀態：⚠️ 負Gamma區 🟡 接近Call牆**
 
 ---
 
 ## 📰 最新新聞
 
-- **[2 Stocks I Bought During November's Sell-Off That I'll Keep Buying in 2027](https://finnhub.io/api/news?id=6a8bf963c2ef337861fb8710ea48092817e0702b07dac3c2a3ec1b8ecc6a6264)**  
-*Yahoo · 1h前*  
-These AI infrastructure stocks have been cut roughly in half, and I think the market is too pessimistic.
+- **[Cantor Fitzgerald releases 'fact sheet' defending its deals ahead of Lutnick's testimony](https://finnhub.io/api/news?id=821ce91763fc08704361ae2c6076971a595549d5e1836f423d60ce436844fe3a)**  
+*Yahoo · 4h前*  
+Cantor Fitzgerald, the financial services empire that Commerce Secretary Howard Lutnick ran for nearly three decades, is expected to feature prominently when he…
 
-- **[NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports — Nvidia Misses BofA’s Top 5 For 2027](https://finnhub.io/api/news?id=773fb4ce35580fa7b64fd58553cd41999ae567dbb8c8ee9209d55f4a3c85f96d)**  
+- **[S&P 500 Faces a Shocking Reality as 2026 Gains Shrink to Just 1%](https://finnhub.io/api/news?id=137c30a12db25dff55b7523fa44a31ed3746d3a2d19329653a7b203d20ebbd8b)**  
 *Yahoo · 5h前*  
-Micron made BofA’s top five alongside Marvell, Coherent and Synopsys despite a price target cut ahead of Thursday’s earnings.
+Wall Street's 2027 Bullish Bets Face a Major Test as AI Fears Hit Stocks
 
-- **[What Intel Doubters Overlooked](https://finnhub.io/api/news?id=4b09c5829b2b71d01da4633c4c2dd8f8db5ae9b614883818b85d094475d8b406)**  
-*Yahoo · 5h前*  
-If Intel sat on your watchlist instead of in your account, the move over the last twelve months might feel expensive. Holding Intel over the past year would hav…
+- **[Most-Active S&P 500 Stocks on Dec. 16, 2026: NVIDIA, SanDisk and Intel Lead](https://finnhub.io/api/news?id=b2fa39ff6382a3eab3b3d07e44ec5d133292d1e09d5f3440865387c88a23d30a)**  
+*ChartMill · 5h前*  
+Most-active S&P 500 stocks on Dec. 16, 2026: NVIDIA led volume with 184.41 million shares, while SanDisk and Micron posted the largest price gains.
 
 ---
 
@@ -48,7 +48,7 @@ If Intel sat on your watchlist instead of in your account, the move over the las
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-16 | 監控 | $51.32 | — | 自動更新 |
+| 2026-12-17 | 監控 | $53.65 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ If Intel sat on your watchlist instead of in your account, the move over the las
 - [TradingView](https://www.tradingview.com/chart/?symbol=INTC)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-16 21:05 HKT*
+*由 morning_monitor.py 自動生成　2026-12-17 09:05 HKT*
