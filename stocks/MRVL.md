@@ -1,6 +1,6 @@
 # MRVL — 邁威爾科技
 
-> 最後更新：2026-12-16 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-17 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$149.16** |
-| 今日變動 | ▲ $1.65　(+1.12%) |
+| 現價 | **$159.15** |
+| 今日變動 | ▲ $9.99　(+6.70%) |
 | 持倉數量 | 10 股 |
 | 平均成本 | $224.462 |
-| 未實現盈虧 | ▼ $753　(▼33.5%) |
+| 未實現盈虧 | ▼ $653　(▼29.1%) |
 
 ---
 
@@ -20,9 +20,9 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $165.84 | — |
-| Put Wall（支撐） | $145.00 | -2.8% |
-| Call Wall（阻力） | $150.00 | +0.6% |
+| Gamma Flip | $162.78 | — |
+| Put Wall（支撐） | $150.00 | -5.7% |
+| Call Wall（阻力） | $160.00 | +0.5% |
 
 **狀態：⚠️ 負Gamma區 🔴 逼近Call牆**
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Marvell Technology: A Strong Buy As AI Growth Outpaces Valuation Fears](https://finnhub.io/api/news?id=b6464b15f2c9f863be7bb2d48e507a9fac79b953533b5544561e52b7dc72d1a2)**  
-*SeekingAlpha · 5h前*  
-Marvell Technology remains a Strong Buy, with a $225 price target implying nearly 53% upside after simplified Lumentum share issuance.
+- **[Memory Card Launch Could Change The Case For Penguin Solutions Stock](https://finnhub.io/api/news?id=4554debf9d85d2a0cbd8462426f0853ed7151c831b76b9de47049e2d4a1e4025)**  
+*Yahoo · 1h前*  
+Penguin Solutions launched the SMART CXL-8F2W-D4 memory add in card, which uses DDR4 and a Marvell CXL controller to expand system capacity for AI data centers,…
 
-- **[U.S. stock futures fall as rate hike fears, tech losses batter Wall St](https://finnhub.io/api/news?id=61d6b299cc1aaea1f87c6d868d3fba50970c929f3dd9cceabb8bc64d26464f8a)**  
-*Yahoo · 11h前*  
-Investing.com-- U.S. stock index futures fell on Tuesday evening, remaining largely depressed as fears of rising interest rates and persistent losses in technol…
+- **[Lumentum Soars 8% With Marvell as China Says Trump Is “Willing to Export More Chips”](https://finnhub.io/api/news?id=be8389d4f878486957e859be304bc87c473382a94e816cceb2be2416497c2148)**  
+*Yahoo · 2h前*  
+Key TakeawaysLumentum shares rose 8% today as chip stocks rallied on China’s account that President Trump is willing to export more chips there. Lumentum now mo…
 
-- **[Bank of America Sees Deeper Chip Selloff, Names 5 Stocks for 2027 Recovery](https://finnhub.io/api/news?id=beeed6a01e0fe4df110504586c22f16ef8d1b47c72e90f36488aef58db6c730e)**  
-*Yahoo · 15h前*  
-Bank of America sees chip stocks falling 10% to 15% more before a 2027 bottom. See the 5 stocks it picked for the rebound.
+- **[‘The Robust Growth Continues in Q1 2027,’ Says Broadcom CEO Hock Tan. The Stock Just Rose 4%, Extending a 17% One-Week Rally](https://finnhub.io/api/news?id=2bc58d8816d74a5a59c83a764751753f1487b00df714a2a3f281998369fe79c8)**  
+*Yahoo · 4h前*  
+Bank of America just dethroned NVIDIA as its favorite chip stock, and Broadcom is the one wearing the crown. But a quiet warning about further chip losses and o…
 
 ---
 
@@ -48,7 +48,7 @@ Bank of America sees chip stocks falling 10% to 15% more before a 2027 bottom. S
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-16 | 監控 | $149.16 | — | 自動更新 |
+| 2026-12-17 | 監控 | $159.15 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ Bank of America sees chip stocks falling 10% to 15% more before a 2027 bottom. S
 - [TradingView](https://www.tradingview.com/chart/?symbol=MRVL)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-16 21:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-17 09:04 HKT*
