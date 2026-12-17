@@ -1,6 +1,6 @@
 # INTC — 英特爾 Intel
 
-> 最後更新：2026-12-17 09:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-17 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Cantor Fitzgerald releases 'fact sheet' defending its deals ahead of Lutnick's testimony](https://finnhub.io/api/news?id=821ce91763fc08704361ae2c6076971a595549d5e1836f423d60ce436844fe3a)**  
-*Yahoo · 4h前*  
-Cantor Fitzgerald, the financial services empire that Commerce Secretary Howard Lutnick ran for nearly three decades, is expected to feature prominently when he…
+- **[Why Wall Street can't fund AI's $1.8 trillion bill: Apollo's Reed Rayman](https://finnhub.io/api/news?id=0bba0607e0a7f3e46099a23e1411c752d5b7e51bf4a46ccfb75350cd3cd03522)**  
+*Yahoo · 1h前*  
+Apollo Global Management partner and Yahoo Chairman Reed Rayman sits down with Yahoo Finance Executive Editor Brian Sozzi to break down the money problem behind…
 
-- **[S&P 500 Faces a Shocking Reality as 2026 Gains Shrink to Just 1%](https://finnhub.io/api/news?id=137c30a12db25dff55b7523fa44a31ed3746d3a2d19329653a7b203d20ebbd8b)**  
-*Yahoo · 5h前*  
-Wall Street's 2027 Bullish Bets Face a Major Test as AI Fears Hit Stocks
+- **[Apollo's $44B SpaceX deal and the 'anti-AI trade': Reed Rayman](https://finnhub.io/api/news?id=9df4b0f55b31b1392f9ed54c9f1b2b0ba3ef8c68efd5669b7cc07ac089cdcf18)**  
+*Yahoo · 2h前*  
+Reed Rayman has spent 2026 writing some of the biggest checks in AI, including a $44 billion financing for SpaceX, and he still thinks the smartest money is als…
 
-- **[Most-Active S&P 500 Stocks on Dec. 16, 2026: NVIDIA, SanDisk and Intel Lead](https://finnhub.io/api/news?id=b2fa39ff6382a3eab3b3d07e44ec5d133292d1e09d5f3440865387c88a23d30a)**  
-*ChartMill · 5h前*  
-Most-active S&P 500 stocks on Dec. 16, 2026: NVIDIA led volume with 184.41 million shares, while SanDisk and Micron posted the largest price gains.
+- **[The Chip-Equipment Monopoly That Could Become Europe’s First $1 Trillion Company](https://finnhub.io/api/news?id=1b7dd4d3dac286f365ac92abd962762766f3bc204b8a86a2bc9c35d10ae5a7d4)**  
+*Yahoo · 2h前*  
+The Dutch company is Europe’s most valuable and occupies a unique position in the global chip-making ecosystem.
 
 ---
 
@@ -59,4 +59,4 @@ Most-active S&P 500 stocks on Dec. 16, 2026: NVIDIA led volume with 184.41 milli
 - [TradingView](https://www.tradingview.com/chart/?symbol=INTC)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-17 09:05 HKT*
+*由 morning_monitor.py 自動生成　2026-12-17 21:04 HKT*
