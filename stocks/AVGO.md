@@ -1,6 +1,6 @@
 # AVGO — 博通
 
-> 最後更新：2026-12-17 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-17 21:03 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[SpaceX And Broadcom Are Reportedly Building AI Chip That Could Arrive As Early As 2028 In Fresh Blow To Nvidia](https://finnhub.io/api/news?id=1a7eaf0b3aeaa11c41b1a1ac707c28d9a9a7db90768f314f1899d3b79de6fa92)**  
+- **[Why Wall Street can't fund AI's $1.8 trillion bill: Apollo's Reed Rayman](https://finnhub.io/api/news?id=0bba0607e0a7f3e46099a23e1411c752d5b7e51bf4a46ccfb75350cd3cd03522)**  
 *Yahoo · 1h前*  
-The plans do not involve Terafab, the advanced chip manufacturing complex that Tesla and SpaceX are developing in Texas, Reuters reported, citing sources.
+Apollo Global Management partner and Yahoo Chairman Reed Rayman sits down with Yahoo Finance Executive Editor Brian Sozzi to break down the money problem behind…
 
-- **[SpaceX Is Developing AI Chips With Broadcom, Report Says. The Risk for Nvidia.](https://finnhub.io/api/news?id=ac5d00981b99545fa2745672495d1a957389b183a18b375e3f0aebe8b3b70447)**  
-*Yahoo · 2h前*  
-A SpaceX AI chip could be ready for service by 2029, according to a published report.
+- **[Elon Musk Denies the SpaceX and Broadcom Chip Report but Broadcom Stock Is Rising Anyway](https://finnhub.io/api/news?id=56601883ddfd9ec0c3b286b4f8774e4cd6054a3453932fd82bf2295e4fa0c8c6)**  
+*Yahoo · 1h前*  
+Two words from Elon Musk were supposed to sink a Reuters scoop about a custom AI chip. Broadcom's stock kept climbing, and the real reason may have little to do…
 
-- **[Broadcom partners with SpaceX as chipmaker reveals half its revenue comes from 5 customers](https://finnhub.io/api/news?id=9d423ef3ce6873d295407d6094ca545589cd460546ba6344cca302c52b4e185d)**  
-*Yahoo · 2h前*  
-Just five end customers accounted for 50% of Broadcom's net revenue in fiscal 2026, up from 40% a year earlier, according to a new filing.
+- **[Why Is UBS Bullish on SpaceX Stock After a 35% Drop?](https://finnhub.io/api/news?id=0422566f343da5c7bce3ab3eed924a86d2cae4323b631068edc3f7d78c1d1f9f)**  
+*Yahoo · 1h前*  
+UBS has named SpaceX stock a top pick for 2027 with a $230 target, while the Nasdaq gave back its 2026 gains.
 
 ---
 
@@ -59,4 +59,4 @@ Just five end customers accounted for 50% of Broadcom's net revenue in fiscal 20
 - [TradingView](https://www.tradingview.com/chart/?symbol=AVGO)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-17 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-17 21:03 HKT*
