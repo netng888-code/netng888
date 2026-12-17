@@ -1,6 +1,6 @@
 # TER — 泰瑞達
 
-> 最後更新：2026-12-16 21:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-17 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$217.92** |
-| 今日變動 | ▼ $2.11　(-0.96%) |
+| 現價 | **$237.69** |
+| 今日變動 | ▲ $19.77　(+9.07%) |
 | 持倉數量 | 5 股 |
 | 平均成本 | $92.202 |
-| 未實現盈虧 | ▲ $629　(▲136.4%) |
+| 未實現盈虧 | ▲ $727　(▲157.8%) |
 
 ---
 
@@ -20,27 +20,27 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $254.29 | — |
-| Put Wall（支撐） | $195.00 | -10.5% |
-| Call Wall（阻力） | $220.00 | +1.0% |
+| Gamma Flip | $250.83 | — |
+| Put Wall（支撐） | $220.00 | -7.4% |
+| Call Wall（阻力） | $250.00 | +5.2% |
 
-**狀態：⚠️ 負Gamma區 🔴 逼近Call牆**
+**狀態：⚠️ 負Gamma區 🔵 中間地帶**
 
 ---
 
 ## 📰 最新新聞
 
-- **[Can KEYS' Testing Solutions Drive Growth in Automotive Connectivity?](https://finnhub.io/api/news?id=02f1c50cb0c9edbf42731e3293d1557bde66bee76de5bda27eb5712fba964d14)**  
-*Yahoo · 22h前*  
-KEYS strengthens its automotive testing footprint with advanced 5G and emergency communication validation solutions at KATECH's accredited laboratory.
+- **[S&P 500 Top Gainers and Losers in Today's US Session](https://finnhub.io/api/news?id=5675a96f0026d1068f0b6c3d7fc4f07ffd9c493e18a7df818cb40ade1ecf59c0)**  
+*ChartMill · 4h前*  
+Jabil leads S&P 500 gainers, up 18.82% to $282.6, while Las Vegas Sands leads decliners, down 5.79% to $34.35, in today's US session.
 
-- **[Semiconductor Electrical Analysis Solutions Market Forecast to Grow from $6.07 Billion (2026) to $8.26 Billion by 2032, Profiling Keysight, Advantest, Teradyne & 13 Other Key Players](https://finnhub.io/api/news?id=42e44d1c85e10886fa75e18ab3e7a6a1ca486f2d61dc6096cb1e3e9124e6b5e8)**  
-*Yahoo · 22h前*  
-Advanced packaging, chiplets and tighter reliability requirements are increasing demand for connected electrical characterization and failure-analysis workflows…
+- **[Is Teradyne (TER) a Buy as Wall Street Analysts Look Optimistic?](https://finnhub.io/api/news?id=445540f36a0d9d33b7b579e0debbef6497fb72f9577743894bdc6cb7bc1b04a3)**  
+*Yahoo · 5h前*  
+The average brokerage recommendation (ABR) for Teradyne (TER) is equivalent to a Buy. The overly optimistic recommendations of Wall Street analysts make the eff…
 
-- **[S&P 500 Premarket Gainers: Oracle Leads With 5.49% Rise](https://finnhub.io/api/news?id=73050b5d3401512d635cee6d29576cd0e69a9d2ccd5fdecb0a323c1ff90a69cc)**  
-*ChartMill · 23h前*  
-S&P 500 premarket gainers led by Oracle at 5.49%, followed by Teradyne, Micron, Coherent, CenterPoint Energy, Comcast, Marvell, Tesla, Bloom Energy and Sandisk.
+- **[Teradyne (TER) Upgraded to Strong Buy: Here's What You Should Know](https://finnhub.io/api/news?id=d8c6554762bef2c7793bf2db16ef4f554d2ef7a89e980340ff2e219781c6c1bb)**  
+*Yahoo · 9h前*  
+Teradyne (TER) might move higher on growing optimism about its earnings prospects, which is reflected by its upgrade to a Zacks Rank #1 (Strong Buy).
 
 ---
 
@@ -48,7 +48,7 @@ S&P 500 premarket gainers led by Oracle at 5.49%, followed by Teradyne, Micron, 
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-16 | 監控 | $217.92 | — | 自動更新 |
+| 2026-12-17 | 監控 | $237.69 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ S&P 500 premarket gainers led by Oracle at 5.49%, followed by Teradyne, Micron, 
 - [TradingView](https://www.tradingview.com/chart/?symbol=TER)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-16 21:05 HKT*
+*由 morning_monitor.py 自動生成　2026-12-17 09:04 HKT*
