@@ -1,6 +1,6 @@
 # OKLO — Oklo Inc
 
-> 最後更新：2026-12-16 21:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-17 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$18.23** |
-| 今日變動 | ▼ $0.18　(-0.98%) |
+| 現價 | **$18.60** |
+| 今日變動 | ▲ $0.37　(+2.03%) |
 | 持倉數量 | 40 股 |
 | 平均成本 | $30.207 |
-| 未實現盈虧 | ▼ $479　(▼39.7%) |
+| 未實現盈虧 | ▼ $464　(▼38.4%) |
 
 ---
 
@@ -20,9 +20,9 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $19.59 | — |
-| Put Wall（支撐） | $17.50 | -4.0% |
-| Call Wall（阻力） | $20.00 | +9.7% |
+| Gamma Flip | $19.04 | — |
+| Put Wall（支撐） | $17.50 | -5.9% |
+| Call Wall（阻力） | $20.00 | +7.5% |
 
 **狀態：⚠️ 負Gamma區 🔵 中間地帶**
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Prediction: 2 Nuclear Stocks That Will Be Worth More Than Oklo 5 Years From Now](https://finnhub.io/api/news?id=8355a49156d3ba797f30897ad4de71e15808301535891e4b855f0033474010b7)**  
-*Yahoo · 16h前*  
-Oklo gets the headlines, but BWX Technologies and Cameco already supply the nuclear industry with fuel, reactor parts, and related services.
+- **[Oklo Is Down 74% This Year, and Rothschild Now Rates It a Sell With a $12 Target. What Will It Take to Get OKLO Stock Back to $23?](https://finnhub.io/api/news?id=71edaa967a0ce43182e48d81513c16e8ec415cd6b7481a1a5e6db8fc530b3e97)**  
+*Yahoo · 4h前*  
+A Wall Street bear says Oklo must bankroll its own reactors before selling a single watt, and shareholders carry the bill. Three milestones in Idaho and Ohio co…
 
-- **[NuScale Falls 2% as Rothschild Launches Nuclear Coverage With a Sell Rating](https://finnhub.io/api/news?id=90029f15f6024d8335bf53246e8060771b48890db1df93cf79f12023f968e0d2)**  
-*Yahoo · 17h前*  
-Key TakeawaysNuScale Power fell 2% after Rothschild & Co Redburn initiated coverage with a Sell rating and a $1. 60 price target.
+- **[Rothschild’s Fred Hill Rates NuScale a Sell With a $1.60 Target, Even Though He Says Small Reactors ‘Could Be the Answer.’ The Stock Is Down 81% This Year](https://finnhub.io/api/news?id=cd834a79bfd60a3298e426c1d30a8832bf93f430550492db84857c9dc65eac2e)**  
+*Yahoo · 4h前*  
+One analyst thinks small modular reactors could power the future, yet he still wants nothing to do with the sector's best-known name. The reason traces back to …
 
-- **[5 AI Stocks to Buy on the Dip](https://finnhub.io/api/news?id=815c082e0355ff669d4165edc1bb6c10462a4d9de1ec9b8339cca39b85d9b214)**  
-*Yahoo · 19h前*  
-Worries about how the AI buildout is being paid for have driven a sharp selloff in technology stocks in recent weeks. Investors have questioned the durability a…
+- **[Small Nuclear Reactors Were Supposed to Solve AI’s Energy Crisis. The Numbers Aren’t Adding Up.](https://finnhub.io/api/news?id=ef76609f5a1e027121e86777fc8b18f335f5e518a00a738d0ef43f51cabc647e)**  
+*Yahoo · 4h前*  
+Wall Street crowned small reactors the answer to AI's power hunger, then the stocks collapsed. A scrapped $7 billion deal, nonbinding megawatts, and one quiet c…
 
 ---
 
@@ -48,7 +48,7 @@ Worries about how the AI buildout is being paid for have driven a sharp selloff 
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-16 | 監控 | $18.23 | — | 自動更新 |
+| 2026-12-17 | 監控 | $18.60 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ Worries about how the AI buildout is being paid for have driven a sharp selloff 
 - [TradingView](https://www.tradingview.com/chart/?symbol=OKLO)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-16 21:05 HKT*
+*由 morning_monitor.py 自動生成　2026-12-17 09:04 HKT*
