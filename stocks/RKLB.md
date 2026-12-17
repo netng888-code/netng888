@@ -1,6 +1,6 @@
 # RKLB — Rocket Lab
 
-> 最後更新：2026-12-17 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-17 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[SS&C Technologies Holdings Set to Join S&P MidCap 400; KBR and Miami International Holdings to Join S&P SmallCap 600](https://finnhub.io/api/news?id=c3e94ebba8ada7f0e454878924bcf7f75e8946e486bbc5a3739092bb2e092ac3)**  
-*Yahoo · 1h前*  
-S&P Dow Jones Indices will make the following changes to the S&P MidCap 400 and S&P SmallCap 600 effective prior to the opening of trading on Tuesday, December …
-
-- **[Stock Market Today, Dec. 16: Rocket Lab Falls After FCC Clears Iridium Acquisition Amid Financing Questions](https://finnhub.io/api/news?id=8aecc4299e63da7429dd52ee3214d2cabba2669fcb7b7dd8295dfd2c86367800)**  
+- **[Wall Street Extends Tech Rally As All Three Index Futures Advance — MU, BB, RKLB, WULF Stocks In Focus](https://finnhub.io/api/news?id=673618cbe7cbe7889ff505597627437dff70377284c47f2418e18f1cf1294570)**  
 *Yahoo · 2h前*  
-Heavy trading accompanied the drop in the space launch company's shares as its pending satellite deal drew scrutiny, today, Dec. 16, 2026.
+Oil prices extended their rally on Thursday as fresh attacks on Middle East tankers heightened concerns over potential disruptions to global crude supplies.
 
-- **[Rocket Lab (RKLB) Lands A 160 Satellite Bus Order, Is The Stock Fully Valued?](https://finnhub.io/api/news?id=7b3a839548dbf2995541695ca4743224bb5ee2191c29ca8bb35dc8edf0dd33ca)**  
-*Yahoo · 2h前*  
-Rocket Lab (RKLB) just landed a US$591 million order from Viasat’s Equatys venture for 160 “Flatellite” satellite buses, a first commercial constellation win th…
+- **[Should You Buy Rocket Lab Stock Now That Its Iridium Deal Has Cleared Its Last Regulatory Hurdle?](https://finnhub.io/api/news?id=ea27d97fadd8ca0d72f7e7fc63eadeee465a89d6900443fc6247dacff0055425)**  
+*Yahoo · 6h前*  
+The space company's satellite deal is set to close about six months early, and its shares fell anyway.
+
+- **[‘All Good’: Retail Investors Shrug Off RKLB Drop, See Recurring Revenue Upside As Rocket Lab-Iridium Deal Nears Close](https://finnhub.io/api/news?id=16f9b33b73721f5bebe58f2101d14eb5cd435d6412f370466f720dba9cc6d106)**  
+*Yahoo · 12h前*  
+Rocket Lab’s planned acquisition of Iridium is expected to close on or about December 17.
 
 ---
 
@@ -59,4 +59,4 @@ Rocket Lab (RKLB) just landed a US$591 million order from Viasat’s Equatys ven
 - [TradingView](https://www.tradingview.com/chart/?symbol=RKLB)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-17 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-17 21:04 HKT*
