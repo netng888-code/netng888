@@ -1,6 +1,6 @@
 # NOK — 諾基亞
 
-> 最後更新：2026-12-16 21:05 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-17 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$7.45** |
-| 今日變動 | ▼ $0.04　(-0.53%) |
+| 現價 | **$7.69** |
+| 今日變動 | ▲ $0.24　(+3.22%) |
 | 持倉數量 | 200 股 |
 | 平均成本 | $12.490 |
-| 未實現盈虧 | ▼ $1,008　(▼40.4%) |
+| 未實現盈虧 | ▼ $960　(▼38.4%) |
 
 ---
 
@@ -20,27 +20,27 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $7.57 | — |
-| Put Wall（支撐） | $7.00 | -6.0% |
-| Call Wall（阻力） | $8.00 | +7.4% |
+| Gamma Flip | $7.64 | — |
+| Put Wall（支撐） | $7.00 | -9.0% |
+| Call Wall（阻力） | $8.00 | +4.0% |
 
-**狀態：⚠️ 負Gamma區 🔵 中間地帶**
+**狀態：✅ 正Gamma區 🔵 中間地帶**
 
 ---
 
 ## 📰 最新新聞
 
-- **[Nokia stock analysis: fairly valued after a 50% six-month slide](https://finnhub.io/api/news?id=c01cdece73fdb8658483378db467674575a76a024e6f57642e53d55ca08d2718)**  
-*Yahoo · 16h前*  
-Investing.com -- Nokia Corp ADR (NOK) is a +20.8% one-year winner that has lost about half its value in six months. Q3 and Q2 EPS beats of +45.7% and +33.3% sti…
+- **[How Investors Are Reacting To Nokia (HLSE:NOKIA) BT Network Deal გაფ](https://finnhub.io/api/news?id=654012c0426e8edc108e59a2cf1d6dbb353a7137dd36201aebdc1b27956c0519)**  
+*Yahoo · 3h前*  
+BT Group plc recently expanded its long-running partnership with Nokia Oyj, agreeing to deploy Nokia IP routing and optical gear across BT’s UK IP Core and exte…
 
-- **[Global Sports Technology Market Report 2026-2034: Size, Share, Growth, Trends, and Competitive Analysis Featuring Nokia, AT&T, T Mobile USA, CommScope, Verizon, Vodafone Group and Other Key Players](https://finnhub.io/api/news?id=cf8043c2a5bd7038df352308e9c2ec66b74442b8c0d6074d0040777f198e9168)**  
-*Yahoo · 21h前*  
-Dublin, Dec. 15, 2026 (GLOBE NEWSWIRE) -- "Sports Technology Market Report by Component, Technology, Sports, Application, End User and Countries and Companies A…
+- **[RAN Intelligent Controller Application Ecosystem Market Forecast to Grow from $1.02 Billion (2026) to $9.12 Billion by 2031, Profiling Ericsson, Nokia, Samsung Electronics & 16 Other Key Players](https://finnhub.io/api/news?id=10a4db5c324250dcdd1a7c7353b4f3d6ac72c45e30e7f1b56bd4469d68ee67eb)**  
+*Yahoo · 4h前*  
+Open RAN standards, AI-driven automation and brownfield 5G upgrades are lifting RIC investment, with platforms holding 64.26% of 2025 revenue and Asia-Pacific l…
 
-- **[Nokia Is Down 57% From Its June High. Jim Cramer Calls It “a Buy Right Here.” Is He Right?](https://finnhub.io/api/news?id=f4eedaa19e6edcb17d9764e0a0f7863ea6c06c21d79acfa0be83b93e6f93b95f)**  
-*Yahoo · 1d前*  
-Key TakeawaysNokia shares are down 57% from their June 3 high as the AI trade unwound and pulled Nvidia down over the same stretch. A cut to Nokia’s free cash f…
+- **[Ciena Soars 12% as Susquehanna Starts Coverage, Calls It One of AI’s “Major Beneficiaries”](https://finnhub.io/api/news?id=33f63dc418e041a2ab49c04e0a4bf1049c6ebe625e6be36ee6205bec47208a1c)**  
+*Yahoo · 5h前*  
+Key TakeawaysCiena shares jumped 12% after Susquehanna initiated coverage at Positive with a $350 price target. The Dec.
 
 ---
 
@@ -48,7 +48,7 @@ Key TakeawaysNokia shares are down 57% from their June 3 high as the AI trade un
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-16 | 監控 | $7.45 | — | 自動更新 |
+| 2026-12-17 | 監控 | $7.69 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ Key TakeawaysNokia shares are down 57% from their June 3 high as the AI trade un
 - [TradingView](https://www.tradingview.com/chart/?symbol=NOK)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-16 21:05 HKT*
+*由 morning_monitor.py 自動生成　2026-12-17 09:04 HKT*
