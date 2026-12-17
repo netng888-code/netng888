@@ -1,6 +1,6 @@
 # META — Meta Platforms
 
-> 最後更新：2026-12-17 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-17 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Meta Reportedly Plans To Set Monthly AI Limits To Curb Compute Costs](https://finnhub.io/api/news?id=0ebdabc86e96000b911a8867eced5bfbcb76a767845289562da80307a7fc6678)**  
+- **[Apple stock could be in serious trouble in 2027 as these risks loom](https://finnhub.io/api/news?id=2fa5815b34425bcf96ad3c5404c0f878714f7f5e29efe9ce7a82c8258a100e4e)**  
 *Yahoo · 1h前*  
-Meta plans to enforce role-based monthly AI token allowances for full-time workers starting in January to control internal spending after surging usage, The Inf…
+Apple is not a perfect stock, despite current views to the contrary.
 
-- **[Cathie Wood Just Sold $8 Million of Meta. I’d Hold, but Its Spending Plan Is the Risk](https://finnhub.io/api/news?id=b664395af49e1154263fb426c705f7b8232cb862467c8d99bf56146eadecb4d0)**  
+- **[Meta Makes Bold AI Move Beyond Its Advertising Empire](https://finnhub.io/api/news?id=41d1a2375c76721ec2c2f161c69c85dba701419e394522fc8f61f9e5f121b77a)**  
 *Yahoo · 1h前*  
-Key TakeawaysCathie Wood’s ARK Invest sold 11,984 Meta shares from the ARK Innovation ETF on Dec. 15.
+Mark Zuckerberg's expensive AI gamble faces another financial test.
 
-- **[This Wall Street Analyst's Top 3 Picks for 2027 Are Too Good to Ignore. I'd Be Buying All 3 of These AI Stock Right Now](https://finnhub.io/api/news?id=77e5f42567f7ae81f0e33f50f13cd2371dc407e741732652917f10cc3586359c)**  
+- **[NVDA Halts China Shipments: How Much Revenue At Risk?](https://finnhub.io/api/news?id=9796cf1838cc6c4e57b73e7371318a373f85a93fe4b445363e27b6b9e5c6f144)**  
 *Yahoo · 1h前*  
-J.P. Morgan named Alphabet, Amazon, and Meta Platforms as its top internet stock picks for 2027.
+Nvidia (NVDA) has told Chinese customers it is suspending shipments of the L20, RTX Pro 5000 and RTX Pro 6000D, and has canceled small December deliveries of th…
 
 ---
 
@@ -59,4 +59,4 @@ J.P. Morgan named Alphabet, Amazon, and Meta Platforms as its top internet stock
 - [TradingView](https://www.tradingview.com/chart/?symbol=META)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-17 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-17 21:04 HKT*
