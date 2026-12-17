@@ -1,6 +1,6 @@
 # PLTR — Palantir
 
-> 最後更新：2026-12-17 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-17 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Why Palantir Technologies (PLTR) Is Back In The Spotlight](https://finnhub.io/api/news?id=e2923865678bcb2698674137addabddf50d3c6bed6c6eee14a48eada12b48367)**  
-*Yahoo · 3h前*  
-Interest in Palantir Technologies (PLTR) has picked up after a flurry of partnerships that push its enterprise AI tools deeper into real world use, from custome…
+- **[Why Is UBS Bullish on SpaceX Stock After a 35% Drop?](https://finnhub.io/api/news?id=0422566f343da5c7bce3ab3eed924a86d2cae4323b631068edc3f7d78c1d1f9f)**  
+*Yahoo · 1h前*  
+UBS has named SpaceX stock a top pick for 2027 with a $230 target, while the Nasdaq gave back its 2026 gains.
 
-- **[Data Partnership Expansion Could Be A Big Moment For Palantir (PLTR)](https://finnhub.io/api/news?id=c37a891ca008e61595d0c8d505ea83cf22870923da12021e549f2661196130fb)**  
+- **[PLTR Stock Rises Overnight: Alex Karp Says Products Of Companies Copying Palantir’s Sovereign AI ‘Will Not Work’](https://finnhub.io/api/news?id=fe84f3059037513365a000cd8ab82681d9e23b95333a7d970bf5b13be3f342c9)**  
 *Yahoo · 4h前*  
-Zeta Global recently announced an expanded partnership with Palantir Technologies that integrates Tealium’s first-party customer data into Foundry and supports …
+Palantir CEO said CEO Alex Karp said sovereign AI is gaining wider acceptance, with rivals copying its model.
 
-- **[Cathie Wood Has Sold Palantir 4 Times in 3 Weeks. I Wouldn’t Follow Her Out](https://finnhub.io/api/news?id=cff7074bc6fb34bd3ad6168e5f7eed69a7fb9ecf9ffebf416cbd54a6e07072ec)**  
-*Yahoo · 8h前*  
-Key TakeawaysCathie Wood’s ARK Invest sold 50,600 Palantir shares from its ARKQ ETF on Dec. 15, worth about $9 million at that day’s close.
+- **[Michael Burry Calls PLTR A ‘Bubble Stock With A Cult Following’ — Eyes The ‘Other Side’ Of Cathie Wood’s NVDA Sale](https://finnhub.io/api/news?id=14d509b6c00ec5efcc60c92394c51421dcf29a91f2138830c77ae8362455e29b)**  
+*Yahoo · 9h前*  
+Burry declined to disclose details of his options trade, citing low liquidity and the possibility of buying more.
 
 ---
 
@@ -59,4 +59,4 @@ Key TakeawaysCathie Wood’s ARK Invest sold 50,600 Palantir shares from its ARK
 - [TradingView](https://www.tradingview.com/chart/?symbol=PLTR)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-17 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-17 21:04 HKT*
