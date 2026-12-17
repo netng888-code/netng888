@@ -1,6 +1,6 @@
 # ISRG — 直覺外科公司
 
-> 最後更新：2026-12-17 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-17 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,16 @@
 
 ## 📰 最新新聞
 
+- **[Intuitive Surgical: The Multiple Took The Hit But Not The Business](https://finnhub.io/api/news?id=1e39e43a93913fe6ca7ac2848c905e2aab296d0d9052c3784588f0cdbe4a1b0d)**  
+*SeekingAlpha · 13h前*
+
 - **[Hims & Hers Health vs. Intuitive Surgical: Here's the Stock I'd Favor for 2027 and Beyond](https://finnhub.io/api/news?id=5e2fb7532426e3c9f5484790400388ed1208053a90c1af366d8de2006e75067b)**  
-*Yahoo · 4h前*  
+*Yahoo · 16h前*  
 Both companies are in the health space, but one stands out over the other.
 
 - **[Johnson & Johnson Is Up 21% in a Year. Morgan Stanley Sees Another 21%](https://finnhub.io/api/news?id=951fdbe0c8ab54e9dd8d44241f399680b7b01e7f4f2e46a020314da2ed877286)**  
-*Yahoo · 5h前*  
+*Yahoo · 17h前*  
 Key TakeawaysMorgan Stanley raised its Johnson & Johnson price target to $310 from $292 on Dec. 15 and kept its Overweight rating.
-
-- **[INSP Stock Gains 39.8% in 6 Months: What's Behind the Momentum?](https://finnhub.io/api/news?id=b4b0e6c7a80d1f56462de20f367730e7119590e5c4145609ef57514bdfca4e8b)**  
-*Yahoo · 10h前*  
-Inspire Medical stock rallies 39.8% in six months as clinical data and growth investments lift recovery hopes, but reimbursement hurdles temper the outlook.
 
 ---
 
@@ -59,4 +58,4 @@ Inspire Medical stock rallies 39.8% in six months as clinical data and growth in
 - [TradingView](https://www.tradingview.com/chart/?symbol=ISRG)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-17 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-17 21:04 HKT*
