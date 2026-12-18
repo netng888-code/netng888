@@ -1,6 +1,6 @@
 # OKLO — Oklo Inc
 
-> 最後更新：2026-12-18 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-18 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Oklo And Lightbridge Expand MOU To Explore Opportunities Across Nuclear Fuel Supply, Recycling, And Isotope Production](https://finnhub.io/api/news?id=cdd59c078ebe0f745c6f8e0f870d90340974b48e1739bf771493b9a27b9615a0)**  
-*Benzinga · 16h前*  
-The expanded collaboration identifies a potential customer from Oklo’s planned fuel recycling and deconversion businesses and focuses on three primary areas:Ura…
+- **[OKLO Stock Clocks Best Day In More Than A Month On Expanded Collaboration With Lightbridge: Retail Flags ‘Bull Trap’ Concerns](https://finnhub.io/api/news?id=0938499cf14f6411add84f9b5556e3b24d9229d0dabad52797a97b7468478be3)**  
+*Yahoo · 5h前*  
+Oklo said on Thursday that it had advanced its Memorandum of Understanding with nuclear fuel technology company Lightbridge to explore opportunities across nucl…
 
-- **[Oklo Is Down 74% This Year, and Rothschild Now Rates It a Sell With a $12 Target. What Will It Take to Get OKLO Stock Back to $23?](https://finnhub.io/api/news?id=71edaa967a0ce43182e48d81513c16e8ec415cd6b7481a1a5e6db8fc530b3e97)**  
-*Yahoo · 1d前*  
-A Wall Street bear says Oklo must bankroll its own reactors before selling a single watt, and shareholders carry the bill. Three milestones in Idaho and Ohio co…
+- **[Oklo (OKLO) Stock Fair Value Falls As Analysts Rework Growth And Execution Risk](https://finnhub.io/api/news?id=042fa1a8eced8188e454790a1b8c66263e106fdd809cf9a25ee6cb5daa681a75)**  
+*Yahoo · 8h前*  
+Oklo’s updated fair value estimate has been reset from US$55.43 to US$46.78, which points to a more cautious central view of the stock’s potential. Analysts are…
 
-- **[Rothschild’s Fred Hill Rates NuScale a Sell With a $1.60 Target, Even Though He Says Small Reactors ‘Could Be the Answer.’ The Stock Is Down 81% This Year](https://finnhub.io/api/news?id=cd834a79bfd60a3298e426c1d30a8832bf93f430550492db84857c9dc65eac2e)**  
-*Yahoo · 1d前*  
-One analyst thinks small modular reactors could power the future, yet he still wants nothing to do with the sector's best-known name. The reason traces back to …
+- **[Sector Update: Energy Stocks Gain Late Afternoon](https://finnhub.io/api/news?id=9a6fa46bdbe283fcd693c7d342156ec0184b2887e473d8ea57a6288be529c0a8)**  
+*Yahoo · 16h前*  
+Energy stocks were higher late Thursday afternoon, with the NYSE Energy Sector Index rising 2.7% and
 
 ---
 
@@ -59,4 +59,4 @@ One analyst thinks small modular reactors could power the future, yet he still w
 - [TradingView](https://www.tradingview.com/chart/?symbol=OKLO)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-18 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-18 21:04 HKT*
