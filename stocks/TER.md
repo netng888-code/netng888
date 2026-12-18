@@ -1,6 +1,6 @@
 # TER — 泰瑞達
 
-> 最後更新：2026-12-18 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-18 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -31,15 +31,15 @@
 ## 📰 最新新聞
 
 - **[Teradyne (TER) Shares Just Jumped, So What Is Driving Attention Now?](https://finnhub.io/api/news?id=48d68bd669d3de218687071c301878ab2c047579e50f54ec064c5ccb1a822312)**  
-*Yahoo · 2h前*  
+*Yahoo · 14h前*  
 Teradyne (TER) has just been lifted to a Zacks Rank #1 Strong Buy after analysts raised their earnings estimates, drawing fresh attention to how the automated t…
 
 - **[Teradyne Stocks Rise 6.17% as AI Chip-Test Demand Rides the Semiconductor Rebound](https://finnhub.io/api/news?id=ba8d0c785e9e7a6b8e8f8dd1d5e16a4181339ce6dd65d07ddf3d60c0b4e9bbc1)**  
-*Yahoo · 7h前*  
+*Yahoo · 19h前*  
 The test-equipment maker climbs with chip shares as Asian peer Advantest jumps and new U.S. fabs lift equipment demand.
 
 - **[Musk: “The Only Solution to Not Going Bankrupt Is Superintelligence Robots.” Tesla’s Optimus Has to Deliver](https://finnhub.io/api/news?id=e6ffcb024780c3c4effd2477f1b90d731ff9572a448954d1197be0afb371c62c)**  
-*Yahoo · 8h前*  
+*Yahoo · 20h前*  
 Key TakeawaysElon Musk said “the only solution to not going bankrupt is superintelligence robots,” putting Tesla’s Optimus at the center of his warnings about A…
 
 ---
@@ -59,4 +59,4 @@ Key TakeawaysElon Musk said “the only solution to not going bankrupt is superi
 - [TradingView](https://www.tradingview.com/chart/?symbol=TER)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-18 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-18 21:04 HKT*
