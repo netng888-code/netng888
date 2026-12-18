@@ -1,6 +1,6 @@
 # LEU — Centrus Energy
 
-> 最後更新：2026-12-18 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-18 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -31,7 +31,7 @@
 ## 📰 最新新聞
 
 - **[3 Nuclear Power Stocks to Watch in 2027 as AI Drives Energy Demand](https://finnhub.io/api/news?id=1994b95497a18f0edf12df6a5a3793b0dad826f5b159cf6ffed859ecc3e26436)**  
-*Yahoo · 11h前*  
+*Yahoo · 23h前*  
 CEG, CCJ and OKLO offer different ways to tap nuclear power demand as AI expands, from existing plants and uranium supply to advanced reactors.
 
 - **[Oklo Is Down 74% This Year, and Rothschild Now Rates It a Sell With a $12 Target. What Will It Take to Get OKLO Stock Back to $23?](https://finnhub.io/api/news?id=71edaa967a0ce43182e48d81513c16e8ec415cd6b7481a1a5e6db8fc530b3e97)**  
@@ -59,4 +59,4 @@ One analyst thinks small modular reactors could power the future, yet he still w
 - [TradingView](https://www.tradingview.com/chart/?symbol=LEU)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-18 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-18 21:04 HKT*
