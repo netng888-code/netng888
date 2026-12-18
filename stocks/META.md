@@ -1,6 +1,6 @@
 # META — Meta Platforms
 
-> 最後更新：2026-12-18 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-18 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Opinion: Nvidia Has “the Best Chip in the World” at 9.6x Forward Earnings, per David Katz. Time to Buy?](https://finnhub.io/api/news?id=6f5cd4fadf8e433b66bcf0f82435d760272548df38dfe552ecedd3dfe8fffde2)**  
+- **[AI Bubble Or Boom? Why The Answer May Lie In Token Economics.](https://finnhub.io/api/news?id=28aa0a96330fad56676f6d2fac407352d147302b5fbd240fad84f37f07b1a86e)**  
+*Yahoo · 0h前*  
+Enterprise adoption of artificial intelligence is crucial to AI stocks. But companies are grappling with higher bills even as token prices fall.
+
+- **[States Sue To Stop AI Training. Nvidia Could Pay](https://finnhub.io/api/news?id=89e7e02e788b79d4f943685b519c91c918e8b722bc00a403fe9160baf8a43936)**  
 *Yahoo · 1h前*  
-Key TakeawaysNvidia closed at its lowest level since May 2025 on Dec. 14, erasing the rally after Jensen Huang’s return as CEO.
+Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.
 
-- **[Return on Invested Capital “Moves to the Forefront” in 2027, per Eric Sheridan. Meta and Microsoft Have to Show It](https://finnhub.io/api/news?id=b0c777c6b28b4845f837fa874c36db8fb06cc421bf8b69290ea6e20ddb56fe5b)**  
-*Yahoo · 2h前*  
-Key TakeawaysGoldman Sachs’ Eric Sheridan expects investors to judge the hyperscalers on the returns from their AI spending in 2027. Microsoft looks better plac…
-
-- **[FTC, DOJ tighten antitrust oversight on reverse acquihire transactions](https://finnhub.io/api/news?id=c60279d3fd77e92d2d386b18a82e464c727fd111be7b3b4f5ac8d44d2491f229)**  
-*Yahoo · 2h前*  
-Investing.com -- The Federal Trade Commission and the U.S. Department of Justice issued a joint policy statement on Thursday requiring companies to submit certa…
+- **[Market Chatter: Meta Platforms Loses UK Legal Challenge Over Ofcom Fees and Potential Fines](https://finnhub.io/api/news?id=ba1dbcac0bda0e8d0839f7ca014bc1fdddf72cff5b3f7d639175e4a8ee9a93b5)**  
+*Yahoo · 1h前*  
+Meta Platforms (META) has lost a legal challenge against the UK's Ofcom over its calculation of regu
 
 ---
 
@@ -59,4 +59,4 @@ Investing.com -- The Federal Trade Commission and the U.S. Department of Justice
 - [TradingView](https://www.tradingview.com/chart/?symbol=META)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-18 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-18 21:04 HKT*
