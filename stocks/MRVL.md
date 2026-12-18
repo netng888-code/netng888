@@ -1,6 +1,6 @@
 # MRVL — 邁威爾科技
 
-> 最後更新：2026-12-17 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-18 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$159.15** |
-| 今日變動 | ▲ $9.99　(+6.70%) |
+| 現價 | **$176.69** |
+| 今日變動 | ▲ $17.54　(+11.02%) |
 | 持倉數量 | 10 股 |
 | 平均成本 | $224.462 |
-| 未實現盈虧 | ▼ $653　(▼29.1%) |
+| 未實現盈虧 | ▼ $478　(▼21.3%) |
 
 ---
 
@@ -20,27 +20,27 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $162.78 | — |
-| Put Wall（支撐） | $150.00 | -5.7% |
-| Call Wall（阻力） | $160.00 | +0.5% |
+| Gamma Flip | $159.10 | — |
+| Put Wall（支撐） | $170.00 | -3.8% |
+| Call Wall（阻力） | $180.00 | +1.9% |
 
-**狀態：⚠️ 負Gamma區 🔴 逼近Call牆**
+**狀態：✅ 正Gamma區 🟡 接近Call牆**
 
 ---
 
 ## 📰 最新新聞
 
-- **[Astera Labs Is Down 57% From Its High. RBC’s $400 Target Says the Selloff Went Too Far](https://finnhub.io/api/news?id=aab5c3a53aa0c3cfa61187b0b06e8d6d0b6a0c33ef1f5ea9bd59611deffcd5e1)**  
-*Yahoo · 10h前*  
-Key TakeawaysRBC Capital reiterated its Outperform rating and $400 target on Astera Labs on Dec. 16, a day the stock rose 10.
+- **[Marvell Technology (MRVL) Stock Sees Fair Value Cut As Analysts Reset Sector Multiples](https://finnhub.io/api/news?id=d0c6899afcc8bf0ed3e668f340e97998eb2fab0ee5dbca6c98fc07886db9f9bf)**  
+*Yahoo · 1h前*  
+The latest model work on Marvell Technology includes a lower fair value estimate, moving from $285.94 to $254.86, which helps explain why some analysts are reth…
 
-- **[Memory Card Launch Could Change The Case For Penguin Solutions Stock](https://finnhub.io/api/news?id=4554debf9d85d2a0cbd8462426f0853ed7151c831b76b9de47049e2d4a1e4025)**  
-*Yahoo · 13h前*  
-Penguin Solutions launched the SMART CXL-8F2W-D4 memory add in card, which uses DDR4 and a Marvell CXL controller to expand system capacity for AI data centers,…
+- **[Nvidia Stock Rally Puts These 3 AI Chip Shares Back On The Radar](https://finnhub.io/api/news?id=bcc60957081ae420fcdde88bde200a2dc1afe2e7b86a6a8804f1cf82f260aadc)**  
+*Yahoo · 1h前*  
+A violent snapback in tech and AI stocks, led by a near 4% jump in the Nasdaq and double digit gains in Nvidia after Anthropic’s reported plan to buy US$17b of …
 
-- **[Lumentum Soars 8% With Marvell as China Says Trump Is “Willing to Export More Chips”](https://finnhub.io/api/news?id=be8389d4f878486957e859be304bc87c473382a94e816cceb2be2416497c2148)**  
-*Yahoo · 14h前*  
-Key TakeawaysLumentum shares rose 8% today as chip stocks rallied on China’s account that President Trump is willing to export more chips there. Lumentum now mo…
+- **[S&P 500 After-Hours Losers: Micron, SanDisk and Dell Decline](https://finnhub.io/api/news?id=e366e69bfb1ab5ac8b61a3e21aac84d0439e41e53a16edf91458acf83bbc9ba1)**  
+*ChartMill · 2h前*  
+S&P 500 after-hours losers include Micron, SanDisk, Dell, Seagate, Reddit, Western Digital, AMD, Lumentum, Marvell and Coherent, with chip and storage names amo…
 
 ---
 
@@ -48,7 +48,7 @@ Key TakeawaysLumentum shares rose 8% today as chip stocks rallied on China’s a
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-17 | 監控 | $159.15 | — | 自動更新 |
+| 2026-12-18 | 監控 | $176.69 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ Key TakeawaysLumentum shares rose 8% today as chip stocks rallied on China’s a
 - [TradingView](https://www.tradingview.com/chart/?symbol=MRVL)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-17 21:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-18 09:04 HKT*
