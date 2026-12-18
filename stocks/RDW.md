@@ -1,6 +1,6 @@
 # RDW — Redwire
 
-> 最後更新：2026-12-17 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-18 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$5.59** |
-| 今日變動 | ▼ $0.24　(-4.12%) |
+| 現價 | **$6.11** |
+| 今日變動 | ▲ $0.52　(+9.30%) |
 | 持倉數量 | 40 股 |
 | 平均成本 | $15.693 |
-| 未實現盈虧 | ▼ $404　(▼64.4%) |
+| 未實現盈虧 | ▼ $383　(▼61.1%) |
 
 ---
 
@@ -20,9 +20,9 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $7.07 | — |
-| Put Wall（支撐） | $5.50 | -1.6% |
-| Call Wall（阻力） | $8.00 | +43.1% |
+| Gamma Flip | $7.02 | — |
+| Put Wall（支撐） | $6.00 | -1.8% |
+| Call Wall（阻力） | $8.00 | +30.9% |
 
 **狀態：⚠️ 負Gamma區 🔵 中間地帶**
 
@@ -30,17 +30,16 @@
 
 ## 📰 最新新聞
 
+- **[Jim Cramer: This Industrial Stock Does Not Look Good, Hormel Missed Quarter ‘Pretty Badly’](https://finnhub.io/api/news?id=7e1b211cbfbdb32bfba7ef96c824ef2bc5512b978e5e53f314eb63e07642bfea)**  
+*Benzinga · 15h前*  
+Cramer criticized Hormel’s weak quarter, praised profitable GigaCloud, and dismissed money-losing Redwire as unattractive.
+
+- **[Redwire: The Record Backlog Still Has To Turn Into Cash](https://finnhub.io/api/news?id=339272f04827d71bb879311b3e2c9ba2b97cd49fca933baabe5ec60a794ed8a8)**  
+*SeekingAlpha · 16h前*
+
 - **[Can RDW's EnduroSat Partnership Expand Its European Space Business?](https://finnhub.io/api/news?id=58283fff77c8c09c92dceb0ddfdf85877d22b175b916792fd8e876baf6b950d2)**  
-*Yahoo · 23h前*  
-Redwire's EnduroSat collaboration is likely to broaden its access to European defense, government and commercial space programs.
-
-- **[Redwire (RDW) Stock Fair Value Edges Lower As Analysts Split On Execution And Growth](https://finnhub.io/api/news?id=63acff22a50d4a0207e2dfdf34462092d23db2e8f5f2e66f107f87189724ebe4)**  
 *Yahoo · 1d前*  
-Redwire’s analyst fair value has shifted to US$11.42 from US$12.33, signaling a modest reset in where models place the stock over the longer term. Recent Street…
-
-- **[Redwire Lost 18% in a Month. Roth Sees 137% Upside From Here](https://finnhub.io/api/news?id=65c8606e2560cef8276894f167b5d4c478e4068135bb996f647f90db88448a62)**  
-*Yahoo · 2d前*  
-Key TakeawaysRedwire stock fell 18% in the past month, mostly in November’s AI-led sell-off, which also hit AST SpaceMobile and Rocket Lab. Redwire’s own news o…
+Redwire's EnduroSat collaboration is likely to broaden its access to European defense, government and commercial space programs.
 
 ---
 
@@ -48,7 +47,7 @@ Key TakeawaysRedwire stock fell 18% in the past month, mostly in November’s AI
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-17 | 監控 | $5.59 | — | 自動更新 |
+| 2026-12-18 | 監控 | $6.11 | — | 自動更新 |
 
 ---
 
@@ -59,4 +58,4 @@ Key TakeawaysRedwire stock fell 18% in the past month, mostly in November’s AI
 - [TradingView](https://www.tradingview.com/chart/?symbol=RDW)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-17 21:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-18 09:04 HKT*
