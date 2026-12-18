@@ -1,6 +1,6 @@
 # PLTR — Palantir
 
-> 最後更新：2026-12-18 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-18 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[63-Year-Olds Who Want to Retire Soon Have to Solve Their 2,600% Palantir Problem First](https://finnhub.io/api/news?id=2e465a69ac79e3c4388322f8f425809d9878832c1e92c3a6ad3f2a187b12700c)**  
-*Yahoo · 2h前*  
-A $10,000 bet turned into a fortune, and now one stock quietly steers a near-retiree's entire nest egg. Why a flat year offers no relief, and what hidden fund h…
-
-- **[Palantir Soars 6% in AI Rally as Karp Says Sovereign AI Copycats’ Products “Will Never Work”](https://finnhub.io/api/news?id=fbd5f69d8473da8f550d2dfd03574f50a5ef6965af1936a8c96f0cbbad615af4)**  
-*Yahoo · 2h前*  
-Key TakeawaysPalantir shares rose 6% today in a broad AI and chip rally that also lifted SiTime, Arm and Monolithic Power Systems. CEO Alex Karp said rivals cop…
-
-- **[Dow Jones Futures: Nasdaq, Nvidia Fly, Palantir Leads New Buys; Micron Falls Late Despite Strong Earnings](https://finnhub.io/api/news?id=95458439b594f2b39e6be3d6a52f981afb403ab366013c7f79bb7596853caed9)**  
-*Yahoo · 3h前*  
+- **[Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia Leads Nasdaq Surge](https://finnhub.io/api/news?id=3ee95c266def16708c2f4cf00074f205a99d4f8fcb2889236e6d472c94eccca2)**  
+*Yahoo · 1h前*  
 Nvidia led a huge Nasdaq rally Thursday, with Palantir leading new buys. Micron earnings beat views, but shares fell late.
+
+- **[Is Fastly (FSLY) Priced For Too Much Future Cash Flow?](https://finnhub.io/api/news?id=0bdeac31ea265d9c686a497c98ab6de5a29ec0a2422363f9698a30f8360da862)**  
+*Yahoo · 1h前*  
+Fastly has been on a powerful run in 2026, and a share price near US$19.86 puts fresh attention on a simple question for investors. Do the company’s current and…
+
+- **[Should You Sell Palantir Stock After Michael Burry's Latest Bubble Warning?](https://finnhub.io/api/news?id=a7a8f3cf4fd25a93cbce1c0bbac5c3b65e04fa96d3a52bc15982160f17c129c5)**  
+*Yahoo · 5h前*  
+The Big Short investor has put the AI software company's value at well under $50 a share.
 
 ---
 
@@ -59,4 +59,4 @@ Nvidia led a huge Nasdaq rally Thursday, with Palantir leading new buys. Micron 
 - [TradingView](https://www.tradingview.com/chart/?symbol=PLTR)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-18 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-18 21:04 HKT*
