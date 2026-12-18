@@ -1,6 +1,6 @@
 # MRVL — 邁威爾科技
 
-> 最後更新：2026-12-18 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-18 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Marvell Technology (MRVL) Stock Sees Fair Value Cut As Analysts Reset Sector Multiples](https://finnhub.io/api/news?id=d0c6899afcc8bf0ed3e668f340e97998eb2fab0ee5dbca6c98fc07886db9f9bf)**  
-*Yahoo · 1h前*  
-The latest model work on Marvell Technology includes a lower fair value estimate, moving from $285.94 to $254.86, which helps explain why some analysts are reth…
+- **[Astera Labs Just Gained 32% in a Week. Take Profits, or Buy More?](https://finnhub.io/api/news?id=0949b2e67b99eb5d06593714416ed29ee6608d87c16f0ff310376308181040d0)**  
+*Yahoo · 3h前*  
+Key TakeawaysAstera Labs stock is up 32% in the past week with no news of its own, as AI chip stocks rallied on Broadcom’s outlook and Anthropic’s reported $17 …
 
-- **[Nvidia Stock Rally Puts These 3 AI Chip Shares Back On The Radar](https://finnhub.io/api/news?id=bcc60957081ae420fcdde88bde200a2dc1afe2e7b86a6a8804f1cf82f260aadc)**  
-*Yahoo · 1h前*  
-A violent snapback in tech and AI stocks, led by a near 4% jump in the Nasdaq and double digit gains in Nvidia after Anthropic’s reported plan to buy US$17b of …
+- **[German semiconductor stocks fall after Micron’s post-earnings slump](https://finnhub.io/api/news?id=59a58f4615d94469d5659af8e2b05048cfeacfb298d3e8767ea23889cd1ced40)**  
+*Yahoo · 4h前*  
+Investing.com -- German semiconductor stocks fell in early Frankfurt trading on Friday after U.S. peer Micron Technology tumbled following its quarterly report,…
 
-- **[S&P 500 After-Hours Losers: Micron, SanDisk and Dell Decline](https://finnhub.io/api/news?id=e366e69bfb1ab5ac8b61a3e21aac84d0439e41e53a16edf91458acf83bbc9ba1)**  
-*ChartMill · 2h前*  
-S&P 500 after-hours losers include Micron, SanDisk, Dell, Seagate, Reddit, Western Digital, AMD, Lumentum, Marvell and Coherent, with chip and storage names amo…
+- **[Chip Stocks Enter Bull Market – CRDO, LSCC, COHR, MRVL Lead Year-End Rebound](https://finnhub.io/api/news?id=53ff7607811b563498cc8573045ac4ac3e6ca7f5ff1bc2e2c06dc8eaf234fc8e)**  
+*Yahoo · 7h前*  
+The PHLX Semiconductor Index (SOX) is up 21% from its recent low.
 
 ---
 
@@ -59,4 +59,4 @@ S&P 500 after-hours losers include Micron, SanDisk, Dell, Seagate, Reddit, Weste
 - [TradingView](https://www.tradingview.com/chart/?symbol=MRVL)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-18 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-18 21:04 HKT*
