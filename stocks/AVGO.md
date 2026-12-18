@@ -1,6 +1,6 @@
 # AVGO — 博通
 
-> 最後更新：2026-12-17 21:03 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-18 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$360.68** |
-| 今日變動 | ▲ $10.73　(+3.07%) |
+| 現價 | **$389.05** |
+| 今日變動 | ▲ $28.37　(+7.87%) |
 | 持倉數量 | 10 股 |
 | 平均成本 | $379.371 |
-| 未實現盈虧 | ▼ $187　(▼4.9%) |
+| 未實現盈虧 | ▲ $97　(▲2.6%) |
 
 ---
 
@@ -20,9 +20,9 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $334.74 | — |
-| Put Wall（支撐） | $350.00 | -3.0% |
-| Call Wall（阻力） | $370.00 | +2.6% |
+| Gamma Flip | $338.31 | — |
+| Put Wall（支撐） | $380.00 | -2.3% |
+| Call Wall（阻力） | $400.00 | +2.8% |
 
 **狀態：✅ 正Gamma區 🟡 接近Call牆**
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Why Wall Street can't fund AI's $1.8 trillion bill: Apollo's Reed Rayman](https://finnhub.io/api/news?id=0bba0607e0a7f3e46099a23e1411c752d5b7e51bf4a46ccfb75350cd3cd03522)**  
-*Yahoo · 1h前*  
-Apollo Global Management partner and Yahoo Chairman Reed Rayman sits down with Yahoo Finance Executive Editor Brian Sozzi to break down the money problem behind…
+- **[Stock Market Today, Dec. 17: SpaceX Rises as CEO Elon Musk Denies AI Chip Report](https://finnhub.io/api/news?id=0c74735d4133b08a4aff0aa48eac3671aa8e01b0096150163d49f5c8766d4f25)**  
+*Yahoo · 2h前*  
+Today, Dec. 17, 2026, Musk's denial of an in-house AI chip with Broadcom and a broader AI rally lifted shares.
 
-- **[Elon Musk Denies the SpaceX and Broadcom Chip Report but Broadcom Stock Is Rising Anyway](https://finnhub.io/api/news?id=56601883ddfd9ec0c3b286b4f8774e4cd6054a3453932fd82bf2295e4fa0c8c6)**  
-*Yahoo · 1h前*  
-Two words from Elon Musk were supposed to sink a Reuters scoop about a custom AI chip. Broadcom's stock kept climbing, and the real reason may have little to do…
+- **[Stock Market Today, Dec. 17: Nvidia Jumps on Renewed AI-Chip Demand Ahead of Micron Earnings](https://finnhub.io/api/news?id=ba05a57b43b76e9188e356e122a45c18cb9acf0d27743ec4ae59517ea4371236)**  
+*Yahoo · 2h前*  
+Today, Dec. 17, 2026, Nvidia's rally gathered steam as traders bet on sustained AI-chip buying amid reports of an Anthropic deal.
 
-- **[Why Is UBS Bullish on SpaceX Stock After a 35% Drop?](https://finnhub.io/api/news?id=0422566f343da5c7bce3ab3eed924a86d2cae4323b631068edc3f7d78c1d1f9f)**  
-*Yahoo · 1h前*  
-UBS has named SpaceX stock a top pick for 2027 with a $230 target, while the Nasdaq gave back its 2026 gains.
+- **[Dow Jones Futures: Nasdaq, Nvidia Fly, Palantir Leads New Buys; Micron Falls Late Despite Strong Earnings](https://finnhub.io/api/news?id=95458439b594f2b39e6be3d6a52f981afb403ab366013c7f79bb7596853caed9)**  
+*Yahoo · 3h前*  
+Nvidia led a huge Nasdaq rally Thursday, with Palantir leading new buys. Micron earnings beat views, but shares fell late.
 
 ---
 
@@ -48,7 +48,7 @@ UBS has named SpaceX stock a top pick for 2027 with a $230 target, while the Nas
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-17 | 監控 | $360.68 | — | 自動更新 |
+| 2026-12-18 | 監控 | $389.05 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ UBS has named SpaceX stock a top pick for 2027 with a $230 target, while the Nas
 - [TradingView](https://www.tradingview.com/chart/?symbol=AVGO)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-17 21:03 HKT*
+*由 morning_monitor.py 自動生成　2026-12-18 09:04 HKT*
