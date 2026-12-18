@@ -1,6 +1,6 @@
 # RKLB — Rocket Lab
 
-> 最後更新：2026-12-18 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-18 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
+- **[SPCX Outruns PL And RKLB But Can’t Catch ASTS In This Week’s Space Race — YSS Trails By A Mile](https://finnhub.io/api/news?id=f2775a05c37b94849853bc049c1352298461f46d3a172d4ad6e6fafb80200d3a)**  
+*Yahoo · 6h前*  
+Rocket Lab completed its $8 billion Iridium acquisition months ahead of schedule and secured a $591 million satellite contract.
+
 - **[Stock Market Today, Dec. 17: SpaceX Rises as CEO Elon Musk Denies AI Chip Report](https://finnhub.io/api/news?id=0c74735d4133b08a4aff0aa48eac3671aa8e01b0096150163d49f5c8766d4f25)**  
-*Yahoo · 2h前*  
+*Yahoo · 14h前*  
 Today, Dec. 17, 2026, Musk's denial of an in-house AI chip with Broadcom and a broader AI rally lifted shares.
 
 - **[Stock Market Sell-Off: 3 Space, EV, and Air Taxi Stocks Down 60% or More That I'd Buy Right Now](https://finnhub.io/api/news?id=c438b036f960f822a160ac6205f5240b835583b603aea78ba4305ae7755b148a)**  
-*Yahoo · 3h前*  
+*Yahoo · 15h前*  
 Rocket Lab, NIO, and Joby Aviation could bounce back in the near future.
-
-- **[AST SpaceMobile Surges 11% After a Public-Safety Satellite Call Milestone on FirstNet. The Stock Is Still Down 65% This Year](https://finnhub.io/api/news?id=02578c0c2200d422db66f04e4b5b1d569aff7214e410ec413a2c0c7a76dcec2f)**  
-*Yahoo · 5h前*  
-A live call just hopped from a first responder's phone onto an AST BlueBird satellite and back without a hiccup. Yet the tests still sit on AST's own network, a…
 
 ---
 
@@ -59,4 +59,4 @@ A live call just hopped from a first responder's phone onto an AST BlueBird sate
 - [TradingView](https://www.tradingview.com/chart/?symbol=RKLB)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-18 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-18 21:04 HKT*
