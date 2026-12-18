@@ -1,6 +1,6 @@
 # NVDA — 英偉達
 
-> 最後更新：2026-12-18 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-18 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Is Nvidia Stock a Bargain or a Falling Knife?](https://finnhub.io/api/news?id=cb7e276dd1f1a66ff0d0ea5c17ae33196ab3ff3166a7e62d4406040823f08f60)**  
-*Yahoo · 1h前*  
-Nvidia's sell-off has pushed its valuation to remarkably low levels despite accelerating earnings growth.
+- **[Micron, Nike, crypto-exposed stocks slip premarket; Accenture rises](https://finnhub.io/api/news?id=352a5f6c59a592117dce991c2c1ca194378600e41012d70b4c2afbab67d1fc23)**  
+*Yahoo · 0h前*  
+Investing.com - Technology stocks edged down on Friday, as renewed optimism around the artificial intelligence trade moderated following disappointing guidance …
 
-- **[Apollo Stock And The AI Financing Wave What Comes Next](https://finnhub.io/api/news?id=0850b7a6b0377cbd423c202a5cb6747846cb7702b92ebddf6457c8ece7be7f93)**  
-*Yahoo · 1h前*  
-Apollo Global Management is reshaping its leadership and deal pipeline, with Scott Kleinman moving into a Vice Chair role focused on transformation and AI strat…
+- **[This Is the AI Stock Billionaire Money Managers Want to Own in 2027 (and It's Not Nvidia or Palantir)](https://finnhub.io/api/news?id=0e5fabf68d5a099edfb2af48731e28832bd408a6e11e765b7a3e33b6075a77a0)**  
+*Yahoo · 0h前*  
+This artificial intelligence (AI) applications pioneer is a top-three holding for eight of Wall Street’s savviest billionaire investors.
 
-- **[Nvidia Stock Rally Puts These 3 AI Chip Shares Back On The Radar](https://finnhub.io/api/news?id=bcc60957081ae420fcdde88bde200a2dc1afe2e7b86a6a8804f1cf82f260aadc)**  
-*Yahoo · 1h前*  
-A violent snapback in tech and AI stocks, led by a near 4% jump in the Nasdaq and double digit gains in Nvidia after Anthropic’s reported plan to buy US$17b of …
+- **[Nvidia Wants the First $5 an Hour From Cloud Partners' GPUs](https://finnhub.io/api/news?id=afaf4c237ba631847fc64290624471ce2590cb6f950edb1f7adb2544fde15e27)**  
+*Yahoo · 0h前*  
+The chipmaker would keep ownership of servers outside the US and share rental revenue with cloud providers
 
 ---
 
@@ -59,4 +59,4 @@ A violent snapback in tech and AI stocks, led by a near 4% jump in the Nasdaq an
 - [TradingView](https://www.tradingview.com/chart/?symbol=NVDA)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-18 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-18 21:04 HKT*
