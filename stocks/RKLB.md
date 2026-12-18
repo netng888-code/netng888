@@ -1,6 +1,6 @@
 # RKLB — Rocket Lab
 
-> 最後更新：2026-12-17 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-18 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$53.79** |
-| 今日變動 | ▼ $3.23　(-5.66%) |
+| 現價 | **$56.75** |
+| 今日變動 | ▲ $2.96　(+5.50%) |
 | 持倉數量 | 10 股 |
 | 平均成本 | $76.302 |
-| 未實現盈虧 | ▼ $225　(▼29.5%) |
+| 未實現盈虧 | ▼ $196　(▼25.6%) |
 
 ---
 
@@ -20,27 +20,27 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $56.48 | — |
-| Put Wall（支撐） | $50.00 | -7.0% |
-| Call Wall（阻力） | $60.00 | +11.5% |
+| Gamma Flip | $54.86 | — |
+| Put Wall（支撐） | $55.00 | -3.1% |
+| Call Wall（阻力） | $60.00 | +5.7% |
 
-**狀態：⚠️ 負Gamma區 🔵 中間地帶**
+**狀態：✅ 正Gamma區 🔵 中間地帶**
 
 ---
 
 ## 📰 最新新聞
 
-- **[Wall Street Extends Tech Rally As All Three Index Futures Advance — MU, BB, RKLB, WULF Stocks In Focus](https://finnhub.io/api/news?id=673618cbe7cbe7889ff505597627437dff70377284c47f2418e18f1cf1294570)**  
+- **[Stock Market Today, Dec. 17: SpaceX Rises as CEO Elon Musk Denies AI Chip Report](https://finnhub.io/api/news?id=0c74735d4133b08a4aff0aa48eac3671aa8e01b0096150163d49f5c8766d4f25)**  
 *Yahoo · 2h前*  
-Oil prices extended their rally on Thursday as fresh attacks on Middle East tankers heightened concerns over potential disruptions to global crude supplies.
+Today, Dec. 17, 2026, Musk's denial of an in-house AI chip with Broadcom and a broader AI rally lifted shares.
 
-- **[Should You Buy Rocket Lab Stock Now That Its Iridium Deal Has Cleared Its Last Regulatory Hurdle?](https://finnhub.io/api/news?id=ea27d97fadd8ca0d72f7e7fc63eadeee465a89d6900443fc6247dacff0055425)**  
-*Yahoo · 6h前*  
-The space company's satellite deal is set to close about six months early, and its shares fell anyway.
+- **[Stock Market Sell-Off: 3 Space, EV, and Air Taxi Stocks Down 60% or More That I'd Buy Right Now](https://finnhub.io/api/news?id=c438b036f960f822a160ac6205f5240b835583b603aea78ba4305ae7755b148a)**  
+*Yahoo · 3h前*  
+Rocket Lab, NIO, and Joby Aviation could bounce back in the near future.
 
-- **[‘All Good’: Retail Investors Shrug Off RKLB Drop, See Recurring Revenue Upside As Rocket Lab-Iridium Deal Nears Close](https://finnhub.io/api/news?id=16f9b33b73721f5bebe58f2101d14eb5cd435d6412f370466f720dba9cc6d106)**  
-*Yahoo · 12h前*  
-Rocket Lab’s planned acquisition of Iridium is expected to close on or about December 17.
+- **[AST SpaceMobile Surges 11% After a Public-Safety Satellite Call Milestone on FirstNet. The Stock Is Still Down 65% This Year](https://finnhub.io/api/news?id=02578c0c2200d422db66f04e4b5b1d569aff7214e410ec413a2c0c7a76dcec2f)**  
+*Yahoo · 5h前*  
+A live call just hopped from a first responder's phone onto an AST BlueBird satellite and back without a hiccup. Yet the tests still sit on AST's own network, a…
 
 ---
 
@@ -48,7 +48,7 @@ Rocket Lab’s planned acquisition of Iridium is expected to close on or about D
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-17 | 監控 | $53.79 | — | 自動更新 |
+| 2026-12-18 | 監控 | $56.75 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ Rocket Lab’s planned acquisition of Iridium is expected to close on or about D
 - [TradingView](https://www.tradingview.com/chart/?symbol=RKLB)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-17 21:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-18 09:04 HKT*
