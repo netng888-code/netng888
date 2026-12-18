@@ -1,6 +1,6 @@
 # GOOGL — 谷歌-A
 
-> 最後更新：2026-12-18 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-18 21:03 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Amazon’s Mix of Enterprise, Frontier Models and Custom Chips Is “Underappreciated by the Market,” per Eric Sheridan. Time to Buy?](https://finnhub.io/api/news?id=0259131881b8bd64d48ecd54c5ac514ae5aee327b9919c9a6c656f74ce501d4d)**  
-*Yahoo · 1h前*  
-Key TakeawaysGoldman Sachs analyst Eric Sheridan said Amazon’s mix of enterprise cloud, frontier models and Trainium chips is underappreciated by the market. Am…
+- **[AI Bubble Or Boom? Why The Answer May Lie In Token Economics.](https://finnhub.io/api/news?id=28aa0a96330fad56676f6d2fac407352d147302b5fbd240fad84f37f07b1a86e)**  
+*Yahoo · 0h前*  
+Enterprise adoption of artificial intelligence is crucial to AI stocks. But companies are grappling with higher bills even as token prices fall.
 
-- **[Stock Market Today, Dec. 17: Apple Rises Amid Micron Deal as Tech Stocks Rebound](https://finnhub.io/api/news?id=44a819584803473283a524a969c3854844dc7046f7ed3f8572a97a270ff8f7ec)**  
-*Yahoo · 1h前*  
-Today, Dec. 17, 2026, Apple edged higher as the broader tech rally pulled investors toward chip and AI names, with memory giant Micron's deal in view.
+- **[Okta vs. Fortinet: One AI Gatekeeper Surged 142% While the Other Faces a Valuation Ceiling](https://finnhub.io/api/news?id=b335a79638dc1cd39cd3abc6efa0c20c4929e23d4fec240524e267936c1f7de1)**  
+*Yahoo · 0h前*  
+Both stocks have more than doubled this year, and both just beat estimates. But one company's growth leans on price hikes and pricey inventory, while the other …
 
-- **[FTC, DOJ tighten antitrust oversight on reverse acquihire transactions](https://finnhub.io/api/news?id=c60279d3fd77e92d2d386b18a82e464c727fd111be7b3b4f5ac8d44d2491f229)**  
-*Yahoo · 2h前*  
-Investing.com -- The Federal Trade Commission and the U.S. Department of Justice issued a joint policy statement on Thursday requiring companies to submit certa…
+- **[Tesla Cybercab Crash Is a Trillion-Dollar Issue](https://finnhub.io/api/news?id=7d86553b6b16cae32d88ac3c69b40e516d4dc9ff347c69c94eef4ee5021d84e4)**  
+*Yahoo · 0h前*  
+A Tesla Cybercab recently crashed into a road barrier in Austin, Texas. Investors need to be ready to evaluate those types of incidents.
 
 ---
 
@@ -59,4 +59,4 @@ Investing.com -- The Federal Trade Commission and the U.S. Department of Justice
 - [TradingView](https://www.tradingview.com/chart/?symbol=GOOGL)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-18 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-18 21:03 HKT*
