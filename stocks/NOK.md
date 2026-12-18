@@ -1,6 +1,6 @@
 # NOK — 諾基亞
 
-> 最後更新：2026-12-18 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-18 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[How Investors Are Reacting To Nokia (HLSE:NOKIA) BT Network Deal გაფ](https://finnhub.io/api/news?id=654012c0426e8edc108e59a2cf1d6dbb353a7137dd36201aebdc1b27956c0519)**  
-*Yahoo · 1d前*  
-BT Group plc recently expanded its long-running partnership with Nokia Oyj, agreeing to deploy Nokia IP routing and optical gear across BT’s UK IP Core and exte…
+- **[Symmatrics Launches SymFabric™, Bringing Quantum-Secure, AI-Resistant Keys to Carrier and Data Center Networks Without a Hardware Refresh](https://finnhub.io/api/news?id=d79492fcdb4129d6c622a4576a5fa49b1f31f052dbf8abc99b22c8b3b7f7ddbf)**  
+*Yahoo · 17h前*  
+Symmatrics, Inc., a pioneering AI-resistant and quantum-secure cybersecurity company, today announced SymFabric™, a new product line that delivers AI-resistant,…
 
-- **[RAN Intelligent Controller Application Ecosystem Market Forecast to Grow from $1.02 Billion (2026) to $9.12 Billion by 2031, Profiling Ericsson, Nokia, Samsung Electronics & 16 Other Key Players](https://finnhub.io/api/news?id=10a4db5c324250dcdd1a7c7353b4f3d6ac72c45e30e7f1b56bd4469d68ee67eb)**  
-*Yahoo · 1d前*  
-Open RAN standards, AI-driven automation and brownfield 5G upgrades are lifting RIC investment, with platforms holding 64.26% of 2025 revenue and Asia-Pacific l…
+- **[A Massive $26M Nokia Call Bet Sparks Debate Ahead of Earnings](https://finnhub.io/api/news?id=732721d1e1d116e1077f8e8b8f298ef8e85d22ecf623b7ac500191a2ba1c49e1)**  
+*Yahoo · 18h前*  
+An institution bought to open 200,000 March 2027 $7 Nokia calls, eyeing January earnings, ex-dividend volatility, and capped downside. While yesterday's unusual…
 
-- **[Ciena Soars 12% as Susquehanna Starts Coverage, Calls It One of AI’s “Major Beneficiaries”](https://finnhub.io/api/news?id=33f63dc418e041a2ab49c04e0a4bf1049c6ebe625e6be36ee6205bec47208a1c)**  
-*Yahoo · 1d前*  
-Key TakeawaysCiena shares jumped 12% after Susquehanna initiated coverage at Positive with a $350 price target. The Dec.
+- **[Can Nokia's Long-Term BT Deal Drive Growth in Its Networking Business?](https://finnhub.io/api/news?id=aaad4f46896b7b15fc1b80bbb000d799dcc69a4189d505a2061abb6e50c09777)**  
+*Yahoo · 21h前*  
+NOK deepens its BT Group partnership to boost UK network capacity and resilience as AI and cloud services fuel connectivity demand.
 
 ---
 
@@ -59,4 +59,4 @@ Key TakeawaysCiena shares jumped 12% after Susquehanna initiated coverage at Pos
 - [TradingView](https://www.tradingview.com/chart/?symbol=NOK)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-18 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-18 21:04 HKT*
