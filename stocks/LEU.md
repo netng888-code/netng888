@@ -1,6 +1,6 @@
 # LEU — Centrus Energy
 
-> 最後更新：2026-12-17 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-18 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$69.20** |
-| 今日變動 | ▼ $0.57　(-0.82%) |
+| 現價 | **$74.11** |
+| 今日變動 | ▲ $4.91　(+7.10%) |
 | 持倉數量 | 8 股 |
 | 平均成本 | $198.001 |
-| 未實現盈虧 | ▼ $1,030　(▼65.1%) |
+| 未實現盈虧 | ▼ $991　(▼62.6%) |
 
 ---
 
@@ -20,27 +20,27 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $84.18 | — |
-| Put Wall（支撐） | $65.00 | -6.1% |
-| Call Wall（阻力） | $75.00 | +8.4% |
+| Gamma Flip | $82.63 | — |
+| Put Wall（支撐） | $70.00 | -5.5% |
+| Call Wall（阻力） | $75.00 | +1.2% |
 
-**狀態：⚠️ 負Gamma區 🔵 中間地帶**
+**狀態：⚠️ 負Gamma區 🔴 逼近Call牆**
 
 ---
 
 ## 📰 最新新聞
 
+- **[3 Nuclear Power Stocks to Watch in 2027 as AI Drives Energy Demand](https://finnhub.io/api/news?id=1994b95497a18f0edf12df6a5a3793b0dad826f5b159cf6ffed859ecc3e26436)**  
+*Yahoo · 11h前*  
+CEG, CCJ and OKLO offer different ways to tap nuclear power demand as AI expands, from existing plants and uranium supply to advanced reactors.
+
 - **[Oklo Is Down 74% This Year, and Rothschild Now Rates It a Sell With a $12 Target. What Will It Take to Get OKLO Stock Back to $23?](https://finnhub.io/api/news?id=71edaa967a0ce43182e48d81513c16e8ec415cd6b7481a1a5e6db8fc530b3e97)**  
-*Yahoo · 16h前*  
+*Yahoo · 1d前*  
 A Wall Street bear says Oklo must bankroll its own reactors before selling a single watt, and shareholders carry the bill. Three milestones in Idaho and Ohio co…
 
 - **[Rothschild’s Fred Hill Rates NuScale a Sell With a $1.60 Target, Even Though He Says Small Reactors ‘Could Be the Answer.’ The Stock Is Down 81% This Year](https://finnhub.io/api/news?id=cd834a79bfd60a3298e426c1d30a8832bf93f430550492db84857c9dc65eac2e)**  
-*Yahoo · 16h前*  
+*Yahoo · 1d前*  
 One analyst thinks small modular reactors could power the future, yet he still wants nothing to do with the sector's best-known name. The reason traces back to …
-
-- **[Is Rothschild & Co Redburn Wrong About Oklo? Wall Street Still Sees $48](https://finnhub.io/api/news?id=fb7195c0d14f7d3a4a22996e42065ab305b1e66312bff3aaed557be3c13a7ef1)**  
-*Yahoo · 22h前*  
-Key TakeawaysRothschild & Co Redburn initiated coverage of Oklo on Dec. 15 with a Sell rating and a $12 target, 34% below the last close and far under the $48 c…
 
 ---
 
@@ -48,7 +48,7 @@ Key TakeawaysRothschild & Co Redburn initiated coverage of Oklo on Dec. 15 with 
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-17 | 監控 | $69.20 | — | 自動更新 |
+| 2026-12-18 | 監控 | $74.11 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ Key TakeawaysRothschild & Co Redburn initiated coverage of Oklo on Dec. 15 with 
 - [TradingView](https://www.tradingview.com/chart/?symbol=LEU)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-17 21:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-18 09:04 HKT*
