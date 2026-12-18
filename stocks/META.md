@@ -1,6 +1,6 @@
 # META — Meta Platforms
 
-> 最後更新：2026-12-17 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-18 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$677.91** |
-| 今日變動 | ▲ $20.19　(+3.07%) |
+| 現價 | **$703.80** |
+| 今日變動 | ▲ $25.89　(+3.82%) |
 | 持倉數量 | 3 股 |
 | 平均成本 | $608.323 |
-| 未實現盈虧 | ▲ $209　(▲11.4%) |
+| 未實現盈虧 | ▲ $286　(▲15.7%) |
 
 ---
 
@@ -20,27 +20,27 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $620.63 | — |
-| Put Wall（支撐） | $650.00 | -4.1% |
-| Call Wall（阻力） | $700.00 | +3.3% |
+| Gamma Flip | $624.05 | — |
+| Put Wall（支撐） | $700.00 | -0.5% |
+| Call Wall（阻力） | $750.00 | +6.6% |
 
-**狀態：✅ 正Gamma區 🔵 中間地帶**
+**狀態：✅ 正Gamma區 🟢 逼近Put牆支撐**
 
 ---
 
 ## 📰 最新新聞
 
-- **[Apple stock could be in serious trouble in 2027 as these risks loom](https://finnhub.io/api/news?id=2fa5815b34425bcf96ad3c5404c0f878714f7f5e29efe9ce7a82c8258a100e4e)**  
+- **[Opinion: Nvidia Has “the Best Chip in the World” at 9.6x Forward Earnings, per David Katz. Time to Buy?](https://finnhub.io/api/news?id=6f5cd4fadf8e433b66bcf0f82435d760272548df38dfe552ecedd3dfe8fffde2)**  
 *Yahoo · 1h前*  
-Apple is not a perfect stock, despite current views to the contrary.
+Key TakeawaysNvidia closed at its lowest level since May 2025 on Dec. 14, erasing the rally after Jensen Huang’s return as CEO.
 
-- **[Meta Makes Bold AI Move Beyond Its Advertising Empire](https://finnhub.io/api/news?id=41d1a2375c76721ec2c2f161c69c85dba701419e394522fc8f61f9e5f121b77a)**  
-*Yahoo · 1h前*  
-Mark Zuckerberg's expensive AI gamble faces another financial test.
+- **[Return on Invested Capital “Moves to the Forefront” in 2027, per Eric Sheridan. Meta and Microsoft Have to Show It](https://finnhub.io/api/news?id=b0c777c6b28b4845f837fa874c36db8fb06cc421bf8b69290ea6e20ddb56fe5b)**  
+*Yahoo · 2h前*  
+Key TakeawaysGoldman Sachs’ Eric Sheridan expects investors to judge the hyperscalers on the returns from their AI spending in 2027. Microsoft looks better plac…
 
-- **[NVDA Halts China Shipments: How Much Revenue At Risk?](https://finnhub.io/api/news?id=9796cf1838cc6c4e57b73e7371318a373f85a93fe4b445363e27b6b9e5c6f144)**  
-*Yahoo · 1h前*  
-Nvidia (NVDA) has told Chinese customers it is suspending shipments of the L20, RTX Pro 5000 and RTX Pro 6000D, and has canceled small December deliveries of th…
+- **[FTC, DOJ tighten antitrust oversight on reverse acquihire transactions](https://finnhub.io/api/news?id=c60279d3fd77e92d2d386b18a82e464c727fd111be7b3b4f5ac8d44d2491f229)**  
+*Yahoo · 2h前*  
+Investing.com -- The Federal Trade Commission and the U.S. Department of Justice issued a joint policy statement on Thursday requiring companies to submit certa…
 
 ---
 
@@ -48,7 +48,7 @@ Nvidia (NVDA) has told Chinese customers it is suspending shipments of the L20, 
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-17 | 監控 | $677.91 | — | 自動更新 |
+| 2026-12-18 | 監控 | $703.80 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ Nvidia (NVDA) has told Chinese customers it is suspending shipments of the L20, 
 - [TradingView](https://www.tradingview.com/chart/?symbol=META)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-17 21:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-18 09:04 HKT*
