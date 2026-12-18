@@ -1,6 +1,6 @@
 # RDW — Redwire
 
-> 最後更新：2026-12-18 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-18 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,16 +30,16 @@
 
 ## 📰 最新新聞
 
+- **[Redwire vs. Rocket Lab: Which Space Stock Has Better the Better Revenue Trend?](https://finnhub.io/api/news?id=8e202d9bb9ad576a010785fe7e2013ed339280d97e691728301bf8250bbbac8c)**  
+*Yahoo · 17h前*  
+Rocket Lab's revenue rose in seven sequential quarters, while Redwire's peaked in the quarter ended June 2026.
+
 - **[Jim Cramer: This Industrial Stock Does Not Look Good, Hormel Missed Quarter ‘Pretty Badly’](https://finnhub.io/api/news?id=7e1b211cbfbdb32bfba7ef96c824ef2bc5512b978e5e53f314eb63e07642bfea)**  
-*Benzinga · 15h前*  
+*Benzinga · 1d前*  
 Cramer criticized Hormel’s weak quarter, praised profitable GigaCloud, and dismissed money-losing Redwire as unattractive.
 
 - **[Redwire: The Record Backlog Still Has To Turn Into Cash](https://finnhub.io/api/news?id=339272f04827d71bb879311b3e2c9ba2b97cd49fca933baabe5ec60a794ed8a8)**  
-*SeekingAlpha · 16h前*
-
-- **[Can RDW's EnduroSat Partnership Expand Its European Space Business?](https://finnhub.io/api/news?id=58283fff77c8c09c92dceb0ddfdf85877d22b175b916792fd8e876baf6b950d2)**  
-*Yahoo · 1d前*  
-Redwire's EnduroSat collaboration is likely to broaden its access to European defense, government and commercial space programs.
+*SeekingAlpha · 1d前*
 
 ---
 
@@ -58,4 +58,4 @@ Redwire's EnduroSat collaboration is likely to broaden its access to European de
 - [TradingView](https://www.tradingview.com/chart/?symbol=RDW)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-18 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-18 21:04 HKT*
