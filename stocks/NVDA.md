@@ -1,6 +1,6 @@
 # NVDA — 英偉達
 
-> 最後更新：2026-12-17 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-18 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 項目 | 數值 |
 |------|------|
-| 現價 | **$123.28** |
-| 今日變動 | ▲ $4.06　(+3.41%) |
+| 現價 | **$137.77** |
+| 今日變動 | ▲ $14.49　(+11.75%) |
 | 持倉數量 | 30 股 |
 | 平均成本 | $176.284 |
-| 未實現盈虧 | ▼ $1,590　(▼30.1%) |
+| 未實現盈虧 | ▼ $1,155　(▼21.8%) |
 
 ---
 
@@ -20,27 +20,27 @@
 
 | 指標 | 數值 | 距離現價 |
 |------|------|---------|
-| Gamma Flip | $132.58 | — |
-| Put Wall（支撐） | $120.00 | -2.7% |
-| Call Wall（阻力） | $130.00 | +5.5% |
+| Gamma Flip | $127.00 | — |
+| Put Wall（支撐） | $130.00 | -5.6% |
+| Call Wall（阻力） | $140.00 | +1.6% |
 
-**狀態：⚠️ 負Gamma區 🔵 中間地帶**
+**狀態：✅ 正Gamma區 🟡 接近Call牆**
 
 ---
 
 ## 📰 最新新聞
 
-- **[Why Wall Street can't fund AI's $1.8 trillion bill: Apollo's Reed Rayman](https://finnhub.io/api/news?id=0bba0607e0a7f3e46099a23e1411c752d5b7e51bf4a46ccfb75350cd3cd03522)**  
+- **[Is Nvidia Stock a Bargain or a Falling Knife?](https://finnhub.io/api/news?id=cb7e276dd1f1a66ff0d0ea5c17ae33196ab3ff3166a7e62d4406040823f08f60)**  
 *Yahoo · 1h前*  
-Apollo Global Management partner and Yahoo Chairman Reed Rayman sits down with Yahoo Finance Executive Editor Brian Sozzi to break down the money problem behind…
+Nvidia's sell-off has pushed its valuation to remarkably low levels despite accelerating earnings growth.
 
-- **[Lutnick hearing live updates: Commerce Secretary  to face bipartisan grilling over Nvidia chip scandal](https://finnhub.io/api/news?id=5c63782bf7ebad6dc55803dc3b8055b625b5d24ffec668c16b3ea6b9f38e8f56)**  
+- **[Apollo Stock And The AI Financing Wave What Comes Next](https://finnhub.io/api/news?id=0850b7a6b0377cbd423c202a5cb6747846cb7702b92ebddf6457c8ece7be7f93)**  
 *Yahoo · 1h前*  
-Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee.
+Apollo Global Management is reshaping its leadership and deal pipeline, with Scott Kleinman moving into a Vice Chair role focused on transformation and AI strat…
 
-- **[Elon Musk Denies the SpaceX and Broadcom Chip Report but Broadcom Stock Is Rising Anyway](https://finnhub.io/api/news?id=56601883ddfd9ec0c3b286b4f8774e4cd6054a3453932fd82bf2295e4fa0c8c6)**  
+- **[Nvidia Stock Rally Puts These 3 AI Chip Shares Back On The Radar](https://finnhub.io/api/news?id=bcc60957081ae420fcdde88bde200a2dc1afe2e7b86a6a8804f1cf82f260aadc)**  
 *Yahoo · 1h前*  
-Two words from Elon Musk were supposed to sink a Reuters scoop about a custom AI chip. Broadcom's stock kept climbing, and the real reason may have little to do…
+A violent snapback in tech and AI stocks, led by a near 4% jump in the Nasdaq and double digit gains in Nvidia after Anthropic’s reported plan to buy US$17b of …
 
 ---
 
@@ -48,7 +48,7 @@ Two words from Elon Musk were supposed to sink a Reuters scoop about a custom AI
 
 | 日期 | 動作 | 價格 | 數量 | 備註 |
 |------|------|------|------|------|
-| 2026-12-17 | 監控 | $123.28 | — | 自動更新 |
+| 2026-12-18 | 監控 | $137.77 | — | 自動更新 |
 
 ---
 
@@ -59,4 +59,4 @@ Two words from Elon Musk were supposed to sink a Reuters scoop about a custom AI
 - [TradingView](https://www.tradingview.com/chart/?symbol=NVDA)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-17 21:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-18 09:04 HKT*
