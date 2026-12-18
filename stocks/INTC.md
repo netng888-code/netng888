@@ -1,6 +1,6 @@
 # INTC — 英特爾 Intel
 
-> 最後更新：2026-12-18 09:04 HKT　｜　數據來源：Barchart GEX + Finnhub
+> 最後更新：2026-12-18 21:04 HKT　｜　數據來源：Barchart GEX + Finnhub
 
 ---
 
@@ -30,17 +30,17 @@
 
 ## 📰 最新新聞
 
-- **[Cloudflare CEO Thomas Seifert Just Delivered Great News for Intel, AMD, and Arm](https://finnhub.io/api/news?id=dee3d51a35b5b85da6c45c9536819fbfd4745c3920503b6b04ff8315fb4d0f95)**  
-*Yahoo · 2h前*  
-CPU demand looks set to soar.
+- **[ASML Holding vs. Dell Technologies: Which AI-Driven Company Is Seeing Stronger Revenue Trends?](https://finnhub.io/api/news?id=49f4d4a46b36f7421eedd52a6e5e5cc55fe24b5c4bd11164b078a49cbe0318b0)**  
+*Yahoo · 1h前*  
+ASML Holding's revenue the past two years peaked in the quarter ended Sept. 2026, while Dell Technologies has been on a different trajectory.
 
-- **[Tech Stocks Gain Footing, Micron Earnings, Howard Lutnick's Senate Hearing](https://finnhub.io/api/news?id=ea8de354cdd52c6cf49e280acaf1e549b16bd3a5654b5c99ec19232922c03c6a)**  
-*Yahoo · 2h前*  
-Deirdre Bosa breaks down why tech stocks are moving higher as Wall Street's AI funding debate enters a new phase.  With Nvidia (NVDA) up 11% and Anthropic (ANT)…
+- **[Nvidia vs. Broadcom vs. Micron: Which Is the Best Chip Stock to Buy for 2027?](https://finnhub.io/api/news?id=9cd24e5ce83bedde76d33e12937e78babeff5b9241f0f6701613c51c69b28c03)**  
+*Yahoo · 1h前*  
+All of these chipmakers are forecasting stellar growth, for now.
 
-- **[Intel picks Bechtel for EPC role on $20B Arizona semiconductor fab project](https://finnhub.io/api/news?id=b36132726bfd1e0e8c63eedad9a4b0af351cc2f909701d416b851f439064a55e)**  
-*Yahoo · 3h前*  
-The Chandler, Arizona, project is another feather in the cap for Bechtel, which adds to a portfolio that includes fabs in Ohio and New York.
+- **[UTM vs Parallels on Apple Silicon (2026): Comparing x86 App Compatibility, Windows Setup and File Sharing by Software Experts](https://finnhub.io/api/news?id=97e778cf24602318e3141536cbe9ab93a4bf5cae826d447976680ec20c1ab7e3)**  
+*Yahoo · 2h前*  
+Apple Silicon has changed what Mac laptops and desktops can do, and how Windows software runs on these machines. M-series chips use the Arm architecture; Boot C…
 
 ---
 
@@ -59,4 +59,4 @@ The Chandler, Arizona, project is another feather in the cap for Bechtel, which 
 - [TradingView](https://www.tradingview.com/chart/?symbol=INTC)
 
 ---
-*由 morning_monitor.py 自動生成　2026-12-18 09:04 HKT*
+*由 morning_monitor.py 自動生成　2026-12-18 21:04 HKT*
