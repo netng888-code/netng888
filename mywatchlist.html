@@ -144,7 +144,7 @@
   <header>
     <div class="header-left">
       <h1>MY WATCHLIST</h1>
-      <div class="subtitle">Live Quotes · Flipcharts · Finviz + TradingView</div>
+      <div class="subtitle">Live Quotes · Flipcharts · Finnhub + TradingView</div>
     </div>
     <div class="header-right">
       <div id="clock">19:42:44</div>
@@ -163,7 +163,7 @@
 
     <div class="status-bar">
       <div class="status-pill"><div class="status-dot" id="status-dot"></div><span id="status-text">Fetching live quotes...</span></div>
-      <div class="status-pill">Source: <span style="color:var(--text);margin-left:4px">Finviz</span></div>
+      <div class="status-pill">Source: <span style="color:var(--text);margin-left:4px">Finnhub</span></div>
       <div class="status-pill">Updated: <span id="last-updated" style="color:var(--text);margin-left:4px">—</span></div>
     </div>
 
@@ -254,8 +254,8 @@
   </div><!-- /tab-flipcharts -->
 
   <footer>
-    <span>Quotes: Finviz.com &nbsp;·&nbsp; Charts: TradingView &nbsp;·&nbsp; Seed: Barchart 2026-05-24 + 5隻新增(LLY/VRTX/REGN/MRNA/BNTX) 2026-07-10 + SKHY 2026-07-18</span>
-    <span>Auto-refresh 60s</span>
+    <span>Quotes: Finnhub &nbsp;·&nbsp; Charts: TradingView &nbsp;·&nbsp; Seed: Barchart 2026-05-24 + 5隻新增(LLY/VRTX/REGN/MRNA/BNTX) 2026-07-10 + SKHY 2026-07-18</span>
+    <span>Auto-refresh：每輪完成後120s</span>
   </footer>
 
 </div><!-- /container -->
@@ -289,7 +289,7 @@ const SEED = [
   { symbol:'MRNA',  name:'Moderna Inc',             price:75.22,  change:1.42,   pct:'+1.93%', open:73.80,   high:76.50,   low:73.14,   volume:1461658,   date:'07/09' },
   { symbol:'BNTX',  name:'BioNTech SE ADR',         price:93.53,  change:-0.77,  pct:'-0.81%', open:94.10,   high:94.80,   low:93.20,   volume:900000,    date:'07/09' },
   { symbol:'SKHY',  name:'SK Hynix Inc ADR',        price:154.03, change:1.72,   pct:'+1.13%', open:152.11,  high:167.37,  low:145.57,  volume:73980000,  date:'07/17' },
-  // v2026-12-15：過往持倉（已清倉）自動納入——price＝最後一次成交價、date＝成交日（種子值，連線後price會被Finviz即時價取代；change／pct唔更新）
+  // v2026-12-15：過往持倉（已清倉）自動納入——price＝最後一次成交價、date＝成交日（種子值，連線後price／change／pct／OHLC由Finnhub取代）
   { symbol:'AA',   name:'Alcoa Corp',                                  price:37.03, change:0, pct:'0.00%', open:null, high:null, low:null, volume:null, date:'2025-02-20' },
   { symbol:'AAPL', name:'Apple Inc',                                   price:245.33, change:0, pct:'0.00%', open:null, high:null, low:null, volume:null, date:'2025-10-11' },
   { symbol:'ABSI', name:'Absci Corp',                                  price:2.7, change:0, pct:'0.00%', open:null, high:null, low:null, volume:null, date:'2026-03-02' },
@@ -432,41 +432,58 @@ document.getElementById('sort-vol-btn').addEventListener('click',()=>{sortCol='v
 document.getElementById('reset-btn').addEventListener('click',()=>{sortCol=null;sortDir=1;filterText='';document.getElementById('search-input').value='';document.querySelectorAll('thead th').forEach(t=>t.classList.remove('sort-asc','sort-desc'));renderTable();});
 document.getElementById('search-input').addEventListener('input',e=>{filterText=e.target.value.trim();renderTable();});
 
-// ─── Finviz fetch ─────────────────────────────────────────────────────────────
-let fetchRunning=false;
+// ─── Finnhub fetch ────────────────────────────────────────────────────────────
+// v2026-12-22：改用Finnhub /quote（同index.html同一條key），price／change／pct／OHLC／date一齊更新。
+// 舊版經allorigins抓Finviz網頁，只更新price，所以過往持倉永遠0.00%。
+// Finnhub /quote冇成交量，live嗰行Volume顯示「—」。免費版每分鐘60次，所以逐隻隔1.1秒。
+const FINNHUB_KEY = 'd83t8khr01qkm5c9fr50d83t8khr01qkm5c9fr5g';
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+let fetchRunning=false, nextTimer=null;
+async function fetchQuote(sym){
+  for(let attempt=0;attempt<2;attempt++){
+    try{
+      const r=await fetch(`https://finnhub.io/api/v1/quote?symbol=${sym}&token=${FINNHUB_KEY}`,{signal:AbortSignal.timeout(8000)});
+      if(r.status===429&&attempt===0){ setStatus(false,'Finnhub限流，等30秒...'); await sleep(30000); continue; }
+      if(!r.ok) return null;
+      const d=await r.json();
+      return (d&&d.c>0)?d:null;
+    }catch(e){ return null; }
+  }
+  return null;
+}
 async function loadLiveData(){
   if(fetchRunning) return;
   fetchRunning=true;
-  setStatus(false,'Fetching live quotes...');
-  for(const row of DATA){
-    try{
-      const url=`https://finviz.com/quote.ashx?t=${row.symbol}`;
-      const proxy=`https://api.allorigins.win/get?url=${encodeURIComponent(url)}`;
-      const r=await fetch(proxy,{signal:AbortSignal.timeout(10000)});
-      if(!r.ok) continue;
-      const outer=await r.json();
-      const html=outer.contents||'';
-      const pm=html.match(/class="[^"]*quote-price[^"]*"[^>]*>[\s\S]*?>([\d,]+\.?\d*)</i)
-        ||html.match(/snapshot-td2-cp[^>]*>([\d,]+\.?\d*)</)
-        ||html.match(/fs-3[^>]*>([\d,]+\.?\d*)</)
-        ||html.match(/\["LAST"\]="([\d.]+)"/);
-      if(pm){
-        const price=parseFloat(pm[1].replace(/,/g,''));
-        if(price>0){row.price=price;row.live=true;}
-      }
-    }catch(e){}
-    renderTable();
+  clearTimeout(nextTimer);
+  const failed=[];
+  let done=0;
+  for(const row of DATA.slice()){
+    setStatus(false,`Fetching ${++done}/${DATA.length}...`);
+    const d=await fetchQuote(row.symbol);
+    if(d){
+      row.price=d.c;
+      row.change=d.d??(d.pc?d.c-d.pc:0);
+      const p=d.dp??(d.pc?(d.c-d.pc)/d.pc*100:0);
+      row.pct=(p>0?'+':'')+p.toFixed(2)+'%';
+      row.open=d.o||null; row.high=d.h||null; row.low=d.l||null;
+      row.volume=null;
+      if(d.t) row.date=new Date(d.t*1000).toLocaleDateString('en-CA',{timeZone:'America/New_York'});
+      row.live=true;
+      renderTable();
+    }else{ row.live=false; failed.push(row.symbol); }
+    await sleep(1100);
   }
-  setStatus(true,'Live quotes loaded');
-  document.getElementById('last-updated').textContent=new Date().toLocaleTimeString('en-US',{hour12:false});
+  const ok=DATA.length-failed.length;
+  setStatus(ok>0, failed.length?`Live ${ok}/${DATA.length} · 攞唔到（舊數）：${failed.join(', ')}`:`Live ${ok}/${DATA.length}`);
+  if(ok>0) document.getElementById('last-updated').textContent=new Date().toLocaleTimeString('en-US',{hour12:false});
   fetchRunning=false; updateSummary();
+  nextTimer=setTimeout(loadLiveData,120000);
 }
 function setStatus(live,text){
   document.getElementById('status-dot').className='status-dot'+(live?' live':'');
   document.getElementById('status-text').textContent=text;
 }
 document.getElementById('refresh-btn').addEventListener('click',()=>{DATA.forEach(d=>d.live=false);loadLiveData();});
-setInterval(loadLiveData,60000);
 
 // ═══════════════════════════════════════════════════════════════════════════
 // FLIPCHARTS
