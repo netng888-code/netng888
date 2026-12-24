@@ -802,13 +802,16 @@
     (2) HOLDINGS quicklinks按2026-11-30結單價×股數重新排序（TSM因減半由第4位降至第5位）。
     (3) WATCHLIST新增32隻過往持倉／曾買期權標的（AA／AAPL／ABSI／AI／AMZN／ARM／ASTS／COIN／CRCL／DKNG／EUAD／EWY／LEN／LYTE／MP／MSTR／MU／NVDL／QBTS／QCOM／RDDT／SANA／SMCI／SOUN／TEM／TSLQ／UGL／UNG／UPST／BLSH／SLV／SQQQ），原有36隻保留；ANT暫不加入（待確認Futu GEX查唔查到）。
     純前端資料更新：唔使升級futu_bridge；telegram_bot／index.html／github_gex_updater嘅PORTFOLIO要同步（TSM 10→5）。
+  v5.56（2026-12-24）：「港股持倉」表加「成本價／市值 (HKD)／未實現盈虧／未實 %／今日盈虧」五欄＋合計行。
+    股數／成本用新增嘅HK_PORTFOLIO（Futu結單加權平均成本，含手續費；市值下面細字顯示股數）。
+    今日盈虧＝(最新價−前收市價)×持股，冇計當日買賣。手機窄屏保留呢五欄。唔使升級futu_bridge。
   ═══════════════════════════════════════════════════
 -->
 <html lang="zh-HK">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>GEX Chart — Futu Bridge (v5.55)</title>
+<title>GEX Chart — Futu Bridge (v5.56)</title>
 <script>
 // v5.30：render前先set好data-theme，避免先閃一下預設色（flash of wrong theme）
 (function(){
@@ -1299,6 +1302,7 @@ footer{margin-top:20px;display:flex;align-items:center;justify-content:space-bet
 @media(max-width:1100px){.scards{grid-template-columns:repeat(2,1fr);}}
 @media(max-width:900px){.levels{grid-template-columns:repeat(3,1fr);}.fund-row{grid-template-columns:repeat(2,1fr);}.mf-grid{grid-template-columns:1fr;}}
 @media(max-width:800px){.tbl-wrap td:nth-child(n+9){display:none;}.tbl-wrap thead th:nth-child(n+9){display:none;}}
+@media(max-width:800px){.tbl-wrap table.hk-table td:nth-child(n+9):nth-child(-n+11),.tbl-wrap table.hk-table thead th:nth-child(n+9):nth-child(-n+11){display:table-cell;}}
 @media(max-width:600px){.levels{grid-template-columns:repeat(2,1fr);}.fund-row{grid-template-columns:1fr;}.pc-chart-container{height:380px;}.scards{grid-template-columns:1fr;}}
 </style>
 </head>
@@ -1307,7 +1311,7 @@ footer{margin-top:20px;display:flex;align-items:center;justify-content:space-bet
 
 <header>
   <div class="h-left">
-    <h1>GEX TERMINAL<span class="ver-tag">v5.55 · 更新 2026-12-14</span></h1>
+    <h1>GEX TERMINAL<span class="ver-tag">v5.56 · 更新 2026-12-24</span></h1>
     <div class="sub">Futu Bridge · 持倉總覽 + GEX + K線 + Money Flow</div>
   </div>
   <div style="text-align:right">
@@ -2027,6 +2031,13 @@ const PORTFOLIO = {
   'RR':   {qty:300, cost:2.4633},
   'VRT':  {qty:2,   cost:304.7600},
   'SERV': {qty:30,  cost:11.9453},
+};
+
+// v5.56：港股股數／平均成本（HKD，含手續費）。有買賣就改呢度。
+const HK_PORTFOLIO = {
+  '07709':{qty:300, cost:17.0998},
+  '02367':{qty:600, cost:38.0682},
+  '09988':{qty:100, cost:165.3409},
 };
 
 const PRE_FIELDS = ['pre_price','pre_change_rate','pre_change_val','pre_volume','pre_high_price','pre_low_price'];
@@ -3014,15 +3025,30 @@ function renderHK(rows) {
     document.getElementById('hk-content').innerHTML='<div class="loading">無港股數據</div>';
     return;
   }
+  const num = v => Number(v).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+  const signed = v => v==null ? '—' : (v>0?'+':v<0?'-':'') + num(Math.abs(v));
+  const pnlCls = v => 'pnl-' + hCls(v);
+  const pctBadge = v => v==null ? '—' : `<span class="pct-badge ${hCls(v)}">${hFp(v)}</span>`;
+  let totMV=0, totCost=0, totPnl=0, totTD=0, n=0, nTD=0;
   let html=`<div class="tbl-wrap"><table class="hk-table">
   <thead><tr>
     <th>Code</th><th>名稱</th><th>最新價(HKD)</th><th>前收市價</th><th>升跌</th><th>升跌%</th>
+    <th>成本價</th><th>市值 (HKD)</th><th>未實現盈虧</th><th>未實 %</th>
+    <th>今日盈虧<br><span style="font-size:10px;color:var(--muted)">(最新−前收)×持股</span></th>
     <th>開/高/低</th><th>成交量</th><th>Bid×Ask</th><th>狀態</th><th>更新</th>
   </tr></thead><tbody>`;
   for (const r of rows) {
     const code=(r.code||'').replace('HK.','');
     const chgc=hCls(r.change_rate);
     const upd=r.update_time?r.update_time.split(' ').slice(-1)[0]:'—';
+    const pos=HK_PORTFOLIO[code];
+    const px=Number(r.last_price)||0, prev=Number(r.prev_close_price)||0;
+    let mv=null, pnl=null, pnlPct=null, td=null;
+    if (pos && px>0) {
+      mv=px*pos.qty; pnl=(px-pos.cost)*pos.qty; pnlPct=(px-pos.cost)/pos.cost*100;
+      totMV+=mv; totCost+=pos.cost*pos.qty; totPnl+=pnl; n++;
+      if (prev>0) { td=(px-prev)*pos.qty; totTD+=td; nTD++; }
+    }
     html+=`<tr>
       <td><span class="sym">${code}</span></td>
       <td title="${r.name||''}">${(r.name||'').substring(0,16)}</td>
@@ -3030,11 +3056,29 @@ function renderHK(rows) {
       <td style="color:var(--muted)">${hF2(r.prev_close_price)}</td>
       <td class="${chgc==='pos'?'pnl-pos':chgc==='neg'?'pnl-neg':'pnl-neu'}">${r.change_val!=null?(Number(r.change_val)>=0?'+':'')+hF2(r.change_val):'—'}</td>
       <td><span class="pct-badge ${chgc}">${hFp(r.change_rate)}</span></td>
+      <td class="cost-cell">${pos?pos.cost.toFixed(3):'—'}</td>
+      <td class="mv-cell">${mv!=null?num(mv):'—'}${pos?`<span class="earn-tag">${pos.qty}股</span>`:''}</td>
+      <td class="${pnlCls(pnl)}">${signed(pnl)}</td>
+      <td>${pctBadge(pnlPct)}</td>
+      <td class="${pnlCls(td)}">${signed(td)}</td>
       <td style="font-size:11px;color:var(--muted)">${hF2(r.open_price)}/${hF2(r.high_price)}/${hF2(r.low_price)}</td>
       <td style="color:var(--muted);font-size:11px">${fvol(r.volume)}</td>
       <td style="font-size:11px;color:var(--muted)">${r.bid_price?hF2(r.bid_price):'—'} × ${r.ask_price?hF2(r.ask_price):'—'}</td>
       <td style="font-size:10.5px;color:var(--muted)">${r.sec_status||''}</td>
       <td style="font-size:10.5px;color:var(--muted)">${upd}</td>
+    </tr>`;
+  }
+  if (n) {
+    const pct = totCost ? totPnl/totCost*100 : null;
+    const td = nTD ? totTD : null;
+    html+=`<tr class="total-row">
+      <td style="font-weight:700;color:var(--accent)">合計</td><td>${n}隻</td>
+      ${'<td></td>'.repeat(5)}
+      <td class="mv-cell" style="font-weight:700">${num(totMV)}</td>
+      <td class="${pnlCls(totPnl)}" style="font-weight:700">${signed(totPnl)}</td>
+      <td>${pctBadge(pct)}</td>
+      <td class="${pnlCls(td)}" style="font-weight:700">${signed(td)}</td>
+      ${'<td></td>'.repeat(5)}
     </tr>`;
   }
   html+='</tbody></table></div>';
